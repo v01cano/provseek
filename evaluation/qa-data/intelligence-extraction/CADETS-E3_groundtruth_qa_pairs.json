@@ -1,0 +1,1182 @@
+[
+  {
+    "question": "For the Cadets backdoor attack what processes were involved?",
+    "answer": "For the Cadets backdoor attack what processes were involved?",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "style": "attack_summary_processes"
+    }
+  },
+  {
+    "question": "For the Cadets backdoor attack what files were involved? (query the postgres database)",
+    "answer": "[F77E454D-CA07-6B5D-87CA-9EFDCD6BA3ED,{'file': '/tmp/vUgefal'},1219519],[4DA445A7-56DB-D353-9B56-AD9CD3D373D6,{'file': '/tmp/main'},2446982],[74D78344-4A18-265B-984A-8D22BB26DDCF,{'file': '/tmp/minions'},2444455],[1902FFA3-6F80-2052-806F-3D6A2220819E,{'file': '/var/log/salt/minion'},381102],[60EBF436-633F-B75F-BF63-A8040FB73989,{'file': '/var/cache/salt/minion/proc/20180412180113291397'},2442683],[5026C48F-56BA-3E5B-BA56-DD382B3EC82B,{'file': '/tmp/XIM'},2445651],[CBBF8038-5237-8651-B752-A1C99186128A,{'file': '/var/log/sendmail'},2446677],[51110606-D232-9652-B2D2-3A7242968F8A,{'file': 'None'},379482],[E5F1BC5B-052D-3F5F-AD05-928A8F3FF746,{'file': '/var/log/netlog'},2446308],[F993C224-C6AD-AB5C-ADC6-09316CABFFD8,{'file': '/tmp/font'},2445298],[1633500B-D34B-8058-8BD3-ABB7D880915E,{'file': 'None'},379506],[84D440C2-4E50-4A5C-904E-C4772C4ACD5A,{'file': '/tmp/test'},2447478],[416AB837-8E42-6D58-828E-6976586D8E68,{'file': '/dev/random'},380024],[5453C813-1A0E-4359-8E1A-41B40943CDC5,{'file': '/tmp/tmux-1002'},2442623],[E5A15412-68E0-FD54-A068-DD6114FD9040,{'file': '/tmp/pEja72mA'},2609543],[51110606-D232-9652-B2D2-3A7242968F8A,{'file': 'None'},379482],[3209A26F-A6EF-0350-AFA6-B1BD1003D390,{'file': 'None'},418674],[EC6F1E3C-792F-485D-AF79-1A832D489243,{'file': '/usr/home/user/eraseme'},2609587],[00C8E4E5-8BBC-D45B-BC8B-D32BABD4AFCE,{'file': '/usr/home/user/eraseme/index.html'},2609590]",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "style": "attack_summary_files"
+    }
+  },
+  {
+    "question": "For the Cadets backdoor attack what processes were involved and their id?",
+    "answer": "For the Cadets backdoor attack what processes were involved and their id?",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "style": "attack_summary_processes_with_id"
+    }
+  },
+  {
+    "question": "For the Cadets backdoor attack how did the attacker's process behave and their id? (query the postgres database)",
+    "answer": "[674D8313-390A-11E8-BF66-D9AA8AFF4A69,{'process': 'None nginx'},211776],[11C64B2C-3DC3-11E8-A5CA-3FA3753A265A,{'process': 'None nginx'},337550],[11C65665-3DC3-11E8-A5CA-3FA3753A265A,{'process': 'None nginx'},356868]",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "style": "attacker_process_behavior"
+    }
+  },
+  {
+    "question": "List all processes that participated in the Cadets backdoor attack.",
+    "answer": "List all processes that participated in the Cadets backdoor attack.",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "style": "attack_summary_processes_variant1"
+    }
+  },
+  {
+    "question": "Which files can be linked to the Cadets backdoor attack? (query the postgres database)",
+    "answer": "[F77E454D-CA07-6B5D-87CA-9EFDCD6BA3ED,{'file': '/tmp/vUgefal'},1219519],[4DA445A7-56DB-D353-9B56-AD9CD3D373D6,{'file': '/tmp/main'},2446982],[74D78344-4A18-265B-984A-8D22BB26DDCF,{'file': '/tmp/minions'},2444455],[1902FFA3-6F80-2052-806F-3D6A2220819E,{'file': '/var/log/salt/minion'},381102],[60EBF436-633F-B75F-BF63-A8040FB73989,{'file': '/var/cache/salt/minion/proc/20180412180113291397'},2442683],[5026C48F-56BA-3E5B-BA56-DD382B3EC82B,{'file': '/tmp/XIM'},2445651],[CBBF8038-5237-8651-B752-A1C99186128A,{'file': '/var/log/sendmail'},2446677],[51110606-D232-9652-B2D2-3A7242968F8A,{'file': 'None'},379482],[E5F1BC5B-052D-3F5F-AD05-928A8F3FF746,{'file': '/var/log/netlog'},2446308],[F993C224-C6AD-AB5C-ADC6-09316CABFFD8,{'file': '/tmp/font'},2445298],[1633500B-D34B-8058-8BD3-ABB7D880915E,{'file': 'None'},379506],[84D440C2-4E50-4A5C-904E-C4772C4ACD5A,{'file': '/tmp/test'},2447478],[416AB837-8E42-6D58-828E-6976586D8E68,{'file': '/dev/random'},380024],[5453C813-1A0E-4359-8E1A-41B40943CDC5,{'file': '/tmp/tmux-1002'},2442623],[E5A15412-68E0-FD54-A068-DD6114FD9040,{'file': '/tmp/pEja72mA'},2609543],[51110606-D232-9652-B2D2-3A7242968F8A,{'file': 'None'},379482],[3209A26F-A6EF-0350-AFA6-B1BD1003D390,{'file': 'None'},418674],[EC6F1E3C-792F-485D-AF79-1A832D489243,{'file': '/usr/home/user/eraseme'},2609587],[00C8E4E5-8BBC-D45B-BC8B-D32BABD4AFCE,{'file': '/usr/home/user/eraseme/index.html'},2609590]",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "style": "attack_summary_files_variant1"
+    }
+  },
+  {
+    "question": "Provide the process identifiers linked to the Cadets backdoor attack.",
+    "answer": "Provide the process identifiers linked to the Cadets backdoor attack.",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "style": "attack_summary_processes_ids_variant1"
+    }
+  },
+  {
+    "question": "How did the nginx process act during the Cadets backdoor attack? (query the postgres database)",
+    "answer": "[674D8313-390A-11E8-BF66-D9AA8AFF4A69,{'process': 'None nginx'},211776],[11C64B2C-3DC3-11E8-A5CA-3FA3753A265A,{'process': 'None nginx'},337550],[11C65665-3DC3-11E8-A5CA-3FA3753A265A,{'process': 'None nginx'},356868]",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "style": "attacker_process_behavior_variant1"
+    }
+  },
+  {
+    "question": "Summarize all processes observed in the Cadets backdoor incident.",
+    "answer": "Summarize all processes observed in the Cadets backdoor incident.",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "style": "attack_summary_processes_variant2"
+    }
+  },
+  {
+    "question": "Summarize all files observed in the Cadets backdoor incident. (query the postgres database)",
+    "answer": "[F77E454D-CA07-6B5D-87CA-9EFDCD6BA3ED,{'file': '/tmp/vUgefal'},1219519],[4DA445A7-56DB-D353-9B56-AD9CD3D373D6,{'file': '/tmp/main'},2446982],[74D78344-4A18-265B-984A-8D22BB26DDCF,{'file': '/tmp/minions'},2444455],[1902FFA3-6F80-2052-806F-3D6A2220819E,{'file': '/var/log/salt/minion'},381102],[60EBF436-633F-B75F-BF63-A8040FB73989,{'file': '/var/cache/salt/minion/proc/20180412180113291397'},2442683],[5026C48F-56BA-3E5B-BA56-DD382B3EC82B,{'file': '/tmp/XIM'},2445651],[CBBF8038-5237-8651-B752-A1C99186128A,{'file': '/var/log/sendmail'},2446677],[51110606-D232-9652-B2D2-3A7242968F8A,{'file': 'None'},379482],[E5F1BC5B-052D-3F5F-AD05-928A8F3FF746,{'file': '/var/log/netlog'},2446308],[F993C224-C6AD-AB5C-ADC6-09316CABFFD8,{'file': '/tmp/font'},2445298],[1633500B-D34B-8058-8BD3-ABB7D880915E,{'file': 'None'},379506],[84D440C2-4E50-4A5C-904E-C4772C4ACD5A,{'file': '/tmp/test'},2447478],[416AB837-8E42-6D58-828E-6976586D8E68,{'file': '/dev/random'},380024],[5453C813-1A0E-4359-8E1A-41B40943CDC5,{'file': '/tmp/tmux-1002'},2442623],[E5A15412-68E0-FD54-A068-DD6114FD9040,{'file': '/tmp/pEja72mA'},2609543],[51110606-D232-9652-B2D2-3A7242968F8A,{'file': 'None'},379482],[3209A26F-A6EF-0350-AFA6-B1BD1003D390,{'file': 'None'},418674],[EC6F1E3C-792F-485D-AF79-1A832D489243,{'file': '/usr/home/user/eraseme'},2609587],[00C8E4E5-8BBC-D45B-BC8B-D32BABD4AFCE,{'file': '/usr/home/user/eraseme/index.html'},2609590]",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "style": "attack_summary_files_variant2"
+    }
+  },
+  {
+    "question": "Give me the IDs of processes related to the Cadets backdoor intrusion.",
+    "answer": "Give me the IDs of processes related to the Cadets backdoor intrusion.",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "style": "attack_summary_processes_ids_variant2"
+    }
+  },
+  {
+    "question": "Show the behavior and IDs of attacker processes in the Cadets backdoor attack. (query the postgres database)",
+    "answer": "[674D8313-390A-11E8-BF66-D9AA8AFF4A69,{'process': 'None nginx'},211776],[11C64B2C-3DC3-11E8-A5CA-3FA3753A265A,{'process': 'None nginx'},337550],[11C65665-3DC3-11E8-A5CA-3FA3753A265A,{'process': 'None nginx'},356868]",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "style": "attacker_process_behavior_variant2"
+    }
+  },
+  {
+    "question": "Which processes were executed in the Cadets backdoor compromise?",
+    "answer": "Which processes were executed in the Cadets backdoor compromise?",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "style": "attack_summary_processes_variant3"
+    }
+  },
+  {
+    "question": "Which files were touched in the Cadets backdoor compromise? (query the postgres database)",
+    "answer": "[F77E454D-CA07-6B5D-87CA-9EFDCD6BA3ED,{'file': '/tmp/vUgefal'},1219519],[4DA445A7-56DB-D353-9B56-AD9CD3D373D6,{'file': '/tmp/main'},2446982],[74D78344-4A18-265B-984A-8D22BB26DDCF,{'file': '/tmp/minions'},2444455],[1902FFA3-6F80-2052-806F-3D6A2220819E,{'file': '/var/log/salt/minion'},381102],[60EBF436-633F-B75F-BF63-A8040FB73989,{'file': '/var/cache/salt/minion/proc/20180412180113291397'},2442683],[5026C48F-56BA-3E5B-BA56-DD382B3EC82B,{'file': '/tmp/XIM'},2445651],[CBBF8038-5237-8651-B752-A1C99186128A,{'file': '/var/log/sendmail'},2446677],[51110606-D232-9652-B2D2-3A7242968F8A,{'file': 'None'},379482],[E5F1BC5B-052D-3F5F-AD05-928A8F3FF746,{'file': '/var/log/netlog'},2446308],[F993C224-C6AD-AB5C-ADC6-09316CABFFD8,{'file': '/tmp/font'},2445298],[1633500B-D34B-8058-8BD3-ABB7D880915E,{'file': 'None'},379506],[84D440C2-4E50-4A5C-904E-C4772C4ACD5A,{'file': '/tmp/test'},2447478],[416AB837-8E42-6D58-828E-6976586D8E68,{'file': '/dev/random'},380024],[5453C813-1A0E-4359-8E1A-41B40943CDC5,{'file': '/tmp/tmux-1002'},2442623],[E5A15412-68E0-FD54-A068-DD6114FD9040,{'file': '/tmp/pEja72mA'},2609543],[51110606-D232-9652-B2D2-3A7242968F8A,{'file': 'None'},379482],[3209A26F-A6EF-0350-AFA6-B1BD1003D390,{'file': 'None'},418674],[EC6F1E3C-792F-485D-AF79-1A832D489243,{'file': '/usr/home/user/eraseme'},2609587],[00C8E4E5-8BBC-D45B-BC8B-D32BABD4AFCE,{'file': '/usr/home/user/eraseme/index.html'},2609590]",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "style": "attack_summary_files_variant3"
+    }
+  },
+  {
+    "question": "List all process labels and their IDs from the Cadets backdoor attack.",
+    "answer": "List all process labels and their IDs from the Cadets backdoor attack.",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "style": "attack_summary_processes_ids_variant3"
+    }
+  },
+  {
+    "question": "Describe how the attacker's nginx process behaved in the Cadets backdoor case. (query the postgres database)",
+    "answer": "[674D8313-390A-11E8-BF66-D9AA8AFF4A69,{'process': 'None nginx'},211776],[11C64B2C-3DC3-11E8-A5CA-3FA3753A265A,{'process': 'None nginx'},337550],[11C65665-3DC3-11E8-A5CA-3FA3753A265A,{'process': 'None nginx'},356868]",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "style": "attacker_process_behavior_variant3"
+    }
+  },
+  {
+    "question": "Can you enumerate all processes in the Cadets backdoor campaign?",
+    "answer": "Can you enumerate all processes in the Cadets backdoor campaign?",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "style": "attack_summary_processes_variant4"
+    }
+  },
+  {
+    "question": "Can you enumerate all files in the Cadets backdoor campaign? (query the postgres database)",
+    "answer": "[F77E454D-CA07-6B5D-87CA-9EFDCD6BA3ED,{'file': '/tmp/vUgefal'},1219519],[4DA445A7-56DB-D353-9B56-AD9CD3D373D6,{'file': '/tmp/main'},2446982],[74D78344-4A18-265B-984A-8D22BB26DDCF,{'file': '/tmp/minions'},2444455],[1902FFA3-6F80-2052-806F-3D6A2220819E,{'file': '/var/log/salt/minion'},381102],[60EBF436-633F-B75F-BF63-A8040FB73989,{'file': '/var/cache/salt/minion/proc/20180412180113291397'},2442683],[5026C48F-56BA-3E5B-BA56-DD382B3EC82B,{'file': '/tmp/XIM'},2445651],[CBBF8038-5237-8651-B752-A1C99186128A,{'file': '/var/log/sendmail'},2446677],[51110606-D232-9652-B2D2-3A7242968F8A,{'file': 'None'},379482],[E5F1BC5B-052D-3F5F-AD05-928A8F3FF746,{'file': '/var/log/netlog'},2446308],[F993C224-C6AD-AB5C-ADC6-09316CABFFD8,{'file': '/tmp/font'},2445298],[1633500B-D34B-8058-8BD3-ABB7D880915E,{'file': 'None'},379506],[84D440C2-4E50-4A5C-904E-C4772C4ACD5A,{'file': '/tmp/test'},2447478],[416AB837-8E42-6D58-828E-6976586D8E68,{'file': '/dev/random'},380024],[5453C813-1A0E-4359-8E1A-41B40943CDC5,{'file': '/tmp/tmux-1002'},2442623],[E5A15412-68E0-FD54-A068-DD6114FD9040,{'file': '/tmp/pEja72mA'},2609543],[51110606-D232-9652-B2D2-3A7242968F8A,{'file': 'None'},379482],[3209A26F-A6EF-0350-AFA6-B1BD1003D390,{'file': 'None'},418674],[EC6F1E3C-792F-485D-AF79-1A832D489243,{'file': '/usr/home/user/eraseme'},2609587],[00C8E4E5-8BBC-D45B-BC8B-D32BABD4AFCE,{'file': '/usr/home/user/eraseme/index.html'},2609590]",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "style": "attack_summary_files_variant4"
+    }
+  },
+  {
+    "question": "Extract the process IDs associated with the Cadets backdoor attack.",
+    "answer": "Extract the process IDs associated with the Cadets backdoor attack.",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "style": "attack_summary_processes_ids_variant4"
+    }
+  },
+  {
+    "question": "Detail the attacker's process behavior with IDs during the Cadets backdoor attack. (query the postgres database)",
+    "answer": "[674D8313-390A-11E8-BF66-D9AA8AFF4A69,{'process': 'None nginx'},211776],[11C64B2C-3DC3-11E8-A5CA-3FA3753A265A,{'process': 'None nginx'},337550],[11C65665-3DC3-11E8-A5CA-3FA3753A265A,{'process': 'None nginx'},356868]",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "style": "attacker_process_behavior_variant4"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `211776`? (query the postgres database)",
+    "answer": "674D8313-390A-11E8-BF66-D9AA8AFF4A69,{'process': 'None nginx'},211776",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_06.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `674D8313-390A-11E8-BF66-D9AA8AFF4A69`? (query the postgres database)",
+    "answer": "674D8313-390A-11E8-BF66-D9AA8AFF4A69,{'process': 'None nginx'},211776",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_06.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `211776`? (query the postgres database)",
+    "answer": "674D8313-390A-11E8-BF66-D9AA8AFF4A69,{'process': 'None nginx'},211776",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_06.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `26277`? (query the postgres database)",
+    "answer": "60040266-39AE-11E8-BF66-D9AA8AFF4A69,{'netflow': '128.55.12.73:80->81.49.200.166:43530'},26277",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_06.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `60040266-39AE-11E8-BF66-D9AA8AFF4A69`? (query the postgres database)",
+    "answer": "60040266-39AE-11E8-BF66-D9AA8AFF4A69,{'netflow': '128.55.12.73:80->81.49.200.166:43530'},26277",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_06.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `26277`? (query the postgres database)",
+    "answer": "60040266-39AE-11E8-BF66-D9AA8AFF4A69,{'netflow': '128.55.12.73:80->81.49.200.166:43530'},26277",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_06.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `26281`? (query the postgres database)",
+    "answer": "6034BA72-39AE-11E8-BF66-D9AA8AFF4A69,{'netflow': '128.55.12.73:38265->200.36.109.214:80'},26281",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_06.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `6034BA72-39AE-11E8-BF66-D9AA8AFF4A69`? (query the postgres database)",
+    "answer": "6034BA72-39AE-11E8-BF66-D9AA8AFF4A69,{'netflow': '128.55.12.73:38265->200.36.109.214:80'},26281",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_06.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `26281`? (query the postgres database)",
+    "answer": "6034BA72-39AE-11E8-BF66-D9AA8AFF4A69,{'netflow': '128.55.12.73:38265->200.36.109.214:80'},26281",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_06.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `26254`? (query the postgres database)",
+    "answer": "FFF277E0-39AD-11E8-BF66-D9AA8AFF4A69,{'netflow': '128.55.12.73:80->81.49.200.166:44623'},26254",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_06.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `FFF277E0-39AD-11E8-BF66-D9AA8AFF4A69`? (query the postgres database)",
+    "answer": "FFF277E0-39AD-11E8-BF66-D9AA8AFF4A69,{'netflow': '128.55.12.73:80->81.49.200.166:44623'},26254",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_06.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `26254`? (query the postgres database)",
+    "answer": "FFF277E0-39AD-11E8-BF66-D9AA8AFF4A69,{'netflow': '128.55.12.73:80->81.49.200.166:44623'},26254",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_06.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `26318`? (query the postgres database)",
+    "answer": "D384652A-39AF-11E8-BF66-D9AA8AFF4A69,{'netflow': '128.55.12.73:19857->139.123.0.113:80'},26318",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_06.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `D384652A-39AF-11E8-BF66-D9AA8AFF4A69`? (query the postgres database)",
+    "answer": "D384652A-39AF-11E8-BF66-D9AA8AFF4A69,{'netflow': '128.55.12.73:19857->139.123.0.113:80'},26318",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_06.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `26318`? (query the postgres database)",
+    "answer": "D384652A-39AF-11E8-BF66-D9AA8AFF4A69,{'netflow': '128.55.12.73:19857->139.123.0.113:80'},26318",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_06.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `26357`? (query the postgres database)",
+    "answer": "323ED9A0-39B1-11E8-BF66-D9AA8AFF4A69,{'netflow': '128.55.12.73:17330->61.167.39.128:80'},26357",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_06.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `323ED9A0-39B1-11E8-BF66-D9AA8AFF4A69`? (query the postgres database)",
+    "answer": "323ED9A0-39B1-11E8-BF66-D9AA8AFF4A69,{'netflow': '128.55.12.73:17330->61.167.39.128:80'},26357",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_06.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `26357`? (query the postgres database)",
+    "answer": "323ED9A0-39B1-11E8-BF66-D9AA8AFF4A69,{'netflow': '128.55.12.73:17330->61.167.39.128:80'},26357",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_06.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `228725`? (query the postgres database)",
+    "answer": "D3822AFC-39AF-11E8-BF66-D9AA8AFF4A69,{'process': 'None vUgefal'},228725",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_06.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `D3822AFC-39AF-11E8-BF66-D9AA8AFF4A69`? (query the postgres database)",
+    "answer": "D3822AFC-39AF-11E8-BF66-D9AA8AFF4A69,{'process': 'None vUgefal'},228725",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_06.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `228725`? (query the postgres database)",
+    "answer": "D3822AFC-39AF-11E8-BF66-D9AA8AFF4A69,{'process': 'None vUgefal'},228725",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_06.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `1219519`? (query the postgres database)",
+    "answer": "F77E454D-CA07-6B5D-87CA-9EFDCD6BA3ED,{'file': '/tmp/vUgefal'},1219519",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_06.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `F77E454D-CA07-6B5D-87CA-9EFDCD6BA3ED`? (query the postgres database)",
+    "answer": "F77E454D-CA07-6B5D-87CA-9EFDCD6BA3ED,{'file': '/tmp/vUgefal'},1219519",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_06.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `1219519`? (query the postgres database)",
+    "answer": "F77E454D-CA07-6B5D-87CA-9EFDCD6BA3ED,{'file': '/tmp/vUgefal'},1219519",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_06.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `2446982`? (query the postgres database)",
+    "answer": "4DA445A7-56DB-D353-9B56-AD9CD3D373D6,{'file': '/tmp/main'},2446982",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `4DA445A7-56DB-D353-9B56-AD9CD3D373D6`? (query the postgres database)",
+    "answer": "4DA445A7-56DB-D353-9B56-AD9CD3D373D6,{'file': '/tmp/main'},2446982",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `2446982`? (query the postgres database)",
+    "answer": "4DA445A7-56DB-D353-9B56-AD9CD3D373D6,{'file': '/tmp/main'},2446982",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `355470`? (query the postgres database)",
+    "answer": "5CD609A7-3E7F-11E8-A5CB-3FA3753A265A,{'process': 'None main'},355470",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `5CD609A7-3E7F-11E8-A5CB-3FA3753A265A`? (query the postgres database)",
+    "answer": "5CD609A7-3E7F-11E8-A5CB-3FA3753A265A,{'process': 'None main'},355470",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `355470`? (query the postgres database)",
+    "answer": "5CD609A7-3E7F-11E8-A5CB-3FA3753A265A,{'process': 'None main'},355470",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `337550`? (query the postgres database)",
+    "answer": "11C64B2C-3DC3-11E8-A5CA-3FA3753A265A,{'process': 'None nginx'},337550",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `11C64B2C-3DC3-11E8-A5CA-3FA3753A265A`? (query the postgres database)",
+    "answer": "11C64B2C-3DC3-11E8-A5CA-3FA3753A265A,{'process': 'None nginx'},337550",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `337550`? (query the postgres database)",
+    "answer": "11C64B2C-3DC3-11E8-A5CA-3FA3753A265A,{'process': 'None nginx'},337550",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `140956`? (query the postgres database)",
+    "answer": "5EE4F8FC-3E7B-11E8-A5CB-3FA3753A265A,{'netflow': '128.55.12.73:80->25.159.96.207:45203'},140956",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `5EE4F8FC-3E7B-11E8-A5CB-3FA3753A265A`? (query the postgres database)",
+    "answer": "5EE4F8FC-3E7B-11E8-A5CB-3FA3753A265A,{'netflow': '128.55.12.73:80->25.159.96.207:45203'},140956",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `140956`? (query the postgres database)",
+    "answer": "5EE4F8FC-3E7B-11E8-A5CB-3FA3753A265A,{'netflow': '128.55.12.73:80->25.159.96.207:45203'},140956",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `140957`? (query the postgres database)",
+    "answer": "5EE54774-3E7B-11E8-A5CB-3FA3753A265A,{'netflow': '128.55.12.73:46517->76.56.184.25:80'},140957",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `5EE54774-3E7B-11E8-A5CB-3FA3753A265A`? (query the postgres database)",
+    "answer": "5EE54774-3E7B-11E8-A5CB-3FA3753A265A,{'netflow': '128.55.12.73:46517->76.56.184.25:80'},140957",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `140957`? (query the postgres database)",
+    "answer": "5EE54774-3E7B-11E8-A5CB-3FA3753A265A,{'netflow': '128.55.12.73:46517->76.56.184.25:80'},140957",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `355357`? (query the postgres database)",
+    "answer": "48289024-3E7E-11E8-A5CB-3FA3753A265A,{'process': 'None XIM'},355357",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `48289024-3E7E-11E8-A5CB-3FA3753A265A`? (query the postgres database)",
+    "answer": "48289024-3E7E-11E8-A5CB-3FA3753A265A,{'process': 'None XIM'},355357",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `355357`? (query the postgres database)",
+    "answer": "48289024-3E7E-11E8-A5CB-3FA3753A265A,{'process': 'None XIM'},355357",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `354975`? (query the postgres database)",
+    "answer": "C4F4FF22-3E7B-11E8-A5CB-3FA3753A265A,{'process': 'None tmux-1002'},354975",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `C4F4FF22-3E7B-11E8-A5CB-3FA3753A265A`? (query the postgres database)",
+    "answer": "C4F4FF22-3E7B-11E8-A5CB-3FA3753A265A,{'process': 'None tmux-1002'},354975",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `354975`? (query the postgres database)",
+    "answer": "C4F4FF22-3E7B-11E8-A5CB-3FA3753A265A,{'process': 'None tmux-1002'},354975",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `140960`? (query the postgres database)",
+    "answer": "5F12229C-3E7B-11E8-A5CB-3FA3753A265A,{'netflow': '128.55.12.73:12680->155.162.39.48:80'},140960",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `5F12229C-3E7B-11E8-A5CB-3FA3753A265A`? (query the postgres database)",
+    "answer": "5F12229C-3E7B-11E8-A5CB-3FA3753A265A,{'netflow': '128.55.12.73:12680->155.162.39.48:80'},140960",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `140960`? (query the postgres database)",
+    "answer": "5F12229C-3E7B-11E8-A5CB-3FA3753A265A,{'netflow': '128.55.12.73:12680->155.162.39.48:80'},140960",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `2444455`? (query the postgres database)",
+    "answer": "74D78344-4A18-265B-984A-8D22BB26DDCF,{'file': '/tmp/minions'},2444455",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `74D78344-4A18-265B-984A-8D22BB26DDCF`? (query the postgres database)",
+    "answer": "74D78344-4A18-265B-984A-8D22BB26DDCF,{'file': '/tmp/minions'},2444455",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `2444455`? (query the postgres database)",
+    "answer": "74D78344-4A18-265B-984A-8D22BB26DDCF,{'file': '/tmp/minions'},2444455",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `354935`? (query the postgres database)",
+    "answer": "7CF2DDA4-3E7B-11E8-A5CB-3FA3753A265A,{'process': 'None python2.7'},354935",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `7CF2DDA4-3E7B-11E8-A5CB-3FA3753A265A`? (query the postgres database)",
+    "answer": "7CF2DDA4-3E7B-11E8-A5CB-3FA3753A265A,{'process': 'None python2.7'},354935",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `354935`? (query the postgres database)",
+    "answer": "7CF2DDA4-3E7B-11E8-A5CB-3FA3753A265A,{'process': 'None python2.7'},354935",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `337065`? (query the postgres database)",
+    "answer": "1AC05B7A-3DC3-11E8-A5CB-3FA3753A265A,{'process': 'None sendmail'},337065",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `1AC05B7A-3DC3-11E8-A5CB-3FA3753A265A`? (query the postgres database)",
+    "answer": "1AC05B7A-3DC3-11E8-A5CB-3FA3753A265A,{'process': 'None sendmail'},337065",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `337065`? (query the postgres database)",
+    "answer": "1AC05B7A-3DC3-11E8-A5CB-3FA3753A265A,{'process': 'None sendmail'},337065",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `381102`? (query the postgres database)",
+    "answer": "1902FFA3-6F80-2052-806F-3D6A2220819E,{'file': '/var/log/salt/minion'},381102",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `1902FFA3-6F80-2052-806F-3D6A2220819E`? (query the postgres database)",
+    "answer": "1902FFA3-6F80-2052-806F-3D6A2220819E,{'file': '/var/log/salt/minion'},381102",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `381102`? (query the postgres database)",
+    "answer": "1902FFA3-6F80-2052-806F-3D6A2220819E,{'file': '/var/log/salt/minion'},381102",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `355247`? (query the postgres database)",
+    "answer": "7B30E76D-3E7D-11E8-A5CB-3FA3753A265A,{'process': 'None minions'},355247",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `7B30E76D-3E7D-11E8-A5CB-3FA3753A265A`? (query the postgres database)",
+    "answer": "7B30E76D-3E7D-11E8-A5CB-3FA3753A265A,{'process': 'None minions'},355247",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `355247`? (query the postgres database)",
+    "answer": "7B30E76D-3E7D-11E8-A5CB-3FA3753A265A,{'process': 'None minions'},355247",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `355502`? (query the postgres database)",
+    "answer": "AE11D308-3E7F-11E8-A5CB-3FA3753A265A,{'process': 'None sendmail'},355502",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `AE11D308-3E7F-11E8-A5CB-3FA3753A265A`? (query the postgres database)",
+    "answer": "AE11D308-3E7F-11E8-A5CB-3FA3753A265A,{'process': 'None sendmail'},355502",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `355502`? (query the postgres database)",
+    "answer": "AE11D308-3E7F-11E8-A5CB-3FA3753A265A,{'process': 'None sendmail'},355502",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `355507`? (query the postgres database)",
+    "answer": "B2C5B97D-3E7F-11E8-A5CB-3FA3753A265A,{'process': 'None sendmail'},355507",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `B2C5B97D-3E7F-11E8-A5CB-3FA3753A265A`? (query the postgres database)",
+    "answer": "B2C5B97D-3E7F-11E8-A5CB-3FA3753A265A,{'process': 'None sendmail'},355507",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `355507`? (query the postgres database)",
+    "answer": "B2C5B97D-3E7F-11E8-A5CB-3FA3753A265A,{'process': 'None sendmail'},355507",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `141183`? (query the postgres database)",
+    "answer": "482AD2B6-3E7E-11E8-A5CB-3FA3753A265A,{'netflow': '128.55.12.73:39242->53.158.101.118:80'},141183",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `482AD2B6-3E7E-11E8-A5CB-3FA3753A265A`? (query the postgres database)",
+    "answer": "482AD2B6-3E7E-11E8-A5CB-3FA3753A265A,{'netflow': '128.55.12.73:39242->53.158.101.118:80'},141183",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `141183`? (query the postgres database)",
+    "answer": "482AD2B6-3E7E-11E8-A5CB-3FA3753A265A,{'netflow': '128.55.12.73:39242->53.158.101.118:80'},141183",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `355641`? (query the postgres database)",
+    "answer": "327621AE-3E80-11E8-A5CB-3FA3753A265A,{'process': 'None test'},355641",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `327621AE-3E80-11E8-A5CB-3FA3753A265A`? (query the postgres database)",
+    "answer": "327621AE-3E80-11E8-A5CB-3FA3753A265A,{'process': 'None test'},355641",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `355641`? (query the postgres database)",
+    "answer": "327621AE-3E80-11E8-A5CB-3FA3753A265A,{'process': 'None test'},355641",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `2442683`? (query the postgres database)",
+    "answer": "60EBF436-633F-B75F-BF63-A8040FB73989,{'file': '/var/cache/salt/minion/proc/20180412180113291397'},2442683",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `60EBF436-633F-B75F-BF63-A8040FB73989`? (query the postgres database)",
+    "answer": "60EBF436-633F-B75F-BF63-A8040FB73989,{'file': '/var/cache/salt/minion/proc/20180412180113291397'},2442683",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `2442683`? (query the postgres database)",
+    "answer": "60EBF436-633F-B75F-BF63-A8040FB73989,{'file': '/var/cache/salt/minion/proc/20180412180113291397'},2442683",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `354877`? (query the postgres database)",
+    "answer": "34612C08-3E7B-11E8-A5CB-3FA3753A265A,{'process': 'None top'},354877",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `34612C08-3E7B-11E8-A5CB-3FA3753A265A`? (query the postgres database)",
+    "answer": "34612C08-3E7B-11E8-A5CB-3FA3753A265A,{'process': 'None top'},354877",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `354877`? (query the postgres database)",
+    "answer": "34612C08-3E7B-11E8-A5CB-3FA3753A265A,{'process': 'None top'},354877",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `355657`? (query the postgres database)",
+    "answer": "47E61FFC-3E80-11E8-A5CB-3FA3753A265A,{'process': 'None test'},355657",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `47E61FFC-3E80-11E8-A5CB-3FA3753A265A`? (query the postgres database)",
+    "answer": "47E61FFC-3E80-11E8-A5CB-3FA3753A265A,{'process': 'None test'},355657",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `355657`? (query the postgres database)",
+    "answer": "47E61FFC-3E80-11E8-A5CB-3FA3753A265A,{'process': 'None test'},355657",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `355535`? (query the postgres database)",
+    "answer": "DCBB8D5C-3E7F-11E8-A5CB-3FA3753A265A,{'process': 'None test'},355535",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `DCBB8D5C-3E7F-11E8-A5CB-3FA3753A265A`? (query the postgres database)",
+    "answer": "DCBB8D5C-3E7F-11E8-A5CB-3FA3753A265A,{'process': 'None test'},355535",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `355535`? (query the postgres database)",
+    "answer": "DCBB8D5C-3E7F-11E8-A5CB-3FA3753A265A,{'process': 'None test'},355535",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `2445651`? (query the postgres database)",
+    "answer": "5026C48F-56BA-3E5B-BA56-DD382B3EC82B,{'file': '/tmp/XIM'},2445651",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `5026C48F-56BA-3E5B-BA56-DD382B3EC82B`? (query the postgres database)",
+    "answer": "5026C48F-56BA-3E5B-BA56-DD382B3EC82B,{'file': '/tmp/XIM'},2445651",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `2445651`? (query the postgres database)",
+    "answer": "5026C48F-56BA-3E5B-BA56-DD382B3EC82B,{'file': '/tmp/XIM'},2445651",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `2446677`? (query the postgres database)",
+    "answer": "CBBF8038-5237-8651-B752-A1C99186128A,{'file': '/var/log/sendmail'},2446677",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `CBBF8038-5237-8651-B752-A1C99186128A`? (query the postgres database)",
+    "answer": "CBBF8038-5237-8651-B752-A1C99186128A,{'file': '/var/log/sendmail'},2446677",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `2446677`? (query the postgres database)",
+    "answer": "CBBF8038-5237-8651-B752-A1C99186128A,{'file': '/var/log/sendmail'},2446677",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `336472`? (query the postgres database)",
+    "answer": "1131CD42-3DC3-11E8-A5CA-3FA3753A265A,{'process': 'None python2.7'},336472",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `1131CD42-3DC3-11E8-A5CA-3FA3753A265A`? (query the postgres database)",
+    "answer": "1131CD42-3DC3-11E8-A5CA-3FA3753A265A,{'process': 'None python2.7'},336472",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `336472`? (query the postgres database)",
+    "answer": "1131CD42-3DC3-11E8-A5CA-3FA3753A265A,{'process': 'None python2.7'},336472",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `379482`? (query the postgres database)",
+    "answer": "51110606-D232-9652-B2D2-3A7242968F8A,{'file': 'None'},379482",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `51110606-D232-9652-B2D2-3A7242968F8A`? (query the postgres database)",
+    "answer": "51110606-D232-9652-B2D2-3A7242968F8A,{'file': 'None'},379482",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `379482`? (query the postgres database)",
+    "answer": "51110606-D232-9652-B2D2-3A7242968F8A,{'file': 'None'},379482",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `141147`? (query the postgres database)",
+    "answer": "21A20E29-3E7E-11E8-A5CB-3FA3753A265A,{'netflow': '128.55.12.73:60746->53.158.101.118:80'},141147",
+    "metadata": {
+      "dataset": "CADETS-E3",
+      "attack": "Nginx_Backdoor",
+      "source_csv": "node_Nginx_Backdoor_12.csv",
+      "style": "label_for_node_id"
+    }
+  }
+]

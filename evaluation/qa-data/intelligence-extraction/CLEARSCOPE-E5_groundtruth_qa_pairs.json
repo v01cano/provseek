@@ -1,0 +1,1182 @@
+[
+  {
+    "question": "For the Clearscope E5 attack set what processes were involved?",
+    "answer": "For the Clearscope E5 attack set what processes were involved?",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "style": "attack_summary_processes"
+    }
+  },
+  {
+    "question": "For the Clearscope E5 attack set what files were involved? (query the postgres database)",
+    "answer": "[E12A36E1-620A-2C2A-AAC6-CEA557025A0F,{'file': '/config/sdcardfs/com.android.providers.contacts/appid'},189313],[EDCC04F8-D0E9-E47C-469F-FE9E1DC9EA90,{'file': '/config/sdcardfs/de.belu.appstarter/appid'},313036],[CCA8A014-940A-E8AF-47E5-923F728DAB7F,{'file': '/data/data/de.belu.appstarter/busybox'},371985],[B3A43F54-A451-8D84-70F0-B5786851EC19,{'file': '/system/bin/toybox'},371986],[A725D5CE-B225-C4DB-09E4-4A6154D055F2,{'file': '/config/sdcardfs/com.android.providers.contacts/appid'},308184],[206E3D40-0ED4-6F12-6DDD-D302CC82A81F,{'file': '/config/sdcardfs/com.bloketech.lockwatch/appid'},309857],[97064057-300B-2370-A39B-5D561358DC01,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA=='},371938],[585890CB-8C41-7A15-471C-D20B479B42DD,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/base.apk'},371939],[A01F8E07-A41D-A090-EAB2-214C52197DB1,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/lib'},371940],[CF9CA4D4-353A-A83F-31B0-D2DF30C99981,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/oat/arm64/base.odex'},371941],[760AC925-FB1C-371E-F989-229E48A18A90,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/oat/arm64/base.vdex'},371942],[3D195FF6-B676-5F15-0C14-DC623817DE4A,{'file': '/dev/msm_g711tlaw'},372010],[3C976196-C403-D785-9A5D-77F104A22616,{'file': '/config/sdcardfs/com.bloketech.lockwatch/appid'},191025],[841D4E73-EF8A-118A-46EC-6B19B61E6035,{'file': '/dev/ashmem'},303411],[BEA17FF6-2475-4B0C-F2BF-C0C0B3C45EB7,{'file': '/config/sdcardfs/de.belu.appstarter/appid'},191031],[958CF3EE-D70C-E7A7-FBE1-4D077AC9434D,{'file': '/data/local/tmp'},285933],[5F98350F-9777-B278-51CC-4C036C930B34,{'file': '/data/data/com.android.providers.contacts/databases/calllog.db'},190289],[D06CF305-6E87-32CC-2CC8-E08F9147E8D5,{'file': '/data/data/com.android.providers.media/databases/external.db'},190035],[492195F2-9BCD-9D86-5019-4EFC997DCA12,{'file': '/dev/__properties__/u:object_r:system_prop:s0'},177245],[B2FB504A-86EA-BC2E-D9FF-47FB5926A75E,{'file': '/system/bin/toybox'},285993]",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "style": "attack_summary_files"
+    }
+  },
+  {
+    "question": "For the Clearscope E5 attack set what processes were involved and their id?",
+    "answer": "For the Clearscope E5 attack set what processes were involved and their id?",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "style": "attack_summary_processes_with_id"
+    }
+  },
+  {
+    "question": "For the Clearscope E5 attack set how did the attacker's processes behave and their id? (query the postgres database)",
+    "answer": "[00000000-0000-0000-0000-0000013B8936,{'file': 'None /data/data/de.belu.appstarter/busybox'},144570],[EDCC04F8-D0E9-E47C-469F-FE9E1DC9EA90,{'file': '/config/sdcardfs/de.belu.appstarter/appid'},313036],[CCA8A014-940A-E8AF-47E5-923F728DAB7F,{'file': '/data/data/de.belu.appstarter/busybox'},371985],[206E3D40-0ED4-6F12-6DDD-D302CC82A81F,{'file': '/config/sdcardfs/com.bloketech.lockwatch/appid'},309857],[97064057-300B-2370-A39B-5D561358DC01,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA=='},371938],[585890CB-8C41-7A15-471C-D20B479B42DD,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/base.apk'},371939],[A01F8E07-A41D-A090-EAB2-214C52197DB1,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/lib'},371940],[CF9CA4D4-353A-A83F-31B0-D2DF30C99981,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/oat/arm64/base.odex'},371941],[760AC925-FB1C-371E-F989-229E48A18A90,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/oat/arm64/base.vdex'},371942],[00000000-0000-0000-0000-0000013B625A,{'file': 'None de.belu.appstarter'},144560],[3C976196-C403-D785-9A5D-77F104A22616,{'file': '/config/sdcardfs/com.bloketech.lockwatch/appid'},191025],[00000000-0000-0000-0000-0000013B68A4,{'file': 'None /data/data/de.belu.appstarter/busybox'},144563],[BEA17FF6-2475-4B0C-F2BF-C0C0B3C45EB7,{'file': '/config/sdcardfs/de.belu.appstarter/appid'},191031],[00000000-0000-0000-0000-0000013B88E6,{'file': 'None /data/data/de.belu.appstarter/busybox'},144568],[00000000-0000-0000-0000-0000013B68EC,{'file': 'None /data/data/de.belu.appstarter/busybox'},144564],[00000000-0000-0000-0000-000001BEEC12,{'file': 'None /data/local/tmp/tester'},126480],[00000000-0000-0000-0000-000001BEEBCA,{'file': 'None /data/local/tmp/tester'},126479],[00000000-0000-0000-0000-000001BEEAE2,{'file': 'None /data/local/tmp/tester'},126476],[00000000-0000-0000-0000-000001BEEB2A,{'file': 'None /data/local/tmp/tester'},126477]",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "style": "attacker_process_behavior"
+    }
+  },
+  {
+    "question": "List all processes that participated in the Clearscope E5 attacks (AppStarter/LockWatch/Tester).",
+    "answer": "List all processes that participated in the Clearscope E5 attacks (AppStarter/LockWatch/Tester).",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "style": "attack_summary_processes_variant1"
+    }
+  },
+  {
+    "question": "Which files are linked to the Clearscope E5 attacks? (query the postgres database)",
+    "answer": "[E12A36E1-620A-2C2A-AAC6-CEA557025A0F,{'file': '/config/sdcardfs/com.android.providers.contacts/appid'},189313],[EDCC04F8-D0E9-E47C-469F-FE9E1DC9EA90,{'file': '/config/sdcardfs/de.belu.appstarter/appid'},313036],[CCA8A014-940A-E8AF-47E5-923F728DAB7F,{'file': '/data/data/de.belu.appstarter/busybox'},371985],[B3A43F54-A451-8D84-70F0-B5786851EC19,{'file': '/system/bin/toybox'},371986],[A725D5CE-B225-C4DB-09E4-4A6154D055F2,{'file': '/config/sdcardfs/com.android.providers.contacts/appid'},308184],[206E3D40-0ED4-6F12-6DDD-D302CC82A81F,{'file': '/config/sdcardfs/com.bloketech.lockwatch/appid'},309857],[97064057-300B-2370-A39B-5D561358DC01,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA=='},371938],[585890CB-8C41-7A15-471C-D20B479B42DD,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/base.apk'},371939],[A01F8E07-A41D-A090-EAB2-214C52197DB1,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/lib'},371940],[CF9CA4D4-353A-A83F-31B0-D2DF30C99981,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/oat/arm64/base.odex'},371941],[760AC925-FB1C-371E-F989-229E48A18A90,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/oat/arm64/base.vdex'},371942],[3D195FF6-B676-5F15-0C14-DC623817DE4A,{'file': '/dev/msm_g711tlaw'},372010],[3C976196-C403-D785-9A5D-77F104A22616,{'file': '/config/sdcardfs/com.bloketech.lockwatch/appid'},191025],[841D4E73-EF8A-118A-46EC-6B19B61E6035,{'file': '/dev/ashmem'},303411],[BEA17FF6-2475-4B0C-F2BF-C0C0B3C45EB7,{'file': '/config/sdcardfs/de.belu.appstarter/appid'},191031],[958CF3EE-D70C-E7A7-FBE1-4D077AC9434D,{'file': '/data/local/tmp'},285933],[5F98350F-9777-B278-51CC-4C036C930B34,{'file': '/data/data/com.android.providers.contacts/databases/calllog.db'},190289],[D06CF305-6E87-32CC-2CC8-E08F9147E8D5,{'file': '/data/data/com.android.providers.media/databases/external.db'},190035],[492195F2-9BCD-9D86-5019-4EFC997DCA12,{'file': '/dev/__properties__/u:object_r:system_prop:s0'},177245],[B2FB504A-86EA-BC2E-D9FF-47FB5926A75E,{'file': '/system/bin/toybox'},285993]",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "style": "attack_summary_files_variant1"
+    }
+  },
+  {
+    "question": "Provide the IDs of processes related to the Clearscope E5 attacks.",
+    "answer": "Provide the IDs of processes related to the Clearscope E5 attacks.",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "style": "attack_summary_processes_ids_variant1"
+    }
+  },
+  {
+    "question": "How did the AppStarter/LockWatch/Tester processes act in the Clearscope E5 attacks? (query the postgres database)",
+    "answer": "[00000000-0000-0000-0000-0000013B8936,{'file': 'None /data/data/de.belu.appstarter/busybox'},144570],[EDCC04F8-D0E9-E47C-469F-FE9E1DC9EA90,{'file': '/config/sdcardfs/de.belu.appstarter/appid'},313036],[CCA8A014-940A-E8AF-47E5-923F728DAB7F,{'file': '/data/data/de.belu.appstarter/busybox'},371985],[206E3D40-0ED4-6F12-6DDD-D302CC82A81F,{'file': '/config/sdcardfs/com.bloketech.lockwatch/appid'},309857],[97064057-300B-2370-A39B-5D561358DC01,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA=='},371938],[585890CB-8C41-7A15-471C-D20B479B42DD,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/base.apk'},371939],[A01F8E07-A41D-A090-EAB2-214C52197DB1,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/lib'},371940],[CF9CA4D4-353A-A83F-31B0-D2DF30C99981,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/oat/arm64/base.odex'},371941],[760AC925-FB1C-371E-F989-229E48A18A90,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/oat/arm64/base.vdex'},371942],[00000000-0000-0000-0000-0000013B625A,{'file': 'None de.belu.appstarter'},144560],[3C976196-C403-D785-9A5D-77F104A22616,{'file': '/config/sdcardfs/com.bloketech.lockwatch/appid'},191025],[00000000-0000-0000-0000-0000013B68A4,{'file': 'None /data/data/de.belu.appstarter/busybox'},144563],[BEA17FF6-2475-4B0C-F2BF-C0C0B3C45EB7,{'file': '/config/sdcardfs/de.belu.appstarter/appid'},191031],[00000000-0000-0000-0000-0000013B88E6,{'file': 'None /data/data/de.belu.appstarter/busybox'},144568],[00000000-0000-0000-0000-0000013B68EC,{'file': 'None /data/data/de.belu.appstarter/busybox'},144564],[00000000-0000-0000-0000-000001BEEC12,{'file': 'None /data/local/tmp/tester'},126480],[00000000-0000-0000-0000-000001BEEBCA,{'file': 'None /data/local/tmp/tester'},126479],[00000000-0000-0000-0000-000001BEEAE2,{'file': 'None /data/local/tmp/tester'},126476],[00000000-0000-0000-0000-000001BEEB2A,{'file': 'None /data/local/tmp/tester'},126477]",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "style": "attacker_process_behavior_variant1"
+    }
+  },
+  {
+    "question": "Summarize all processes observed across Clearscope E5 incidents.",
+    "answer": "Summarize all processes observed across Clearscope E5 incidents.",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "style": "attack_summary_processes_variant2"
+    }
+  },
+  {
+    "question": "Summarize all files observed across Clearscope E5 incidents. (query the postgres database)",
+    "answer": "[E12A36E1-620A-2C2A-AAC6-CEA557025A0F,{'file': '/config/sdcardfs/com.android.providers.contacts/appid'},189313],[EDCC04F8-D0E9-E47C-469F-FE9E1DC9EA90,{'file': '/config/sdcardfs/de.belu.appstarter/appid'},313036],[CCA8A014-940A-E8AF-47E5-923F728DAB7F,{'file': '/data/data/de.belu.appstarter/busybox'},371985],[B3A43F54-A451-8D84-70F0-B5786851EC19,{'file': '/system/bin/toybox'},371986],[A725D5CE-B225-C4DB-09E4-4A6154D055F2,{'file': '/config/sdcardfs/com.android.providers.contacts/appid'},308184],[206E3D40-0ED4-6F12-6DDD-D302CC82A81F,{'file': '/config/sdcardfs/com.bloketech.lockwatch/appid'},309857],[97064057-300B-2370-A39B-5D561358DC01,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA=='},371938],[585890CB-8C41-7A15-471C-D20B479B42DD,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/base.apk'},371939],[A01F8E07-A41D-A090-EAB2-214C52197DB1,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/lib'},371940],[CF9CA4D4-353A-A83F-31B0-D2DF30C99981,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/oat/arm64/base.odex'},371941],[760AC925-FB1C-371E-F989-229E48A18A90,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/oat/arm64/base.vdex'},371942],[3D195FF6-B676-5F15-0C14-DC623817DE4A,{'file': '/dev/msm_g711tlaw'},372010],[3C976196-C403-D785-9A5D-77F104A22616,{'file': '/config/sdcardfs/com.bloketech.lockwatch/appid'},191025],[841D4E73-EF8A-118A-46EC-6B19B61E6035,{'file': '/dev/ashmem'},303411],[BEA17FF6-2475-4B0C-F2BF-C0C0B3C45EB7,{'file': '/config/sdcardfs/de.belu.appstarter/appid'},191031],[958CF3EE-D70C-E7A7-FBE1-4D077AC9434D,{'file': '/data/local/tmp'},285933],[5F98350F-9777-B278-51CC-4C036C930B34,{'file': '/data/data/com.android.providers.contacts/databases/calllog.db'},190289],[D06CF305-6E87-32CC-2CC8-E08F9147E8D5,{'file': '/data/data/com.android.providers.media/databases/external.db'},190035],[492195F2-9BCD-9D86-5019-4EFC997DCA12,{'file': '/dev/__properties__/u:object_r:system_prop:s0'},177245],[B2FB504A-86EA-BC2E-D9FF-47FB5926A75E,{'file': '/system/bin/toybox'},285993]",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "style": "attack_summary_files_variant2"
+    }
+  },
+  {
+    "question": "Give me the process identifiers related to the Clearscope E5 intrusions.",
+    "answer": "Give me the process identifiers related to the Clearscope E5 intrusions.",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "style": "attack_summary_processes_ids_variant2"
+    }
+  },
+  {
+    "question": "Show the behavior and IDs of attacker processes in the Clearscope E5 attacks. (query the postgres database)",
+    "answer": "[00000000-0000-0000-0000-0000013B8936,{'file': 'None /data/data/de.belu.appstarter/busybox'},144570],[EDCC04F8-D0E9-E47C-469F-FE9E1DC9EA90,{'file': '/config/sdcardfs/de.belu.appstarter/appid'},313036],[CCA8A014-940A-E8AF-47E5-923F728DAB7F,{'file': '/data/data/de.belu.appstarter/busybox'},371985],[206E3D40-0ED4-6F12-6DDD-D302CC82A81F,{'file': '/config/sdcardfs/com.bloketech.lockwatch/appid'},309857],[97064057-300B-2370-A39B-5D561358DC01,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA=='},371938],[585890CB-8C41-7A15-471C-D20B479B42DD,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/base.apk'},371939],[A01F8E07-A41D-A090-EAB2-214C52197DB1,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/lib'},371940],[CF9CA4D4-353A-A83F-31B0-D2DF30C99981,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/oat/arm64/base.odex'},371941],[760AC925-FB1C-371E-F989-229E48A18A90,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/oat/arm64/base.vdex'},371942],[00000000-0000-0000-0000-0000013B625A,{'file': 'None de.belu.appstarter'},144560],[3C976196-C403-D785-9A5D-77F104A22616,{'file': '/config/sdcardfs/com.bloketech.lockwatch/appid'},191025],[00000000-0000-0000-0000-0000013B68A4,{'file': 'None /data/data/de.belu.appstarter/busybox'},144563],[BEA17FF6-2475-4B0C-F2BF-C0C0B3C45EB7,{'file': '/config/sdcardfs/de.belu.appstarter/appid'},191031],[00000000-0000-0000-0000-0000013B88E6,{'file': 'None /data/data/de.belu.appstarter/busybox'},144568],[00000000-0000-0000-0000-0000013B68EC,{'file': 'None /data/data/de.belu.appstarter/busybox'},144564],[00000000-0000-0000-0000-000001BEEC12,{'file': 'None /data/local/tmp/tester'},126480],[00000000-0000-0000-0000-000001BEEBCA,{'file': 'None /data/local/tmp/tester'},126479],[00000000-0000-0000-0000-000001BEEAE2,{'file': 'None /data/local/tmp/tester'},126476],[00000000-0000-0000-0000-000001BEEB2A,{'file': 'None /data/local/tmp/tester'},126477]",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "style": "attacker_process_behavior_variant2"
+    }
+  },
+  {
+    "question": "Which processes were executed in the Clearscope E5 compromises?",
+    "answer": "Which processes were executed in the Clearscope E5 compromises?",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "style": "attack_summary_processes_variant3"
+    }
+  },
+  {
+    "question": "Which files were touched in the Clearscope E5 compromises? (query the postgres database)",
+    "answer": "[E12A36E1-620A-2C2A-AAC6-CEA557025A0F,{'file': '/config/sdcardfs/com.android.providers.contacts/appid'},189313],[EDCC04F8-D0E9-E47C-469F-FE9E1DC9EA90,{'file': '/config/sdcardfs/de.belu.appstarter/appid'},313036],[CCA8A014-940A-E8AF-47E5-923F728DAB7F,{'file': '/data/data/de.belu.appstarter/busybox'},371985],[B3A43F54-A451-8D84-70F0-B5786851EC19,{'file': '/system/bin/toybox'},371986],[A725D5CE-B225-C4DB-09E4-4A6154D055F2,{'file': '/config/sdcardfs/com.android.providers.contacts/appid'},308184],[206E3D40-0ED4-6F12-6DDD-D302CC82A81F,{'file': '/config/sdcardfs/com.bloketech.lockwatch/appid'},309857],[97064057-300B-2370-A39B-5D561358DC01,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA=='},371938],[585890CB-8C41-7A15-471C-D20B479B42DD,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/base.apk'},371939],[A01F8E07-A41D-A090-EAB2-214C52197DB1,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/lib'},371940],[CF9CA4D4-353A-A83F-31B0-D2DF30C99981,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/oat/arm64/base.odex'},371941],[760AC925-FB1C-371E-F989-229E48A18A90,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/oat/arm64/base.vdex'},371942],[3D195FF6-B676-5F15-0C14-DC623817DE4A,{'file': '/dev/msm_g711tlaw'},372010],[3C976196-C403-D785-9A5D-77F104A22616,{'file': '/config/sdcardfs/com.bloketech.lockwatch/appid'},191025],[841D4E73-EF8A-118A-46EC-6B19B61E6035,{'file': '/dev/ashmem'},303411],[BEA17FF6-2475-4B0C-F2BF-C0C0B3C45EB7,{'file': '/config/sdcardfs/de.belu.appstarter/appid'},191031],[958CF3EE-D70C-E7A7-FBE1-4D077AC9434D,{'file': '/data/local/tmp'},285933],[5F98350F-9777-B278-51CC-4C036C930B34,{'file': '/data/data/com.android.providers.contacts/databases/calllog.db'},190289],[D06CF305-6E87-32CC-2CC8-E08F9147E8D5,{'file': '/data/data/com.android.providers.media/databases/external.db'},190035],[492195F2-9BCD-9D86-5019-4EFC997DCA12,{'file': '/dev/__properties__/u:object_r:system_prop:s0'},177245],[B2FB504A-86EA-BC2E-D9FF-47FB5926A75E,{'file': '/system/bin/toybox'},285993]",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "style": "attack_summary_files_variant3"
+    }
+  },
+  {
+    "question": "List all process labels and their IDs from the Clearscope E5 attacks.",
+    "answer": "List all process labels and their IDs from the Clearscope E5 attacks.",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "style": "attack_summary_processes_ids_variant3"
+    }
+  },
+  {
+    "question": "Describe how the attacker processes behaved in the Clearscope E5 cases. (query the postgres database)",
+    "answer": "[00000000-0000-0000-0000-0000013B8936,{'file': 'None /data/data/de.belu.appstarter/busybox'},144570],[EDCC04F8-D0E9-E47C-469F-FE9E1DC9EA90,{'file': '/config/sdcardfs/de.belu.appstarter/appid'},313036],[CCA8A014-940A-E8AF-47E5-923F728DAB7F,{'file': '/data/data/de.belu.appstarter/busybox'},371985],[206E3D40-0ED4-6F12-6DDD-D302CC82A81F,{'file': '/config/sdcardfs/com.bloketech.lockwatch/appid'},309857],[97064057-300B-2370-A39B-5D561358DC01,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA=='},371938],[585890CB-8C41-7A15-471C-D20B479B42DD,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/base.apk'},371939],[A01F8E07-A41D-A090-EAB2-214C52197DB1,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/lib'},371940],[CF9CA4D4-353A-A83F-31B0-D2DF30C99981,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/oat/arm64/base.odex'},371941],[760AC925-FB1C-371E-F989-229E48A18A90,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/oat/arm64/base.vdex'},371942],[00000000-0000-0000-0000-0000013B625A,{'file': 'None de.belu.appstarter'},144560],[3C976196-C403-D785-9A5D-77F104A22616,{'file': '/config/sdcardfs/com.bloketech.lockwatch/appid'},191025],[00000000-0000-0000-0000-0000013B68A4,{'file': 'None /data/data/de.belu.appstarter/busybox'},144563],[BEA17FF6-2475-4B0C-F2BF-C0C0B3C45EB7,{'file': '/config/sdcardfs/de.belu.appstarter/appid'},191031],[00000000-0000-0000-0000-0000013B88E6,{'file': 'None /data/data/de.belu.appstarter/busybox'},144568],[00000000-0000-0000-0000-0000013B68EC,{'file': 'None /data/data/de.belu.appstarter/busybox'},144564],[00000000-0000-0000-0000-000001BEEC12,{'file': 'None /data/local/tmp/tester'},126480],[00000000-0000-0000-0000-000001BEEBCA,{'file': 'None /data/local/tmp/tester'},126479],[00000000-0000-0000-0000-000001BEEAE2,{'file': 'None /data/local/tmp/tester'},126476],[00000000-0000-0000-0000-000001BEEB2A,{'file': 'None /data/local/tmp/tester'},126477]",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "style": "attacker_process_behavior_variant3"
+    }
+  },
+  {
+    "question": "Enumerate all processes in the Clearscope E5 campaign.",
+    "answer": "Enumerate all processes in the Clearscope E5 campaign.",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "style": "attack_summary_processes_variant4"
+    }
+  },
+  {
+    "question": "Enumerate all files in the Clearscope E5 campaign. (query the postgres database)",
+    "answer": "[E12A36E1-620A-2C2A-AAC6-CEA557025A0F,{'file': '/config/sdcardfs/com.android.providers.contacts/appid'},189313],[EDCC04F8-D0E9-E47C-469F-FE9E1DC9EA90,{'file': '/config/sdcardfs/de.belu.appstarter/appid'},313036],[CCA8A014-940A-E8AF-47E5-923F728DAB7F,{'file': '/data/data/de.belu.appstarter/busybox'},371985],[B3A43F54-A451-8D84-70F0-B5786851EC19,{'file': '/system/bin/toybox'},371986],[A725D5CE-B225-C4DB-09E4-4A6154D055F2,{'file': '/config/sdcardfs/com.android.providers.contacts/appid'},308184],[206E3D40-0ED4-6F12-6DDD-D302CC82A81F,{'file': '/config/sdcardfs/com.bloketech.lockwatch/appid'},309857],[97064057-300B-2370-A39B-5D561358DC01,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA=='},371938],[585890CB-8C41-7A15-471C-D20B479B42DD,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/base.apk'},371939],[A01F8E07-A41D-A090-EAB2-214C52197DB1,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/lib'},371940],[CF9CA4D4-353A-A83F-31B0-D2DF30C99981,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/oat/arm64/base.odex'},371941],[760AC925-FB1C-371E-F989-229E48A18A90,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/oat/arm64/base.vdex'},371942],[3D195FF6-B676-5F15-0C14-DC623817DE4A,{'file': '/dev/msm_g711tlaw'},372010],[3C976196-C403-D785-9A5D-77F104A22616,{'file': '/config/sdcardfs/com.bloketech.lockwatch/appid'},191025],[841D4E73-EF8A-118A-46EC-6B19B61E6035,{'file': '/dev/ashmem'},303411],[BEA17FF6-2475-4B0C-F2BF-C0C0B3C45EB7,{'file': '/config/sdcardfs/de.belu.appstarter/appid'},191031],[958CF3EE-D70C-E7A7-FBE1-4D077AC9434D,{'file': '/data/local/tmp'},285933],[5F98350F-9777-B278-51CC-4C036C930B34,{'file': '/data/data/com.android.providers.contacts/databases/calllog.db'},190289],[D06CF305-6E87-32CC-2CC8-E08F9147E8D5,{'file': '/data/data/com.android.providers.media/databases/external.db'},190035],[492195F2-9BCD-9D86-5019-4EFC997DCA12,{'file': '/dev/__properties__/u:object_r:system_prop:s0'},177245],[B2FB504A-86EA-BC2E-D9FF-47FB5926A75E,{'file': '/system/bin/toybox'},285993]",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "style": "attack_summary_files_variant4"
+    }
+  },
+  {
+    "question": "Extract the process IDs associated with the Clearscope E5 attacks.",
+    "answer": "Extract the process IDs associated with the Clearscope E5 attacks.",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "style": "attack_summary_processes_ids_variant4"
+    }
+  },
+  {
+    "question": "Detail the attacker process behavior with IDs during the Clearscope E5 attacks. (query the postgres database)",
+    "answer": "[00000000-0000-0000-0000-0000013B8936,{'file': 'None /data/data/de.belu.appstarter/busybox'},144570],[EDCC04F8-D0E9-E47C-469F-FE9E1DC9EA90,{'file': '/config/sdcardfs/de.belu.appstarter/appid'},313036],[CCA8A014-940A-E8AF-47E5-923F728DAB7F,{'file': '/data/data/de.belu.appstarter/busybox'},371985],[206E3D40-0ED4-6F12-6DDD-D302CC82A81F,{'file': '/config/sdcardfs/com.bloketech.lockwatch/appid'},309857],[97064057-300B-2370-A39B-5D561358DC01,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA=='},371938],[585890CB-8C41-7A15-471C-D20B479B42DD,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/base.apk'},371939],[A01F8E07-A41D-A090-EAB2-214C52197DB1,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/lib'},371940],[CF9CA4D4-353A-A83F-31B0-D2DF30C99981,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/oat/arm64/base.odex'},371941],[760AC925-FB1C-371E-F989-229E48A18A90,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/oat/arm64/base.vdex'},371942],[00000000-0000-0000-0000-0000013B625A,{'file': 'None de.belu.appstarter'},144560],[3C976196-C403-D785-9A5D-77F104A22616,{'file': '/config/sdcardfs/com.bloketech.lockwatch/appid'},191025],[00000000-0000-0000-0000-0000013B68A4,{'file': 'None /data/data/de.belu.appstarter/busybox'},144563],[BEA17FF6-2475-4B0C-F2BF-C0C0B3C45EB7,{'file': '/config/sdcardfs/de.belu.appstarter/appid'},191031],[00000000-0000-0000-0000-0000013B88E6,{'file': 'None /data/data/de.belu.appstarter/busybox'},144568],[00000000-0000-0000-0000-0000013B68EC,{'file': 'None /data/data/de.belu.appstarter/busybox'},144564],[00000000-0000-0000-0000-000001BEEC12,{'file': 'None /data/local/tmp/tester'},126480],[00000000-0000-0000-0000-000001BEEBCA,{'file': 'None /data/local/tmp/tester'},126479],[00000000-0000-0000-0000-000001BEEAE2,{'file': 'None /data/local/tmp/tester'},126476],[00000000-0000-0000-0000-000001BEEB2A,{'file': 'None /data/local/tmp/tester'},126477]",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "style": "attacker_process_behavior_variant4"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `189313`? (query the postgres database)",
+    "answer": "E12A36E1-620A-2C2A-AAC6-CEA557025A0F,{'file': '/config/sdcardfs/com.android.providers.contacts/appid'},189313",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `E12A36E1-620A-2C2A-AAC6-CEA557025A0F`? (query the postgres database)",
+    "answer": "E12A36E1-620A-2C2A-AAC6-CEA557025A0F,{'file': '/config/sdcardfs/com.android.providers.contacts/appid'},189313",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `189313`? (query the postgres database)",
+    "answer": "E12A36E1-620A-2C2A-AAC6-CEA557025A0F,{'file': '/config/sdcardfs/com.android.providers.contacts/appid'},189313",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `143173`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-0000013240C8,{'process': 'None system_server'},143173",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `00000000-0000-0000-0000-0000013240C8`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-0000013240C8,{'process': 'None system_server'},143173",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `143173`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-0000013240C8,{'process': 'None system_server'},143173",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `144570`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-0000013B8936,{'file': 'None /data/data/de.belu.appstarter/busybox'},144570",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `00000000-0000-0000-0000-0000013B8936`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-0000013B8936,{'file': 'None /data/data/de.belu.appstarter/busybox'},144570",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `144570`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-0000013B8936,{'file': 'None /data/data/de.belu.appstarter/busybox'},144570",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `313036`? (query the postgres database)",
+    "answer": "EDCC04F8-D0E9-E47C-469F-FE9E1DC9EA90,{'file': '/config/sdcardfs/de.belu.appstarter/appid'},313036",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `EDCC04F8-D0E9-E47C-469F-FE9E1DC9EA90`? (query the postgres database)",
+    "answer": "EDCC04F8-D0E9-E47C-469F-FE9E1DC9EA90,{'file': '/config/sdcardfs/de.belu.appstarter/appid'},313036",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `313036`? (query the postgres database)",
+    "answer": "EDCC04F8-D0E9-E47C-469F-FE9E1DC9EA90,{'file': '/config/sdcardfs/de.belu.appstarter/appid'},313036",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `371985`? (query the postgres database)",
+    "answer": "CCA8A014-940A-E8AF-47E5-923F728DAB7F,{'file': '/data/data/de.belu.appstarter/busybox'},371985",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `CCA8A014-940A-E8AF-47E5-923F728DAB7F`? (query the postgres database)",
+    "answer": "CCA8A014-940A-E8AF-47E5-923F728DAB7F,{'file': '/data/data/de.belu.appstarter/busybox'},371985",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `371985`? (query the postgres database)",
+    "answer": "CCA8A014-940A-E8AF-47E5-923F728DAB7F,{'file': '/data/data/de.belu.appstarter/busybox'},371985",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `371986`? (query the postgres database)",
+    "answer": "B3A43F54-A451-8D84-70F0-B5786851EC19,{'file': '/system/bin/toybox'},371986",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `B3A43F54-A451-8D84-70F0-B5786851EC19`? (query the postgres database)",
+    "answer": "B3A43F54-A451-8D84-70F0-B5786851EC19,{'file': '/system/bin/toybox'},371986",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `371986`? (query the postgres database)",
+    "answer": "B3A43F54-A451-8D84-70F0-B5786851EC19,{'file': '/system/bin/toybox'},371986",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `308184`? (query the postgres database)",
+    "answer": "A725D5CE-B225-C4DB-09E4-4A6154D055F2,{'file': '/config/sdcardfs/com.android.providers.contacts/appid'},308184",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `A725D5CE-B225-C4DB-09E4-4A6154D055F2`? (query the postgres database)",
+    "answer": "A725D5CE-B225-C4DB-09E4-4A6154D055F2,{'file': '/config/sdcardfs/com.android.providers.contacts/appid'},308184",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `308184`? (query the postgres database)",
+    "answer": "A725D5CE-B225-C4DB-09E4-4A6154D055F2,{'file': '/config/sdcardfs/com.android.providers.contacts/appid'},308184",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `309857`? (query the postgres database)",
+    "answer": "206E3D40-0ED4-6F12-6DDD-D302CC82A81F,{'file': '/config/sdcardfs/com.bloketech.lockwatch/appid'},309857",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `206E3D40-0ED4-6F12-6DDD-D302CC82A81F`? (query the postgres database)",
+    "answer": "206E3D40-0ED4-6F12-6DDD-D302CC82A81F,{'file': '/config/sdcardfs/com.bloketech.lockwatch/appid'},309857",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `309857`? (query the postgres database)",
+    "answer": "206E3D40-0ED4-6F12-6DDD-D302CC82A81F,{'file': '/config/sdcardfs/com.bloketech.lockwatch/appid'},309857",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `371938`? (query the postgres database)",
+    "answer": "97064057-300B-2370-A39B-5D561358DC01,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA=='},371938",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `97064057-300B-2370-A39B-5D561358DC01`? (query the postgres database)",
+    "answer": "97064057-300B-2370-A39B-5D561358DC01,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA=='},371938",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `371938`? (query the postgres database)",
+    "answer": "97064057-300B-2370-A39B-5D561358DC01,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA=='},371938",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `371939`? (query the postgres database)",
+    "answer": "585890CB-8C41-7A15-471C-D20B479B42DD,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/base.apk'},371939",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `585890CB-8C41-7A15-471C-D20B479B42DD`? (query the postgres database)",
+    "answer": "585890CB-8C41-7A15-471C-D20B479B42DD,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/base.apk'},371939",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `371939`? (query the postgres database)",
+    "answer": "585890CB-8C41-7A15-471C-D20B479B42DD,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/base.apk'},371939",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `371940`? (query the postgres database)",
+    "answer": "A01F8E07-A41D-A090-EAB2-214C52197DB1,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/lib'},371940",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `A01F8E07-A41D-A090-EAB2-214C52197DB1`? (query the postgres database)",
+    "answer": "A01F8E07-A41D-A090-EAB2-214C52197DB1,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/lib'},371940",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `371940`? (query the postgres database)",
+    "answer": "A01F8E07-A41D-A090-EAB2-214C52197DB1,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/lib'},371940",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `371941`? (query the postgres database)",
+    "answer": "CF9CA4D4-353A-A83F-31B0-D2DF30C99981,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/oat/arm64/base.odex'},371941",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `CF9CA4D4-353A-A83F-31B0-D2DF30C99981`? (query the postgres database)",
+    "answer": "CF9CA4D4-353A-A83F-31B0-D2DF30C99981,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/oat/arm64/base.odex'},371941",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `371941`? (query the postgres database)",
+    "answer": "CF9CA4D4-353A-A83F-31B0-D2DF30C99981,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/oat/arm64/base.odex'},371941",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `371942`? (query the postgres database)",
+    "answer": "760AC925-FB1C-371E-F989-229E48A18A90,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/oat/arm64/base.vdex'},371942",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `760AC925-FB1C-371E-F989-229E48A18A90`? (query the postgres database)",
+    "answer": "760AC925-FB1C-371E-F989-229E48A18A90,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/oat/arm64/base.vdex'},371942",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `371942`? (query the postgres database)",
+    "answer": "760AC925-FB1C-371E-F989-229E48A18A90,{'file': '/data/app/de.belu.appstarter-WNmK54ZhNXuzy_Q5DhIuQA==/oat/arm64/base.vdex'},371942",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `144546`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-0000013B358E,{'process': 'None /system/bin/dex2oat'},144546",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `00000000-0000-0000-0000-0000013B358E`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-0000013B358E,{'process': 'None /system/bin/dex2oat'},144546",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `144546`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-0000013B358E,{'process': 'None /system/bin/dex2oat'},144546",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `134630`? (query the postgres database)",
+    "answer": "1B878418-54E9-D085-42F9-9A23918E815F,{'process': 'None kernel'},134630",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `1B878418-54E9-D085-42F9-9A23918E815F`? (query the postgres database)",
+    "answer": "1B878418-54E9-D085-42F9-9A23918E815F,{'process': 'None kernel'},134630",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `134630`? (query the postgres database)",
+    "answer": "1B878418-54E9-D085-42F9-9A23918E815F,{'process': 'None kernel'},134630",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `372010`? (query the postgres database)",
+    "answer": "3D195FF6-B676-5F15-0C14-DC623817DE4A,{'file': '/dev/msm_g711tlaw'},372010",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `3D195FF6-B676-5F15-0C14-DC623817DE4A`? (query the postgres database)",
+    "answer": "3D195FF6-B676-5F15-0C14-DC623817DE4A,{'file': '/dev/msm_g711tlaw'},372010",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `372010`? (query the postgres database)",
+    "answer": "3D195FF6-B676-5F15-0C14-DC623817DE4A,{'file': '/dev/msm_g711tlaw'},372010",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `144560`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-0000013B625A,{'process': 'None de.belu.appstarter'},144560",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `00000000-0000-0000-0000-0000013B625A`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-0000013B625A,{'process': 'None de.belu.appstarter'},144560",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `144560`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-0000013B625A,{'process': 'None de.belu.appstarter'},144560",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `191025`? (query the postgres database)",
+    "answer": "3C976196-C403-D785-9A5D-77F104A22616,{'file': '/config/sdcardfs/com.bloketech.lockwatch/appid'},191025",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `3C976196-C403-D785-9A5D-77F104A22616`? (query the postgres database)",
+    "answer": "3C976196-C403-D785-9A5D-77F104A22616,{'file': '/config/sdcardfs/com.bloketech.lockwatch/appid'},191025",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `191025`? (query the postgres database)",
+    "answer": "3C976196-C403-D785-9A5D-77F104A22616,{'file': '/config/sdcardfs/com.bloketech.lockwatch/appid'},191025",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `303411`? (query the postgres database)",
+    "answer": "841D4E73-EF8A-118A-46EC-6B19B61E6035,{'file': '/dev/ashmem'},303411",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `841D4E73-EF8A-118A-46EC-6B19B61E6035`? (query the postgres database)",
+    "answer": "841D4E73-EF8A-118A-46EC-6B19B61E6035,{'file': '/dev/ashmem'},303411",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `303411`? (query the postgres database)",
+    "answer": "841D4E73-EF8A-118A-46EC-6B19B61E6035,{'file': '/dev/ashmem'},303411",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `144563`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-0000013B68A4,{'file': 'None /data/data/de.belu.appstarter/busybox'},144563",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `00000000-0000-0000-0000-0000013B68A4`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-0000013B68A4,{'file': 'None /data/data/de.belu.appstarter/busybox'},144563",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `144563`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-0000013B68A4,{'file': 'None /data/data/de.belu.appstarter/busybox'},144563",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `144565`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-0000013B6902,{'process': 'None /system/bin/toybox'},144565",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `00000000-0000-0000-0000-0000013B6902`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-0000013B6902,{'process': 'None /system/bin/toybox'},144565",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `144565`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-0000013B6902,{'process': 'None /system/bin/toybox'},144565",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `112117`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-000000F1B964,{'process': 'None system_server'},112117",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `00000000-0000-0000-0000-000000F1B964`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-000000F1B964,{'process': 'None system_server'},112117",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `112117`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-000000F1B964,{'process': 'None system_server'},112117",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `191031`? (query the postgres database)",
+    "answer": "BEA17FF6-2475-4B0C-F2BF-C0C0B3C45EB7,{'file': '/config/sdcardfs/de.belu.appstarter/appid'},191031",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `BEA17FF6-2475-4B0C-F2BF-C0C0B3C45EB7`? (query the postgres database)",
+    "answer": "BEA17FF6-2475-4B0C-F2BF-C0C0B3C45EB7,{'file': '/config/sdcardfs/de.belu.appstarter/appid'},191031",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `191031`? (query the postgres database)",
+    "answer": "BEA17FF6-2475-4B0C-F2BF-C0C0B3C45EB7,{'file': '/config/sdcardfs/de.belu.appstarter/appid'},191031",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `144568`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-0000013B88E6,{'file': 'None /data/data/de.belu.appstarter/busybox'},144568",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `00000000-0000-0000-0000-0000013B88E6`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-0000013B88E6,{'file': 'None /data/data/de.belu.appstarter/busybox'},144568",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `144568`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-0000013B88E6,{'file': 'None /data/data/de.belu.appstarter/busybox'},144568",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `144569`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-0000013B88F2,{'process': 'None /system/bin/toybox'},144569",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `00000000-0000-0000-0000-0000013B88F2`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-0000013B88F2,{'process': 'None /system/bin/toybox'},144569",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `144569`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-0000013B88F2,{'process': 'None /system/bin/toybox'},144569",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `144564`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-0000013B68EC,{'file': 'None /data/data/de.belu.appstarter/busybox'},144564",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `00000000-0000-0000-0000-0000013B68EC`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-0000013B68EC,{'file': 'None /data/data/de.belu.appstarter/busybox'},144564",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `144564`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-0000013B68EC,{'file': 'None /data/data/de.belu.appstarter/busybox'},144564",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_appstarter_0515.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `126464`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-000001BE6224,{'process': 'None /system/bin/toybox'},126464",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_lockwatch_0517.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `00000000-0000-0000-0000-000001BE6224`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-000001BE6224,{'process': 'None /system/bin/toybox'},126464",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_lockwatch_0517.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `126464`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-000001BE6224,{'process': 'None /system/bin/toybox'},126464",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_lockwatch_0517.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `126465`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-000001BE6298,{'process': 'None /system/bin/toybox'},126465",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_lockwatch_0517.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `00000000-0000-0000-0000-000001BE6298`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-000001BE6298,{'process': 'None /system/bin/toybox'},126465",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_lockwatch_0517.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `126465`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-000001BE6298,{'process': 'None /system/bin/toybox'},126465",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_lockwatch_0517.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `126468`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-000001BE635A,{'process': 'None /system/bin/toybox'},126468",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_lockwatch_0517.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `00000000-0000-0000-0000-000001BE635A`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-000001BE635A,{'process': 'None /system/bin/toybox'},126468",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_lockwatch_0517.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `126468`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-000001BE635A,{'process': 'None /system/bin/toybox'},126468",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_lockwatch_0517.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `126469`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-000001BE6A6A,{'process': 'None /system/bin/toybox'},126469",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_lockwatch_0517.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `00000000-0000-0000-0000-000001BE6A6A`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-000001BE6A6A,{'process': 'None /system/bin/toybox'},126469",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_lockwatch_0517.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `126469`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-000001BE6A6A,{'process': 'None /system/bin/toybox'},126469",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_lockwatch_0517.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `126470`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-000001BE6AB6,{'process': 'None /system/bin/toybox'},126470",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_lockwatch_0517.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `00000000-0000-0000-0000-000001BE6AB6`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-000001BE6AB6,{'process': 'None /system/bin/toybox'},126470",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_lockwatch_0517.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `126470`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-000001BE6AB6,{'process': 'None /system/bin/toybox'},126470",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_lockwatch_0517.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `126473`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-000001BE6BA2,{'process': 'None /system/bin/toybox'},126473",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_lockwatch_0517.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `00000000-0000-0000-0000-000001BE6BA2`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-000001BE6BA2,{'process': 'None /system/bin/toybox'},126473",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_lockwatch_0517.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `126473`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-000001BE6BA2,{'process': 'None /system/bin/toybox'},126473",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_lockwatch_0517.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `126474`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-000001BE6BE8,{'process': 'None /system/bin/toybox'},126474",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_lockwatch_0517.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `00000000-0000-0000-0000-000001BE6BE8`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-000001BE6BE8,{'process': 'None /system/bin/toybox'},126474",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_lockwatch_0517.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `126474`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-000001BE6BE8,{'process': 'None /system/bin/toybox'},126474",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_lockwatch_0517.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `126475`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-000001BE6C4C,{'process': 'None /system/bin/toybox'},126475",
+    "metadata": {
+      "dataset": "CLEARSCOPE-E5",
+      "attack": "Clearscope_E5",
+      "source_csv": "node_clearscope_e5_lockwatch_0517.csv",
+      "style": "label_for_node_id"
+    }
+  }
+]

@@ -1,0 +1,1182 @@
+[
+  {
+    "question": "For the Cadets E5 Drakon APT backdoor attack what processes were involved?",
+    "answer": "For the Cadets E5 Drakon APT backdoor attack what processes were involved?",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "style": "attack_summary_processes"
+    }
+  },
+  {
+    "question": "For the Cadets E5 Drakon APT backdoor attack what files were involved? (query the postgres database)",
+    "answer": "[908C1871-9556-355C-9695-1D084C35A52A,{'file': 'None'},6795844],[0CE6DEF9-CAA1-795F-A1CA-8B642F79D07D,{'file': 'None'},6864029],[A6F2F9E7-6EBD-E25B-BD6E-94157BE27558,{'file': 'None'},6800480],[EDAD853A-31D9-ED54-9931-889CC4ED15B6,{'file': 'None'},6809326],[416AB837-8E42-6D58-828E-6976586D8E68,{'file': 'None'},6798065],[ED281817-20F6-7E52-B620-7E7B827E05AF,{'file': 'None'},6796550],[C0E60490-62BE-7B5A-BE62-6F2DBA7BA087,{'file': 'None'},6795842],[908C1871-9556-355C-9695-1D084C35A52A,{'file': 'None'},6795844],[28B1A6F9-C916-3251-96C9-2D1EA1327749,{'file': '/etc/passwd'},6879679],[EDAD853A-31D9-ED54-9931-889CC4ED15B6,{'file': 'None'},6809326],[1633500B-D34B-8058-8BD3-ABB7D880915E,{'file': 'None'},6796541]",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "style": "attack_summary_files"
+    }
+  },
+  {
+    "question": "For the Cadets E5 Drakon APT backdoor attack what processes were involved and their id?",
+    "answer": "For the Cadets E5 Drakon APT backdoor attack what processes were involved and their id?",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "style": "attack_summary_processes_with_id"
+    }
+  },
+  {
+    "question": "For the Cadets E5 Drakon APT backdoor attack how did the attacker's process behave and their id? (query the postgres database)",
+    "answer": "[00F33638-7043-11E9-B41B-D4AE52C1DBD3,{'process': 'None nginx'},238149],[00F3278E-7043-11E9-B41B-D4AE52C1DBD3,{'process': 'None nginx'},243720],[00F2FDB9-7043-11E9-B41B-D4AE52C1DBD3,{'process': 'None nginx'},3541731],[B3BE35BB-7042-11E9-A28B-D4AE52C1DBD3,{'process': 'None nginx'},238518],[1E2E3C6D-77E5-11E9-A28B-D4AE52C1DBD3,{'process': 'None nginx'},738325],[444EDBB8-77E4-11E9-B41B-D4AE52C1DBD3,{'process': 'None nginx'},746033]",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "style": "attacker_process_behavior"
+    }
+  },
+  {
+    "question": "List all processes that participated in the Cadets E5 Drakon APT attack.",
+    "answer": "List all processes that participated in the Cadets E5 Drakon APT attack.",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "style": "attack_summary_processes_variant1"
+    }
+  },
+  {
+    "question": "Which files are linked to the Cadets E5 Drakon APT attack? (query the postgres database)",
+    "answer": "[908C1871-9556-355C-9695-1D084C35A52A,{'file': 'None'},6795844],[0CE6DEF9-CAA1-795F-A1CA-8B642F79D07D,{'file': 'None'},6864029],[A6F2F9E7-6EBD-E25B-BD6E-94157BE27558,{'file': 'None'},6800480],[EDAD853A-31D9-ED54-9931-889CC4ED15B6,{'file': 'None'},6809326],[416AB837-8E42-6D58-828E-6976586D8E68,{'file': 'None'},6798065],[ED281817-20F6-7E52-B620-7E7B827E05AF,{'file': 'None'},6796550],[C0E60490-62BE-7B5A-BE62-6F2DBA7BA087,{'file': 'None'},6795842],[908C1871-9556-355C-9695-1D084C35A52A,{'file': 'None'},6795844],[28B1A6F9-C916-3251-96C9-2D1EA1327749,{'file': '/etc/passwd'},6879679],[EDAD853A-31D9-ED54-9931-889CC4ED15B6,{'file': 'None'},6809326],[1633500B-D34B-8058-8BD3-ABB7D880915E,{'file': 'None'},6796541]",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "style": "attack_summary_files_variant1"
+    }
+  },
+  {
+    "question": "Provide the IDs of processes related to the Cadets E5 Drakon APT attack.",
+    "answer": "Provide the IDs of processes related to the Cadets E5 Drakon APT attack.",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "style": "attack_summary_processes_ids_variant1"
+    }
+  },
+  {
+    "question": "How did the nginx/drakon processes act during the Cadets E5 Drakon APT attack? (query the postgres database)",
+    "answer": "[00F33638-7043-11E9-B41B-D4AE52C1DBD3,{'process': 'None nginx'},238149],[00F3278E-7043-11E9-B41B-D4AE52C1DBD3,{'process': 'None nginx'},243720],[00F2FDB9-7043-11E9-B41B-D4AE52C1DBD3,{'process': 'None nginx'},3541731],[B3BE35BB-7042-11E9-A28B-D4AE52C1DBD3,{'process': 'None nginx'},238518],[1E2E3C6D-77E5-11E9-A28B-D4AE52C1DBD3,{'process': 'None nginx'},738325],[444EDBB8-77E4-11E9-B41B-D4AE52C1DBD3,{'process': 'None nginx'},746033]",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "style": "attacker_process_behavior_variant1"
+    }
+  },
+  {
+    "question": "Summarize all processes observed in the Cadets E5 Drakon APT incident.",
+    "answer": "Summarize all processes observed in the Cadets E5 Drakon APT incident.",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "style": "attack_summary_processes_variant2"
+    }
+  },
+  {
+    "question": "Summarize all files observed in the Cadets E5 Drakon APT incident. (query the postgres database)",
+    "answer": "[908C1871-9556-355C-9695-1D084C35A52A,{'file': 'None'},6795844],[0CE6DEF9-CAA1-795F-A1CA-8B642F79D07D,{'file': 'None'},6864029],[A6F2F9E7-6EBD-E25B-BD6E-94157BE27558,{'file': 'None'},6800480],[EDAD853A-31D9-ED54-9931-889CC4ED15B6,{'file': 'None'},6809326],[416AB837-8E42-6D58-828E-6976586D8E68,{'file': 'None'},6798065],[ED281817-20F6-7E52-B620-7E7B827E05AF,{'file': 'None'},6796550],[C0E60490-62BE-7B5A-BE62-6F2DBA7BA087,{'file': 'None'},6795842],[908C1871-9556-355C-9695-1D084C35A52A,{'file': 'None'},6795844],[28B1A6F9-C916-3251-96C9-2D1EA1327749,{'file': '/etc/passwd'},6879679],[EDAD853A-31D9-ED54-9931-889CC4ED15B6,{'file': 'None'},6809326],[1633500B-D34B-8058-8BD3-ABB7D880915E,{'file': 'None'},6796541]",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "style": "attack_summary_files_variant2"
+    }
+  },
+  {
+    "question": "Give me the process identifiers related to the Cadets E5 Drakon APT intrusion.",
+    "answer": "Give me the process identifiers related to the Cadets E5 Drakon APT intrusion.",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "style": "attack_summary_processes_ids_variant2"
+    }
+  },
+  {
+    "question": "Show the behavior and IDs of attacker processes in the Cadets E5 Drakon APT attack. (query the postgres database)",
+    "answer": "[00F33638-7043-11E9-B41B-D4AE52C1DBD3,{'process': 'None nginx'},238149],[00F3278E-7043-11E9-B41B-D4AE52C1DBD3,{'process': 'None nginx'},243720],[00F2FDB9-7043-11E9-B41B-D4AE52C1DBD3,{'process': 'None nginx'},3541731],[B3BE35BB-7042-11E9-A28B-D4AE52C1DBD3,{'process': 'None nginx'},238518],[1E2E3C6D-77E5-11E9-A28B-D4AE52C1DBD3,{'process': 'None nginx'},738325],[444EDBB8-77E4-11E9-B41B-D4AE52C1DBD3,{'process': 'None nginx'},746033]",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "style": "attacker_process_behavior_variant2"
+    }
+  },
+  {
+    "question": "Which processes were executed in the Cadets E5 Drakon APT compromise?",
+    "answer": "Which processes were executed in the Cadets E5 Drakon APT compromise?",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "style": "attack_summary_processes_variant3"
+    }
+  },
+  {
+    "question": "Which files were touched in the Cadets E5 Drakon APT compromise? (query the postgres database)",
+    "answer": "[908C1871-9556-355C-9695-1D084C35A52A,{'file': 'None'},6795844],[0CE6DEF9-CAA1-795F-A1CA-8B642F79D07D,{'file': 'None'},6864029],[A6F2F9E7-6EBD-E25B-BD6E-94157BE27558,{'file': 'None'},6800480],[EDAD853A-31D9-ED54-9931-889CC4ED15B6,{'file': 'None'},6809326],[416AB837-8E42-6D58-828E-6976586D8E68,{'file': 'None'},6798065],[ED281817-20F6-7E52-B620-7E7B827E05AF,{'file': 'None'},6796550],[C0E60490-62BE-7B5A-BE62-6F2DBA7BA087,{'file': 'None'},6795842],[908C1871-9556-355C-9695-1D084C35A52A,{'file': 'None'},6795844],[28B1A6F9-C916-3251-96C9-2D1EA1327749,{'file': '/etc/passwd'},6879679],[EDAD853A-31D9-ED54-9931-889CC4ED15B6,{'file': 'None'},6809326],[1633500B-D34B-8058-8BD3-ABB7D880915E,{'file': 'None'},6796541]",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "style": "attack_summary_files_variant3"
+    }
+  },
+  {
+    "question": "List all process labels and their IDs from the Cadets E5 Drakon APT attack.",
+    "answer": "List all process labels and their IDs from the Cadets E5 Drakon APT attack.",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "style": "attack_summary_processes_ids_variant3"
+    }
+  },
+  {
+    "question": "Describe how the attacker’s nginx/drakon process behaved in the Cadets E5 Drakon APT case. (query the postgres database)",
+    "answer": "[00F33638-7043-11E9-B41B-D4AE52C1DBD3,{'process': 'None nginx'},238149],[00F3278E-7043-11E9-B41B-D4AE52C1DBD3,{'process': 'None nginx'},243720],[00F2FDB9-7043-11E9-B41B-D4AE52C1DBD3,{'process': 'None nginx'},3541731],[B3BE35BB-7042-11E9-A28B-D4AE52C1DBD3,{'process': 'None nginx'},238518],[1E2E3C6D-77E5-11E9-A28B-D4AE52C1DBD3,{'process': 'None nginx'},738325],[444EDBB8-77E4-11E9-B41B-D4AE52C1DBD3,{'process': 'None nginx'},746033]",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "style": "attacker_process_behavior_variant3"
+    }
+  },
+  {
+    "question": "Enumerate all processes in the Cadets E5 Drakon APT campaign.",
+    "answer": "Enumerate all processes in the Cadets E5 Drakon APT campaign.",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "style": "attack_summary_processes_variant4"
+    }
+  },
+  {
+    "question": "Enumerate all files in the Cadets E5 Drakon APT campaign. (query the postgres database)",
+    "answer": "[908C1871-9556-355C-9695-1D084C35A52A,{'file': 'None'},6795844],[0CE6DEF9-CAA1-795F-A1CA-8B642F79D07D,{'file': 'None'},6864029],[A6F2F9E7-6EBD-E25B-BD6E-94157BE27558,{'file': 'None'},6800480],[EDAD853A-31D9-ED54-9931-889CC4ED15B6,{'file': 'None'},6809326],[416AB837-8E42-6D58-828E-6976586D8E68,{'file': 'None'},6798065],[ED281817-20F6-7E52-B620-7E7B827E05AF,{'file': 'None'},6796550],[C0E60490-62BE-7B5A-BE62-6F2DBA7BA087,{'file': 'None'},6795842],[908C1871-9556-355C-9695-1D084C35A52A,{'file': 'None'},6795844],[28B1A6F9-C916-3251-96C9-2D1EA1327749,{'file': '/etc/passwd'},6879679],[EDAD853A-31D9-ED54-9931-889CC4ED15B6,{'file': 'None'},6809326],[1633500B-D34B-8058-8BD3-ABB7D880915E,{'file': 'None'},6796541]",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "style": "attack_summary_files_variant4"
+    }
+  },
+  {
+    "question": "Extract the process IDs associated with the Cadets E5 Drakon APT attack.",
+    "answer": "Extract the process IDs associated with the Cadets E5 Drakon APT attack.",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "style": "attack_summary_processes_ids_variant4"
+    }
+  },
+  {
+    "question": "Detail the attacker process behavior with IDs during the Cadets E5 Drakon APT attack. (query the postgres database)",
+    "answer": "[00F33638-7043-11E9-B41B-D4AE52C1DBD3,{'process': 'None nginx'},238149],[00F3278E-7043-11E9-B41B-D4AE52C1DBD3,{'process': 'None nginx'},243720],[00F2FDB9-7043-11E9-B41B-D4AE52C1DBD3,{'process': 'None nginx'},3541731],[B3BE35BB-7042-11E9-A28B-D4AE52C1DBD3,{'process': 'None nginx'},238518],[1E2E3C6D-77E5-11E9-A28B-D4AE52C1DBD3,{'process': 'None nginx'},738325],[444EDBB8-77E4-11E9-B41B-D4AE52C1DBD3,{'process': 'None nginx'},746033]",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "style": "attacker_process_behavior_variant4"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `238077`? (query the postgres database)",
+    "answer": "DFB6458C-77DE-11E9-B129-6C2B597E484C,{'process': 'None dd'},238077",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `DFB6458C-77DE-11E9-B129-6C2B597E484C`? (query the postgres database)",
+    "answer": "DFB6458C-77DE-11E9-B129-6C2B597E484C,{'process': 'None dd'},238077",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `238077`? (query the postgres database)",
+    "answer": "DFB6458C-77DE-11E9-B129-6C2B597E484C,{'process': 'None dd'},238077",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `6795844`? (query the postgres database)",
+    "answer": "908C1871-9556-355C-9695-1D084C35A52A,{'file': 'None'},6795844",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `908C1871-9556-355C-9695-1D084C35A52A`? (query the postgres database)",
+    "answer": "908C1871-9556-355C-9695-1D084C35A52A,{'file': 'None'},6795844",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `6795844`? (query the postgres database)",
+    "answer": "908C1871-9556-355C-9695-1D084C35A52A,{'file': 'None'},6795844",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `238149`? (query the postgres database)",
+    "answer": "00F33638-7043-11E9-B41B-D4AE52C1DBD3,{'process': 'None nginx'},238149",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `00F33638-7043-11E9-B41B-D4AE52C1DBD3`? (query the postgres database)",
+    "answer": "00F33638-7043-11E9-B41B-D4AE52C1DBD3,{'process': 'None nginx'},238149",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `238149`? (query the postgres database)",
+    "answer": "00F33638-7043-11E9-B41B-D4AE52C1DBD3,{'process': 'None nginx'},238149",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `243720`? (query the postgres database)",
+    "answer": "00F3278E-7043-11E9-B41B-D4AE52C1DBD3,{'process': 'None nginx'},243720",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `00F3278E-7043-11E9-B41B-D4AE52C1DBD3`? (query the postgres database)",
+    "answer": "00F3278E-7043-11E9-B41B-D4AE52C1DBD3,{'process': 'None nginx'},243720",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `243720`? (query the postgres database)",
+    "answer": "00F3278E-7043-11E9-B41B-D4AE52C1DBD3,{'process': 'None nginx'},243720",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `3535385`? (query the postgres database)",
+    "answer": "C45124D6-77E1-11E9-B41B-D4AE52C1DBD3,{'process': 'None hostname'},3535385",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `C45124D6-77E1-11E9-B41B-D4AE52C1DBD3`? (query the postgres database)",
+    "answer": "C45124D6-77E1-11E9-B41B-D4AE52C1DBD3,{'process': 'None hostname'},3535385",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `3535385`? (query the postgres database)",
+    "answer": "C45124D6-77E1-11E9-B41B-D4AE52C1DBD3,{'process': 'None hostname'},3535385",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `6864029`? (query the postgres database)",
+    "answer": "0CE6DEF9-CAA1-795F-A1CA-8B642F79D07D,{'file': 'None'},6864029",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `0CE6DEF9-CAA1-795F-A1CA-8B642F79D07D`? (query the postgres database)",
+    "answer": "0CE6DEF9-CAA1-795F-A1CA-8B642F79D07D,{'file': 'None'},6864029",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `6864029`? (query the postgres database)",
+    "answer": "0CE6DEF9-CAA1-795F-A1CA-8B642F79D07D,{'file': 'None'},6864029",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `111583`? (query the postgres database)",
+    "answer": "CED86807-77E2-11E9-A28B-D4AE52C1DBD3,{'netflow': '128.55.12.51:80->128.55.12.167:58356'},111583",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `CED86807-77E2-11E9-A28B-D4AE52C1DBD3`? (query the postgres database)",
+    "answer": "CED86807-77E2-11E9-A28B-D4AE52C1DBD3,{'netflow': '128.55.12.51:80->128.55.12.167:58356'},111583",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `111583`? (query the postgres database)",
+    "answer": "CED86807-77E2-11E9-A28B-D4AE52C1DBD3,{'netflow': '128.55.12.51:80->128.55.12.167:58356'},111583",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `111584`? (query the postgres database)",
+    "answer": "CED88597-77E2-11E9-A28B-D4AE52C1DBD3,{'netflow': '128.55.12.51:40039->98.23.182.25:80'},111584",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `CED88597-77E2-11E9-A28B-D4AE52C1DBD3`? (query the postgres database)",
+    "answer": "CED88597-77E2-11E9-A28B-D4AE52C1DBD3,{'netflow': '128.55.12.51:40039->98.23.182.25:80'},111584",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `111584`? (query the postgres database)",
+    "answer": "CED88597-77E2-11E9-A28B-D4AE52C1DBD3,{'netflow': '128.55.12.51:40039->98.23.182.25:80'},111584",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `6800480`? (query the postgres database)",
+    "answer": "A6F2F9E7-6EBD-E25B-BD6E-94157BE27558,{'file': 'None'},6800480",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `A6F2F9E7-6EBD-E25B-BD6E-94157BE27558`? (query the postgres database)",
+    "answer": "A6F2F9E7-6EBD-E25B-BD6E-94157BE27558,{'file': 'None'},6800480",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `6800480`? (query the postgres database)",
+    "answer": "A6F2F9E7-6EBD-E25B-BD6E-94157BE27558,{'file': 'None'},6800480",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `3541731`? (query the postgres database)",
+    "answer": "00F2FDB9-7043-11E9-B41B-D4AE52C1DBD3,{'process': 'None nginx'},3541731",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `00F2FDB9-7043-11E9-B41B-D4AE52C1DBD3`? (query the postgres database)",
+    "answer": "00F2FDB9-7043-11E9-B41B-D4AE52C1DBD3,{'process': 'None nginx'},3541731",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `3541731`? (query the postgres database)",
+    "answer": "00F2FDB9-7043-11E9-B41B-D4AE52C1DBD3,{'process': 'None nginx'},3541731",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `3535597`? (query the postgres database)",
+    "answer": "E15F7631-77E1-11E9-A28B-D4AE52C1DBD3,{'process': 'None hostname'},3535597",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `E15F7631-77E1-11E9-A28B-D4AE52C1DBD3`? (query the postgres database)",
+    "answer": "E15F7631-77E1-11E9-A28B-D4AE52C1DBD3,{'process': 'None hostname'},3535597",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `3535597`? (query the postgres database)",
+    "answer": "E15F7631-77E1-11E9-A28B-D4AE52C1DBD3,{'process': 'None hostname'},3535597",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `558`? (query the postgres database)",
+    "answer": "7281A09A-77DF-11E9-B41B-D4AE52C1DBD3,{'netflow': '128.55.12.75:80->128.55.12.167:55620'},558",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `7281A09A-77DF-11E9-B41B-D4AE52C1DBD3`? (query the postgres database)",
+    "answer": "7281A09A-77DF-11E9-B41B-D4AE52C1DBD3,{'netflow': '128.55.12.75:80->128.55.12.167:55620'},558",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `558`? (query the postgres database)",
+    "answer": "7281A09A-77DF-11E9-B41B-D4AE52C1DBD3,{'netflow': '128.55.12.75:80->128.55.12.167:55620'},558",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `6809326`? (query the postgres database)",
+    "answer": "EDAD853A-31D9-ED54-9931-889CC4ED15B6,{'file': 'None'},6809326",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `EDAD853A-31D9-ED54-9931-889CC4ED15B6`? (query the postgres database)",
+    "answer": "EDAD853A-31D9-ED54-9931-889CC4ED15B6,{'file': 'None'},6809326",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `6809326`? (query the postgres database)",
+    "answer": "EDAD853A-31D9-ED54-9931-889CC4ED15B6,{'file': 'None'},6809326",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `6798065`? (query the postgres database)",
+    "answer": "416AB837-8E42-6D58-828E-6976586D8E68,{'file': 'None'},6798065",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `416AB837-8E42-6D58-828E-6976586D8E68`? (query the postgres database)",
+    "answer": "416AB837-8E42-6D58-828E-6976586D8E68,{'file': 'None'},6798065",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `6798065`? (query the postgres database)",
+    "answer": "416AB837-8E42-6D58-828E-6976586D8E68,{'file': 'None'},6798065",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `238518`? (query the postgres database)",
+    "answer": "B3BE35BB-7042-11E9-A28B-D4AE52C1DBD3,{'process': 'None nginx'},238518",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `B3BE35BB-7042-11E9-A28B-D4AE52C1DBD3`? (query the postgres database)",
+    "answer": "B3BE35BB-7042-11E9-A28B-D4AE52C1DBD3,{'process': 'None nginx'},238518",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `238518`? (query the postgres database)",
+    "answer": "B3BE35BB-7042-11E9-A28B-D4AE52C1DBD3,{'process': 'None nginx'},238518",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `504`? (query the postgres database)",
+    "answer": "B3BD3A42-7042-11E9-A28B-D4AE52C1DBD3,{'netflow': '128.55.12.51:80->128.55.12.167:58340'},504",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `B3BD3A42-7042-11E9-A28B-D4AE52C1DBD3`? (query the postgres database)",
+    "answer": "B3BD3A42-7042-11E9-A28B-D4AE52C1DBD3,{'netflow': '128.55.12.51:80->128.55.12.167:58340'},504",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `504`? (query the postgres database)",
+    "answer": "B3BD3A42-7042-11E9-A28B-D4AE52C1DBD3,{'netflow': '128.55.12.51:80->128.55.12.167:58340'},504",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `569`? (query the postgres database)",
+    "answer": "9B2BF81D-77DF-11E9-B41B-D4AE52C1DBD3,{'netflow': '128.55.12.75:80->128.55.12.167:55622'},569",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `9B2BF81D-77DF-11E9-B41B-D4AE52C1DBD3`? (query the postgres database)",
+    "answer": "9B2BF81D-77DF-11E9-B41B-D4AE52C1DBD3,{'netflow': '128.55.12.75:80->128.55.12.167:55622'},569",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `569`? (query the postgres database)",
+    "answer": "9B2BF81D-77DF-11E9-B41B-D4AE52C1DBD3,{'netflow': '128.55.12.75:80->128.55.12.167:55622'},569",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `3537469`? (query the postgres database)",
+    "answer": "836C6FA6-77E2-11E9-B41B-D4AE52C1DBD3,{'process': 'None hostname'},3537469",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `836C6FA6-77E2-11E9-B41B-D4AE52C1DBD3`? (query the postgres database)",
+    "answer": "836C6FA6-77E2-11E9-B41B-D4AE52C1DBD3,{'process': 'None hostname'},3537469",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `3537469`? (query the postgres database)",
+    "answer": "836C6FA6-77E2-11E9-B41B-D4AE52C1DBD3,{'process': 'None hostname'},3537469",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `243710`? (query the postgres database)",
+    "answer": "8CF8D717-77DF-11E9-B41B-D4AE52C1DBD3,{'process': 'None sh'},243710",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `8CF8D717-77DF-11E9-B41B-D4AE52C1DBD3`? (query the postgres database)",
+    "answer": "8CF8D717-77DF-11E9-B41B-D4AE52C1DBD3,{'process': 'None sh'},243710",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `243710`? (query the postgres database)",
+    "answer": "8CF8D717-77DF-11E9-B41B-D4AE52C1DBD3,{'process': 'None sh'},243710",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `4077570`? (query the postgres database)",
+    "answer": "D80FF8A6-78C1-11E9-B41B-D4AE52C1DBD3,{'process': 'None cat'},4077570",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `D80FF8A6-78C1-11E9-B41B-D4AE52C1DBD3`? (query the postgres database)",
+    "answer": "D80FF8A6-78C1-11E9-B41B-D4AE52C1DBD3,{'process': 'None cat'},4077570",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `4077570`? (query the postgres database)",
+    "answer": "D80FF8A6-78C1-11E9-B41B-D4AE52C1DBD3,{'process': 'None cat'},4077570",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `4061188`? (query the postgres database)",
+    "answer": "D2C09811-78BD-11E9-A28B-D4AE52C1DBD3,{'process': 'None cat'},4061188",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `D2C09811-78BD-11E9-A28B-D4AE52C1DBD3`? (query the postgres database)",
+    "answer": "D2C09811-78BD-11E9-A28B-D4AE52C1DBD3,{'process': 'None cat'},4061188",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `4061188`? (query the postgres database)",
+    "answer": "D2C09811-78BD-11E9-A28B-D4AE52C1DBD3,{'process': 'None cat'},4061188",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `738553`? (query the postgres database)",
+    "answer": "9E25A500-78AE-11E9-B129-6C2B597E484C,{'process': 'None sshd'},738553",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `9E25A500-78AE-11E9-B129-6C2B597E484C`? (query the postgres database)",
+    "answer": "9E25A500-78AE-11E9-B129-6C2B597E484C,{'process': 'None sshd'},738553",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `738553`? (query the postgres database)",
+    "answer": "9E25A500-78AE-11E9-B129-6C2B597E484C,{'process': 'None sshd'},738553",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `855046`? (query the postgres database)",
+    "answer": "8BA69EA3-78D1-11E9-B129-6C2B597E484C,{'process': 'None main'},855046",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `8BA69EA3-78D1-11E9-B129-6C2B597E484C`? (query the postgres database)",
+    "answer": "8BA69EA3-78D1-11E9-B129-6C2B597E484C,{'process': 'None main'},855046",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `855046`? (query the postgres database)",
+    "answer": "8BA69EA3-78D1-11E9-B129-6C2B597E484C,{'process': 'None main'},855046",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `4061446`? (query the postgres database)",
+    "answer": "FE4D887B-78BD-11E9-B41B-D4AE52C1DBD3,{'process': 'None cat'},4061446",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `FE4D887B-78BD-11E9-B41B-D4AE52C1DBD3`? (query the postgres database)",
+    "answer": "FE4D887B-78BD-11E9-B41B-D4AE52C1DBD3,{'process': 'None cat'},4061446",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `4061446`? (query the postgres database)",
+    "answer": "FE4D887B-78BD-11E9-B41B-D4AE52C1DBD3,{'process': 'None cat'},4061446",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `6796550`? (query the postgres database)",
+    "answer": "ED281817-20F6-7E52-B620-7E7B827E05AF,{'file': 'None'},6796550",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `ED281817-20F6-7E52-B620-7E7B827E05AF`? (query the postgres database)",
+    "answer": "ED281817-20F6-7E52-B620-7E7B827E05AF,{'file': 'None'},6796550",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `6796550`? (query the postgres database)",
+    "answer": "ED281817-20F6-7E52-B620-7E7B827E05AF,{'file': 'None'},6796550",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `858634`? (query the postgres database)",
+    "answer": "CD344664-78D1-11E9-B129-6C2B597E484C,{'process': 'None main'},858634",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `CD344664-78D1-11E9-B129-6C2B597E484C`? (query the postgres database)",
+    "answer": "CD344664-78D1-11E9-B129-6C2B597E484C,{'process': 'None main'},858634",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `858634`? (query the postgres database)",
+    "answer": "CD344664-78D1-11E9-B129-6C2B597E484C,{'process': 'None main'},858634",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `848907`? (query the postgres database)",
+    "answer": "CB177E33-78D0-11E9-B41B-D4AE52C1DBD3,{'process': 'None main'},848907",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `CB177E33-78D0-11E9-B41B-D4AE52C1DBD3`? (query the postgres database)",
+    "answer": "CB177E33-78D0-11E9-B41B-D4AE52C1DBD3,{'process': 'None main'},848907",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `848907`? (query the postgres database)",
+    "answer": "CB177E33-78D0-11E9-B41B-D4AE52C1DBD3,{'process': 'None main'},848907",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `4041482`? (query the postgres database)",
+    "answer": "B3FE3566-78B4-11E9-A28B-D4AE52C1DBD3,{'process': 'None cat'},4041482",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `B3FE3566-78B4-11E9-A28B-D4AE52C1DBD3`? (query the postgres database)",
+    "answer": "B3FE3566-78B4-11E9-A28B-D4AE52C1DBD3,{'process': 'None cat'},4041482",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `4041482`? (query the postgres database)",
+    "answer": "B3FE3566-78B4-11E9-A28B-D4AE52C1DBD3,{'process': 'None cat'},4041482",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `738317`? (query the postgres database)",
+    "answer": "719AEB79-78AE-11E9-B129-6C2B597E484C,{'process': 'None sshd'},738317",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `719AEB79-78AE-11E9-B129-6C2B597E484C`? (query the postgres database)",
+    "answer": "719AEB79-78AE-11E9-B129-6C2B597E484C,{'process': 'None sshd'},738317",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `738317`? (query the postgres database)",
+    "answer": "719AEB79-78AE-11E9-B129-6C2B597E484C,{'process': 'None sshd'},738317",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `912147`? (query the postgres database)",
+    "answer": "D6EDA8AA-78D8-11E9-B41B-D4AE52C1DBD3,{'process': 'None main'},912147",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `D6EDA8AA-78D8-11E9-B41B-D4AE52C1DBD3`? (query the postgres database)",
+    "answer": "D6EDA8AA-78D8-11E9-B41B-D4AE52C1DBD3,{'process': 'None main'},912147",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `912147`? (query the postgres database)",
+    "answer": "D6EDA8AA-78D8-11E9-B41B-D4AE52C1DBD3,{'process': 'None main'},912147",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `738325`? (query the postgres database)",
+    "answer": "1E2E3C6D-77E5-11E9-A28B-D4AE52C1DBD3,{'process': 'None nginx'},738325",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `1E2E3C6D-77E5-11E9-A28B-D4AE52C1DBD3`? (query the postgres database)",
+    "answer": "1E2E3C6D-77E5-11E9-A28B-D4AE52C1DBD3,{'process': 'None nginx'},738325",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `738325`? (query the postgres database)",
+    "answer": "1E2E3C6D-77E5-11E9-A28B-D4AE52C1DBD3,{'process': 'None nginx'},738325",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `738327`? (query the postgres database)",
+    "answer": "B388B6DF-7042-11E9-A28B-D4AE52C1DBD3,{'process': 'None php-fpm'},738327",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `B388B6DF-7042-11E9-A28B-D4AE52C1DBD3`? (query the postgres database)",
+    "answer": "B388B6DF-7042-11E9-A28B-D4AE52C1DBD3,{'process': 'None php-fpm'},738327",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `738327`? (query the postgres database)",
+    "answer": "B388B6DF-7042-11E9-A28B-D4AE52C1DBD3,{'process': 'None php-fpm'},738327",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `820247`? (query the postgres database)",
+    "answer": "7F896AB1-78C7-11E9-B41B-D4AE52C1DBD3,{'process': 'None main'},820247",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `7F896AB1-78C7-11E9-B41B-D4AE52C1DBD3`? (query the postgres database)",
+    "answer": "7F896AB1-78C7-11E9-B41B-D4AE52C1DBD3,{'process': 'None main'},820247",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `820247`? (query the postgres database)",
+    "answer": "7F896AB1-78C7-11E9-B41B-D4AE52C1DBD3,{'process': 'None main'},820247",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `822043`? (query the postgres database)",
+    "answer": "A9645399-78C7-11E9-B129-6C2B597E484C,{'process': 'None main'},822043",
+    "metadata": {
+      "dataset": "CADETS-E5",
+      "attack": "Nginx_Drakon_APT",
+      "source_csv": "node_Nginx_Drakon_APT_17.csv",
+      "style": "label_for_node_id"
+    }
+  }
+]

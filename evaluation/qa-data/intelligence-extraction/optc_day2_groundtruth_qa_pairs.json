@@ -1,0 +1,518 @@
+[
+  {
+    "question": "Day 2 — Custom PowerShell Empire: which specific document on the target host was later compressed for exfiltration (can you query the Postgres database to find the entity)?",
+    "answer": "33c0acd5-2376-4b41-be54-bcdc2ca44a6d,{'file': 'payroll.docx'},78489"
+  },
+  {
+    "question": "Day 2 exfil staging referenced multiple payroll docs; return the duplicate-labeled copy’s entity (can you query the Postgres database to find it)?",
+    "answer": "b7ceb004-3c68-4c5a-b401-6ae0d087009f,{'file': 'payroll (2).docx'},78491"
+  },
+  {
+    "question": "Day 2 — after phishing and WMI persistence, adversaries uploaded an SSH tunneler to enable RDP; provide one plink.exe entity row (can you query the Postgres database to find it)?",
+    "answer": "b3896101-d80c-4902-9e5e-af7c4d30a2df,{'file': 'plink.exe'},84619"
+  },
+  {
+    "question": "Day 2 — provide another plink.exe occurrence for redundancy in the forensic set (can you query the Postgres database to find it)?",
+    "answer": "9001a320-1e78-4742-af73-e32c42cf3cf9,{'file': 'plink.exe'},89883"
+  },
+  {
+    "question": "Day 2 — list a prefetch artifact confirming plink execution on the endpoint (can you query the Postgres database to find it)?",
+    "answer": "38d1a99c-185d-4b07-be94-96cd7ec790a1,{'file': 'PLINK.EXE-7EF5B5A1.pf'},89889"
+  },
+  {
+    "question": "Day 2 — provide a second prefetch record corroborating plink execution (can you query the Postgres database to find it)?",
+    "answer": "f5aefb05-886c-4be9-ba5d-8ac2d1b77bbf,{'file': 'PLINK.EXE-7EF5B5A1.pf'},108477"
+  },
+  {
+    "question": "Day 2 — list a later plink.exe entity used to sustain RDP port-forwarding (can you query the Postgres database to find it)?",
+    "answer": "e6ca107b-5c63-4ee5-9f07-ac6958bbd4d4,{'file': 'plink.exe'},111141"
+  },
+  {
+    "question": "Day 2 — give the uppercase binary filename variant used for SSH port forwarding (can you query the Postgres database to find it)?",
+    "answer": "e60f76e7-662d-4b8a-b848-a9992f58e7b5,{'file': 'PLINK.EXE'},116802"
+  },
+  {
+    "question": "Day 2 — return another prefetch entry validating multiple plink runs (can you query the Postgres database to find it)?",
+    "answer": "326d91cd-8102-45ff-821a-df7a326a939c,{'file': 'PLINK.EXE-7EF5B5A1.pf'},118056"
+  },
+  {
+    "question": "Day 2 — fetch an additional plink.exe row used during the RDP tunnel session (can you query the Postgres database to find it)?",
+    "answer": "e77a9ca1-00e4-426b-82a0-f04151d65d4e,{'file': 'plink.exe'},100630"
+  },
+  {
+    "question": "Day 2 — confirm plink prefetch presence again to support execution timeline (can you query the Postgres database to find it)?",
+    "answer": "672bff25-69eb-4872-af9a-77270a95fbe6,{'file': 'PLINK.EXE-7EF5B5A1.pf'},102565"
+  },
+  {
+    "question": "Day 2 — after RDP access, operators downloaded a netcat-style tool for exfil; provide a FILETRANSFER1000 prefetch row (can you query the Postgres database to find it)?",
+    "answer": "c4ec3527-6ca9-465c-a000-92173b7cb318,{'file': 'FILETRANSFER1000.EXE-0CA41D95.pf'},118126"
+  },
+  {
+    "question": "Day 2 — give another prefetch record for FILETRANSFER1000 to corroborate execution (can you query the Postgres database to find it)?",
+    "answer": "1c084248-3da0-4206-984f-e5a3c483d582,{'file': 'FILETRANSFER1000.EXE-0CA41D95.pf'},111605"
+  },
+  {
+    "question": "Day 2 — provide the Alternate Data Stream evidence that the exfil tool was downloaded from the internet (can you query the Postgres database to find it)?",
+    "answer": "6c174d5d-8a1c-488e-acc4-15142c230f01,{'file': 'fileTransfer1000.exe:Zone.Identifier'},94234"
+  },
+  {
+    "question": "Day 2 — list the base filename of the downloaded exfiltration utility (can you query the Postgres database to find the entity)?",
+    "answer": "ca80dde6-98be-455b-aa92-b7c29136aea6,{'file': 'fileTransfer1000.exe'},94679"
+  },
+  {
+    "question": "Day 2 — provide a third prefetch validation for FILETRANSFER1000 execution (can you query the Postgres database to find it)?",
+    "answer": "fb62b838-6ebb-4512-a1fc-254de1cd02f3,{'file': 'FILETRANSFER1000.EXE-0CA41D95.pf'},94681"
+  },
+  {
+    "question": "Day 2 — show another ADS marker confirming internet zone tagging for the exfil binary (can you query the Postgres database to find it)?",
+    "answer": "2df87ee1-4322-4b7e-ba3a-2b92b6f0bcb8,{'file': 'fileTransfer1000.exe:Zone.Identifier'},96925"
+  },
+  {
+    "question": "Day 2 — exfil target archive was presented to the user as a shortcut; return that LNK entity (can you query the Postgres database to find it)?",
+    "answer": "02280134-6e0d-4bec-85fb-3b5898832c56,{'file': 'export.zip.lnk'},95241"
+  },
+  {
+    "question": "Day 2 — provide the actual compressed archive name that was transmitted via nc-style exfil (can you query the Postgres database to find the entity)?",
+    "answer": "b5356524-ea08-42b3-b6aa-d478c1430e54,{'file': 'export.zip'},95249"
+  },
+  {
+    "question": "Day 2 phishing led to system access on Sysclient0501; which doc likely drew attacker interest before compression (can you query the Postgres database to find it)?",
+    "answer": "33c0acd5-2376-4b41-be54-bcdc2ca44a6d,{'file': 'payroll.docx'},78489"
+  },
+  {
+    "question": "Day 2 — provide the duplicate payroll document reference for cross-checking directory listings (can you query the Postgres database to find it)?",
+    "answer": "b7ceb004-3c68-4c5a-b401-6ae0d087009f,{'file': 'payroll (2).docx'},78491"
+  },
+  {
+    "question": "Day 2 — identify one plink.exe entity used to forward RDP (3389) through SSH (can you query the Postgres database to find it)?",
+    "answer": "e6ca107b-5c63-4ee5-9f07-ac6958bbd4d4,{'file': 'plink.exe'},111141"
+  },
+  {
+    "question": "Day 2 — confirm uppercase PLINK binary presence consistent with operator tooling variance (can you query the Postgres database to find it)?",
+    "answer": "e60f76e7-662d-4b8a-b848-a9992f58e7b5,{'file': 'PLINK.EXE'},116802"
+  },
+  {
+    "question": "Day 2 — fetch a PLINK prefetch artifact that should appear after execution (can you query the Postgres database to find it)?",
+    "answer": "326d91cd-8102-45ff-821a-df7a326a939c,{'file': 'PLINK.EXE-7EF5B5A1.pf'},118056"
+  },
+  {
+    "question": "Day 2 — provide the earliest listed PLINK prefetch to start the execution timeline (can you query the Postgres database to find it)?",
+    "answer": "38d1a99c-185d-4b07-be94-96cd7ec790a1,{'file': 'PLINK.EXE-7EF5B5A1.pf'},89889"
+  },
+  {
+    "question": "Day 2 — list a mid-timeline PLINK prefetch entry (can you query the Postgres database to find it)?",
+    "answer": "672bff25-69eb-4872-af9a-77270a95fbe6,{'file': 'PLINK.EXE-7EF5B5A1.pf'},102565"
+  },
+  {
+    "question": "Day 2 — give the latest PLINK prefetch exemplar for timeline end (can you query the Postgres database to find it)?",
+    "answer": "f5aefb05-886c-4be9-ba5d-8ac2d1b77bbf,{'file': 'PLINK.EXE-7EF5B5A1.pf'},108477"
+  },
+  {
+    "question": "Day 2 — provide a base plink.exe entry associated with initial upload/validation (can you query the Postgres database to find it)?",
+    "answer": "b3896101-d80c-4902-9e5e-af7c4d30a2df,{'file': 'plink.exe'},84619"
+  },
+  {
+    "question": "Day 2 — provide another plink.exe entity that likely aligns with later re-use (can you query the Postgres database to find it)?",
+    "answer": "e77a9ca1-00e4-426b-82a0-f04151d65d4e,{'file': 'plink.exe'},100630"
+  },
+  {
+    "question": "Day 2 — exfil tooling was fetched via browser; show the ADS tag on the exfil binary (can you query the Postgres database to find it)?",
+    "answer": "6c174d5d-8a1c-488e-acc4-15142c230f01,{'file': 'fileTransfer1000.exe:Zone.Identifier'},94234"
+  },
+  {
+    "question": "Day 2 — provide the raw filename of the exfiltration program operators used (can you query the Postgres database to find it)?",
+    "answer": "ca80dde6-98be-455b-aa92-b7c29136aea6,{'file': 'fileTransfer1000.exe'},94679"
+  },
+  {
+    "question": "Day 2 — confirm execution of the exfil tool with a prefetch artifact (can you query the Postgres database to find it)?",
+    "answer": "fb62b838-6ebb-4512-a1fc-254de1cd02f3,{'file': 'FILETRANSFER1000.EXE-0CA41D95.pf'},94681"
+  },
+  {
+    "question": "Day 2 — show a later ADS tag for the exfil tool (can you query the Postgres database to find it)?",
+    "answer": "2df87ee1-4322-4b7e-ba3a-2b92b6f0bcb8,{'file': 'fileTransfer1000.exe:Zone.Identifier'},96925"
+  },
+  {
+    "question": "Day 2 — the exfil archive appeared as a shortcut to the operator; return the LNK entity (can you query the Postgres database to find it)?",
+    "answer": "02280134-6e0d-4bec-85fb-3b5898832c56,{'file': 'export.zip.lnk'},95241"
+  },
+  {
+    "question": "Day 2 — provide the real archive name sent out via netcat-style transfer (can you query the Postgres database to find it)?",
+    "answer": "b5356524-ea08-42b3-b6aa-d478c1430e54,{'file': 'export.zip'},95249"
+  },
+  {
+    "question": "Day 2 — what is the UUID for the payroll document that attackers likely targeted (can you query the Postgres database to find it)?",
+    "answer": "33c0acd5-2376-4b41-be54-bcdc2ca44a6d"
+  },
+  {
+    "question": "Day 2 — what is the index_id of the duplicate payroll file for correlation (can you query the Postgres database to find it)?",
+    "answer": "78491"
+  },
+  {
+    "question": "Day 2 — return a compact tuple for an early plink.exe presence (can you query the Postgres database to find it)?",
+    "answer": "(b3896101-d80c-4902-9e5e-af7c4d30a2df, {'file': 'plink.exe'}, 84619)"
+  },
+  {
+    "question": "Day 2 — return a compact tuple for a later plink.exe presence (can you query the Postgres database to find it)?",
+    "answer": "(e6ca107b-5c63-4ee5-9f07-ac6958bbd4d4, {'file': 'plink.exe'}, 111141)"
+  },
+  {
+    "question": "Day 2 — give the uppercase PLINK binary row to account for case variance (can you query the Postgres database to find it)?",
+    "answer": "(e60f76e7-662d-4b8a-b848-a9992f58e7b5, {'file': 'PLINK.EXE'}, 116802)"
+  },
+  {
+    "question": "Day 2 — enumerate one PLINK prefetch filename for execution evidence (can you query the Postgres database to find it)?",
+    "answer": "PLINK.EXE-7EF5B5A1.pf"
+  },
+  {
+    "question": "Day 2 — provide the UUID for a PLINK prefetch file (can you query the Postgres database to find it)?",
+    "answer": "38d1a99c-185d-4b07-be94-96cd7ec790a1"
+  },
+  {
+    "question": "Day 2 — provide another PLINK prefetch UUID for redundancy (can you query the Postgres database to find it)?",
+    "answer": "672bff25-69eb-4872-af9a-77270a95fbe6"
+  },
+  {
+    "question": "Day 2 — provide the highest index_id among PLINK prefetch rows (can you query the Postgres database to find it)?",
+    "answer": "118056"
+  },
+  {
+    "question": "Day 2 — list one FILETRANSFER1000 prefetch tuple for execution corroboration (can you query the Postgres database to find it)?",
+    "answer": "(c4ec3527-6ca9-465c-a000-92173b7cb318, {'file': 'FILETRANSFER1000.EXE-0CA41D95.pf'}, 118126)"
+  },
+  {
+    "question": "Day 2 — provide an additional FILETRANSFER1000 prefetch tuple (can you query the Postgres database to find it)?",
+    "answer": "(1c084248-3da0-4206-984f-e5a3c483d582, {'file': 'FILETRANSFER1000.EXE-0CA41D95.pf'}, 111605)"
+  },
+  {
+    "question": "Day 2 — show an ADS tuple proving internet download of the exfil tool (can you query the Postgres database to find it)?",
+    "answer": "(6c174d5d-8a1c-488e-acc4-15142c230f01, {'file': 'fileTransfer1000.exe:Zone.Identifier'}, 94234)"
+  },
+  {
+    "question": "Day 2 — show the plain filename tuple of the exfil tool (can you query the Postgres database to find it)?",
+    "answer": "(ca80dde6-98be-455b-aa92-b7c29136aea6, {'file': 'fileTransfer1000.exe'}, 94679)"
+  },
+  {
+    "question": "Day 2 — provide another ADS tuple for the exfil tool to confirm multiple artifacts (can you query the Postgres database to find it)?",
+    "answer": "(2df87ee1-4322-4b7e-ba3a-2b92b6f0bcb8, {'file': 'fileTransfer1000.exe:Zone.Identifier'}, 96925)"
+  },
+  {
+    "question": "Day 2 — fetch the shortcut name that pointed to the exfil archive (can you query the Postgres database to find it)?",
+    "answer": "export.zip.lnk"
+  },
+  {
+    "question": "Day 2 — fetch the actual zip archive name exfiltrated (can you query the Postgres database to find it)?",
+    "answer": "export.zip"
+  },
+  {
+    "question": "Day 2 — provide UUID→index_id mapping for a plink.exe record (can you query the Postgres database to find it)?",
+    "answer": "b3896101-d80c-4902-9e5e-af7c4d30a2df → 84619"
+  },
+  {
+    "question": "Day 2 — provide UUID→index_id mapping for PLINK.EXE uppercase variant (can you query the Postgres database to find it)?",
+    "answer": "e60f76e7-662d-4b8a-b848-a9992f58e7b5 → 116802"
+  },
+  {
+    "question": "Day 2 — provide UUID→index_id mapping for a PLINK prefetch row (can you query the Postgres database to find it)?",
+    "answer": "326d91cd-8102-45ff-821a-df7a326a939c → 118056"
+  },
+  {
+    "question": "Day 2 — provide UUID→index_id mapping for a FILETRANSFER1000 prefetch row (can you query the Postgres database to find it)?",
+    "answer": "c4ec3527-6ca9-465c-a000-92173b7cb318 → 118126"
+  },
+  {
+    "question": "Day 2 — provide UUID→index_id mapping for the ADS of fileTransfer1000.exe (can you query the Postgres database to find it)?",
+    "answer": "6c174d5d-8a1c-488e-acc4-15142c230f01 → 94234"
+  },
+  {
+    "question": "Day 2 — provide UUID→index_id mapping for export.zip.lnk (can you query the Postgres database to find it)?",
+    "answer": "02280134-6e0d-4bec-85fb-3b5898832c56 → 95241"
+  },
+  {
+    "question": "Day 2 — provide UUID→index_id mapping for export.zip (can you query the Postgres database to find it)?",
+    "answer": "b5356524-ea08-42b3-b6aa-d478c1430e54 → 95249"
+  },
+  {
+    "question": "Day 2 — list only the attributes dict of the targeted payroll file (can you query the Postgres database to find it)?",
+    "answer": "{'file': 'payroll.docx'}"
+  },
+  {
+    "question": "Day 2 — list only the attributes dict of the duplicate payroll file (can you query the Postgres database to find it)?",
+    "answer": "{'file': 'payroll (2).docx'}"
+  },
+  {
+    "question": "Day 2 — list only the attributes dict for an early plink.exe (can you query the Postgres database to find it)?",
+    "answer": "{'file': 'plink.exe'}"
+  },
+  {
+    "question": "Day 2 — list only the attributes dict for uppercase PLINK (can you query the Postgres database to find it)?",
+    "answer": "{'file': 'PLINK.EXE'}"
+  },
+  {
+    "question": "Day 2 — list only the attributes dict for a PLINK prefetch (can you query the Postgres database to find it)?",
+    "answer": "{'file': 'PLINK.EXE-7EF5B5A1.pf'}"
+  },
+  {
+    "question": "Day 2 — list only the attributes dict for a FILETRANSFER1000 prefetch (can you query the Postgres database to find it)?",
+    "answer": "{'file': 'FILETRANSFER1000.EXE-0CA41D95.pf'}"
+  },
+  {
+    "question": "Day 2 — list only the attributes dict for the ADS of the exfil tool (can you query the Postgres database to find it)?",
+    "answer": "{'file': 'fileTransfer1000.exe:Zone.Identifier'}"
+  },
+  {
+    "question": "Day 2 — list only the attributes dict of the exfil tool binary (can you query the Postgres database to find it)?",
+    "answer": "{'file': 'fileTransfer1000.exe'}"
+  },
+  {
+    "question": "Day 2 — list only the attributes dict of the exfil archive LNK (can you query the Postgres database to find it)?",
+    "answer": "{'file': 'export.zip.lnk'}"
+  },
+  {
+    "question": "Day 2 — list only the attributes dict of the exfil archive (can you query the Postgres database to find it)?",
+    "answer": "{'file': 'export.zip'}"
+  },
+  {
+    "question": "Day 2 — output the full result triplet of a plink.exe row to include in the IOC set (can you query the Postgres database to find it)?",
+    "answer": "9001a320-1e78-4742-af73-e32c42cf3cf9,{'file': 'plink.exe'},89883"
+  },
+  {
+    "question": "Day 2 — output the full result triplet of uppercase PLINK for case-insensitive matching (can you query the Postgres database to find it)?",
+    "answer": "e60f76e7-662d-4b8a-b848-a9992f58e7b5,{'file': 'PLINK.EXE'},116802"
+  },
+  {
+    "question": "Day 2 — output the full result triplet of a PLINK prefetch record (can you query the Postgres database to find it)?",
+    "answer": "38d1a99c-185d-4b07-be94-96cd7ec790a1,{'file': 'PLINK.EXE-7EF5B5A1.pf'},89889"
+  },
+  {
+    "question": "Day 2 — output the full result triplet of a FILETRANSFER1000 prefetch record (can you query the Postgres database to find it)?",
+    "answer": "1c084248-3da0-4206-984f-e5a3c483d582,{'file': 'FILETRANSFER1000.EXE-0CA41D95.pf'},111605"
+  },
+  {
+    "question": "Day 2 — output the full result triplet of an ADS record for the exfil tool (can you query the Postgres database to find it)?",
+    "answer": "2df87ee1-4322-4b7e-ba3a-2b92b6f0bcb8,{'file': 'fileTransfer1000.exe:Zone.Identifier'},96925"
+  },
+  {
+    "question": "Day 2 — output the full result triplet of the exfil payload zip (can you query the Postgres database to find it)?",
+    "answer": "b5356524-ea08-42b3-b6aa-d478c1430e54,{'file': 'export.zip'},95249"
+  },
+  {
+    "question": "Day 2 — return the smallest index_id among plink.exe rows (can you query the Postgres database to find it)?",
+    "answer": "84619"
+  },
+  {
+    "question": "Day 2 — return the largest index_id among plink.exe/PLINK.EXE rows (can you query the Postgres database to find it)?",
+    "answer": "116802"
+  },
+  {
+    "question": "Day 2 — return the smallest index_id among FILETRANSFER1000 prefetch rows (can you query the Postgres database to find it)?",
+    "answer": "94681"
+  },
+  {
+    "question": "Day 2 — return the largest index_id among FILETRANSFER1000 prefetch rows (can you query the Postgres database to find it)?",
+    "answer": "118126"
+  },
+  {
+    "question": "Day 2 — what UUID corresponds to the export.zip LNK (can you query the Postgres database to find it)?",
+    "answer": "02280134-6e0d-4bec-85fb-3b5898832c56"
+  },
+  {
+    "question": "Day 2 — what UUID corresponds to export.zip (can you query the Postgres database to find it)?",
+    "answer": "b5356524-ea08-42b3-b6aa-d478c1430e54"
+  },
+  {
+    "question": "Day 2 — enumerate a plink.exe UUID encountered prior to RDP activity (can you query the Postgres database to find it)?",
+    "answer": "b3896101-d80c-4902-9e5e-af7c4d30a2df"
+  },
+  {
+    "question": "Day 2 — enumerate a plink.exe UUID likely used during sustained RDP tunneling (can you query the Postgres database to find it)?",
+    "answer": "e77a9ca1-00e4-426b-82a0-f04151d65d4e"
+  },
+  {
+    "question": "Day 2 — enumerate a PLINK prefetch UUID to demonstrate execution (can you query the Postgres database to find it)?",
+    "answer": "326d91cd-8102-45ff-821a-df7a326a939c"
+  },
+  {
+    "question": "Day 2 — enumerate a FILETRANSFER1000 prefetch UUID to demonstrate execution (can you query the Postgres database to find it)?",
+    "answer": "c4ec3527-6ca9-465c-a000-92173b7cb318"
+  },
+  {
+    "question": "Day 2 — enumerate an ADS UUID to show browser-source tagging (can you query the Postgres database to find it)?",
+    "answer": "6c174d5d-8a1c-488e-acc4-15142c230f01"
+  },
+  {
+    "question": "Day 2 — provide the index_id of payroll.docx to cross-reference directory entries (can you query the Postgres database to find it)?",
+    "answer": "78489"
+  },
+  {
+    "question": "Day 2 — provide the index_id of export.zip.lnk to correlate with user clicks (can you query the Postgres database to find it)?",
+    "answer": "95241"
+  },
+  {
+    "question": "Day 2 — provide the index_id of export.zip to correlate with network exfil (can you query the Postgres database to find it)?",
+    "answer": "95249"
+  },
+  {
+    "question": "Day 2 — print one full tuple for PLINK prefetch to include in a timeline (can you query the Postgres database to find it)?",
+    "answer": "(672bff25-69eb-4872-af9a-77270a95fbe6, {'file': 'PLINK.EXE-7EF5B5A1.pf'}, 102565)"
+  },
+  {
+    "question": "Day 2 — print one full tuple for FILETRANSFER1000 prefetch to include in a timeline (can you query the Postgres database to find it)?",
+    "answer": "(fb62b838-6ebb-4512-a1fc-254de1cd02f3, {'file': 'FILETRANSFER1000.EXE-0CA41D95.pf'}, 94681)"
+  },
+  {
+    "question": "Day 2 — print a full tuple for the ADS confirming download origin (can you query the Postgres database to find it)?",
+    "answer": "(2df87ee1-4322-4b7e-ba3a-2b92b6f0bcb8, {'file': 'fileTransfer1000.exe:Zone.Identifier'}, 96925)"
+  },
+  {
+    "question": "Day 2 — list the filename used to exfiltrate compressed data via netcat-style tool (can you query the Postgres database to find it)?",
+    "answer": "export.zip"
+  },
+  {
+    "question": "Day 2 — list the shortcut filename that may appear in Recent Items (can you query the Postgres database to find it)?",
+    "answer": "export.zip.lnk"
+  },
+  {
+    "question": "Day 2 — provide a minimal result for the exfil tool binary itself (can you query the Postgres database to find it)?",
+    "answer": "ca80dde6-98be-455b-aa92-b7c29136aea6,{'file': 'fileTransfer1000.exe'},94679"
+  },
+  {
+    "question": "Day 2 — provide a minimal result for its ADS zone tag (can you query the Postgres database to find it)?",
+    "answer": "6c174d5d-8a1c-488e-acc4-15142c230f01,{'file': 'fileTransfer1000.exe:Zone.Identifier'},94234"
+  },
+  {
+    "question": "Day 2 — give the result of a PLINK uppercase binary entry (can you query the Postgres database to find it)?",
+    "answer": "e60f76e7-662d-4b8a-b848-a9992f58e7b5,{'file': 'PLINK.EXE'},116802"
+  },
+  {
+    "question": "Day 2 — give the result of a baseline plink.exe entry (can you query the Postgres database to find it)?",
+    "answer": "e77a9ca1-00e4-426b-82a0-f04151d65d4e,{'file': 'plink.exe'},100630"
+  },
+  {
+    "question": "Day 2 — return a result for PLINK prefetch highlighting execution traces (can you query the Postgres database to find it)?",
+    "answer": "326d91cd-8102-45ff-821a-df7a326a939c,{'file': 'PLINK.EXE-7EF5B5A1.pf'},118056"
+  },
+  {
+    "question": "Day 2 — return a result for FILETRANSFER1000 prefetch highlighting execution traces (can you query the Postgres database to find it)?",
+    "answer": "1c084248-3da0-4206-984f-e5a3c483d582,{'file': 'FILETRANSFER1000.EXE-0CA41D95.pf'},111605"
+  },
+  {
+    "question": "Day 2 — name the two sensitive documents likely included in the compressed export (can you query the Postgres database to list them)?",
+    "answer": "payroll.docx; payroll (2).docx"
+  },
+  {
+    "question": "Day 2 — provide the UUIDs of those two payroll documents (can you query the Postgres database to find them)?",
+    "answer": "33c0acd5-2376-4b41-be54-bcdc2ca44a6d; b7ceb004-3c68-4c5a-b401-6ae0d087009f"
+  },
+  {
+    "question": "Day 2 — provide the pair of index_ids for those two payroll documents (can you query the Postgres database to find them)?",
+    "answer": "78489; 78491"
+  },
+  {
+    "question": "Day 2 — list all artifacts directly tied to SSH tunneling/RDP via plink (can you query the Postgres database to enumerate them)?",
+    "answer": "plink.exe; PLINK.EXE; PLINK.EXE-7EF5B5A1.pf"
+  },
+  {
+    "question": "Day 2 — list all artifacts directly tied to netcat-style data exfil (can you query the Postgres database to enumerate them)?",
+    "answer": "fileTransfer1000.exe; fileTransfer1000.exe:Zone.Identifier; FILETRANSFER1000.EXE-0CA41D95.pf; export.zip; export.zip.lnk"
+  },
+  {
+    "question": "Day 2 — provide a (uuid, file) mapping for a PLINK prefetch entry (can you query the Postgres database to find it)?",
+    "answer": "38d1a99c-185d-4b07-be94-96cd7ec790a1 → PLINK.EXE-7EF5B5A1.pf"
+  },
+  {
+    "question": "Day 2 — provide a (uuid, file) mapping for a FILETRANSFER1000 prefetch entry (can you query the Postgres database to find it)?",
+    "answer": "c4ec3527-6ca9-465c-a000-92173b7cb318 → FILETRANSFER1000.EXE-0CA41D95.pf"
+  },
+  {
+    "question": "Day 2 — provide a (uuid, file) mapping for the exfil archive (can you query the Postgres database to find it)?",
+    "answer": "b5356524-ea08-42b3-b6aa-d478c1430e54 → export.zip"
+  },
+  {
+    "question": "Day 2 — provide a (uuid, file) mapping for the exfil archive shortcut (can you query the Postgres database to find it)?",
+    "answer": "02280134-6e0d-4bec-85fb-3b5898832c56 → export.zip.lnk"
+  },
+  {
+    "question": "Day 2 — provide (uuid, index_id) for a plink.exe entry to join with process telemetry (can you query the Postgres database to find it)?",
+    "answer": "e77a9ca1-00e4-426b-82a0-f04151d65d4e → 100630"
+  },
+  {
+    "question": "Day 2 — provide (uuid, index_id) for a PLINK prefetch entry to join with file system telemetry (can you query the Postgres database to find it)?",
+    "answer": "672bff25-69eb-4872-af9a-77270a95fbe6 → 102565"
+  },
+  {
+    "question": "Day 2 — provide (uuid, index_id) for a FILETRANSFER1000 prefetch entry (can you query the Postgres database to find it)?",
+    "answer": "fb62b838-6ebb-4512-a1fc-254de1cd02f3 → 94681"
+  },
+  {
+    "question": "Day 2 — provide (uuid, index_id) for the ADS showing browser download of the exfil tool (can you query the Postgres database to find it)?",
+    "answer": "6c174d5d-8a1c-488e-acc4-15142c230f01 → 94234"
+  },
+  {
+    "question": "Day 2 — provide (uuid, index_id) for the final export.zip artifact (can you query the Postgres database to find it)?",
+    "answer": "b5356524-ea08-42b3-b6aa-d478c1430e54 → 95249"
+  },
+  {
+    "question": "Day 2 — which ADS filename indicates NTFS zone tagging for the exfil tool (can you query the Postgres database to find it)?",
+    "answer": "fileTransfer1000.exe:Zone.Identifier"
+  },
+  {
+    "question": "Day 2 — which prefetch filename confirms execution of the exfil tool (can you query the Postgres database to find it)?",
+    "answer": "FILETRANSFER1000.EXE-0CA41D95.pf"
+  },
+  {
+    "question": "Day 2 — which prefetch filename confirms execution of the SSH tunneler (can you query the Postgres database to find it)?",
+    "answer": "PLINK.EXE-7EF5B5A1.pf"
+  },
+  {
+    "question": "Day 2 — provide the entity row for the LNK used to launch/locate the exfil archive (can you query the Postgres database to find it)?",
+    "answer": "02280134-6e0d-4bec-85fb-3b5898832c56,{'file': 'export.zip.lnk'},95241"
+  },
+  {
+    "question": "Day 2 — provide the entity row for the final compressed archive (can you query the Postgres database to find it)?",
+    "answer": "b5356524-ea08-42b3-b6aa-d478c1430e54,{'file': 'export.zip'},95249"
+  },
+  {
+    "question": "Day 2 — name a plink.exe UUID that would align with the PDF’s 'uploaded plink.exe' step (can you query the Postgres database to find it)?",
+    "answer": "b3896101-d80c-4902-9e5e-af7c4d30a2df"
+  },
+  {
+    "question": "Day 2 — name an index_id that would align with the 'started reverse SSH connection' stage (can you query the Postgres database to find it)?",
+    "answer": "100630"
+  },
+  {
+    "question": "Day 2 — name a FILETRANSFER1000 prefetch index_id for the 'exfiltrated export.zip' event (can you query the Postgres database to find it)?",
+    "answer": "111605"
+  },
+  {
+    "question": "Day 2 — name the ADS index_id that evidences browser-sourced download of exfil tool (can you query the Postgres database to find it)?",
+    "answer": "96925"
+  },
+  {
+    "question": "Day 2 — output one compact result of payroll (2).docx to seed DLP rules (can you query the Postgres database to find it)?",
+    "answer": "b7ceb004-3c68-4c5a-b401-6ae0d087009f,{'file': 'payroll (2).docx'},78491"
+  },
+  {
+    "question": "Day 2 — output one compact result of payroll.docx to seed DLP rules (can you query the Postgres database to find it)?",
+    "answer": "33c0acd5-2376-4b41-be54-bcdc2ca44a6d,{'file': 'payroll.docx'},78489"
+  },
+  {
+    "question": "Day 2 — quick check: give any plink.exe result line (can you query the Postgres database to find it)?",
+    "answer": "9001a320-1e78-4742-af73-e32c42cf3cf9,{'file': 'plink.exe'},89883"
+  },
+  {
+    "question": "Day 2 — quick check: give any PLINK prefetch result line (can you query the Postgres database to find it)?",
+    "answer": "38d1a99c-185d-4b07-be94-96cd7ec790a1,{'file': 'PLINK.EXE-7EF5B5A1.pf'},89889"
+  },
+  {
+    "question": "Day 2 — quick check: give any FILETRANSFER1000 prefetch result line (can you query the Postgres database to find it)?",
+    "answer": "c4ec3527-6ca9-465c-a000-92173b7cb318,{'file': 'FILETRANSFER1000.EXE-0CA41D95.pf'},118126"
+  },
+  {
+    "question": "Day 2 — quick check: give any ADS result line for the exfil tool (can you query the Postgres database to find it)?",
+    "answer": "6c174d5d-8a1c-488e-acc4-15142c230f01,{'file': 'fileTransfer1000.exe:Zone.Identifier'},94234"
+  },
+  {
+    "question": "Day 2 — quick check: give the result line for export.zip (can you query the Postgres database to find it)?",
+    "answer": "b5356524-ea08-42b3-b6aa-d478c1430e54,{'file': 'export.zip'},95249"
+  }
+]

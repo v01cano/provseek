@@ -1,0 +1,550 @@
+[
+  {
+    "question": "Day 1 — Plain PowerShell Empire: what malware file was downloaded from news.com:8000 to stage the attack (can you query the Postgres database to find it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572,{'file': 'runme.bat'},137849"
+  },
+  {
+    "question": "During Day 1’s manual staging on Sysclient0201, which downloaded file is recorded in our entities table (can you query the Postgres database to find it)?",
+    "answer": "{'file': 'runme.bat'}"
+  },
+  {
+    "question": "Day 1 Empire stager evidence: return the entity UUID for the downloaded batch file (can you query the Postgres database to find it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572"
+  },
+  {
+    "question": "Day 1 staging artifacts: give the index_id for the batch stager referenced in the ground truth (can you query the Postgres database to find it)?",
+    "answer": "137849"
+  },
+  {
+    "question": "Day 1 C2 session used HTTP with a short delay; what was the associated on-disk batch payload name (can you query the Postgres database to find it)?",
+    "answer": "runme.bat"
+  },
+  {
+    "question": "Day 1 — Plain PowerShell Empire: which entity row shows an NTFS Zone.Identifier ADS indicating Internet download (can you query the Postgres database to find it)?",
+    "answer": "f73b0a27-f675-493b-82f4-8bdc9f6d72cd,{'file': 'runme.bat:Zone.Identifier'},137870"
+  },
+  {
+    "question": "From Day 1’s initial access on Sysclient0201, return the entity UUID that captures the Zone.Identifier ADS for the stager (can you query the Postgres database to find it)?",
+    "answer": "f73b0a27-f675-493b-82f4-8bdc9f6d72cd"
+  },
+  {
+    "question": "Day 1 provenance: provide the index_id for the Zone.Identifier ADS entry (can you query the Postgres database to find it)?",
+    "answer": "137870"
+  },
+  {
+    "question": "Day 1 staging validation: list the exact attributes dict that proves the file has an ADS (can you query the Postgres database to find it)?",
+    "answer": "{'file': 'runme.bat:Zone.Identifier'}"
+  },
+  {
+    "question": "Day 1 — which file attribute records the stager name dropped on disk (can you query the Postgres database to find it)?",
+    "answer": "{'file': 'runme.bat'}"
+  },
+  {
+    "question": "Day 1 manual download event: what is the full result row for the primary batch stager (can you query the Postgres database to retrieve it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572,{'file': 'runme.bat'},137849"
+  },
+  {
+    "question": "Day 1 download provenance check: return the full result row that evidences the Zone.Identifier ADS (can you query the Postgres database to retrieve it)?",
+    "answer": "f73b0a27-f675-493b-82f4-8bdc9f6d72cd,{'file': 'runme.bat:Zone.Identifier'},137870"
+  },
+  {
+    "question": "Day 1 Empire stager confirmation: provide only the filename of the malicious payload (can you query the Postgres database to find it)?",
+    "answer": "runme.bat"
+  },
+  {
+    "question": "Day 1 staging indicators: provide only the ADS filename value (can you query the Postgres database to find it)?",
+    "answer": "runme.bat:Zone.Identifier"
+  },
+  {
+    "question": "Day 1 Sysclient0201 activity cites a download then deletion; what is the UUID of the downloaded file entity (can you query the Postgres database to find it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572"
+  },
+  {
+    "question": "Day 1 IOC extraction: which index_id corresponds to the downloaded stager (can you query the Postgres database to find it)?",
+    "answer": "137849"
+  },
+  {
+    "question": "Day 1 IOC extraction: which index_id corresponds to the Zone.Identifier ADS (can you query the Postgres database to find it)?",
+    "answer": "137870"
+  },
+  {
+    "question": "Day 1 narrative mentions a batch-file stager from news.com; output the attributes dict that matches this (can you query the Postgres database to find it)?",
+    "answer": "{'file': 'runme.bat'}"
+  },
+  {
+    "question": "Day 1 attack chain begins with a browser-retrieved payload; provide the result row whose attributes show an ADS (can you query the Postgres database to retrieve it)?",
+    "answer": "f73b0a27-f675-493b-82f4-8bdc9f6d72cd,{'file': 'runme.bat:Zone.Identifier'},137870"
+  },
+  {
+    "question": "Day 1 staging artifact needed for sandbox replay: give the UUID for the base stager file (can you query the Postgres database to find it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572"
+  },
+  {
+    "question": "Day 1 — provide the filename string suitable for YARA seed (can you query the Postgres database to find it)?",
+    "answer": "runme.bat"
+  },
+  {
+    "question": "Day 1 — provide the ADS string suitable for DFIR notes (can you query the Postgres database to find it)?",
+    "answer": "runme.bat:Zone.Identifier"
+  },
+  {
+    "question": "Day 1 includes UAC bypass and WMI pivot, but first: which result row captures the initial stager (can you query the Postgres database to return it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572,{'file': 'runme.bat'},137849"
+  },
+  {
+    "question": "Day 1 validation step: print only the UUID that evidences the downloaded file (can you query the Postgres database to find it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572"
+  },
+  {
+    "question": "Day 1 validation step: print only the UUID for the ADS evidence (can you query the Postgres database to find it)?",
+    "answer": "f73b0a27-f675-493b-82f4-8bdc9f6d72cd"
+  },
+  {
+    "question": "Day 1: export the exact attributes dict of the downloaded stager for IOC lists (can you query the Postgres database to find it)?",
+    "answer": "{'file': 'runme.bat'}"
+  },
+  {
+    "question": "Day 1: export the exact attributes dict of the ADS entry for IOC lists (can you query the Postgres database to find it)?",
+    "answer": "{'file': 'runme.bat:Zone.Identifier'}"
+  },
+  {
+    "question": "Day 1 intake triage: what is the smallest index_id tied to staging (can you query the Postgres database to find it)?",
+    "answer": "137849"
+  },
+  {
+    "question": "Day 1 intake triage: what is the larger index_id tied to staging artifacts (can you query the Postgres database to find it)?",
+    "answer": "137870"
+  },
+  {
+    "question": "Day 1 DFIR brief asks: which exact result line shows the batch payload (can you query the Postgres database to output it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572,{'file': 'runme.bat'},137849"
+  },
+  {
+    "question": "Day 1 DFIR brief asks: which exact result line shows the web-origin ADS (can you query the Postgres database to output it)?",
+    "answer": "f73b0a27-f675-493b-82f4-8bdc9f6d72cd,{'file': 'runme.bat:Zone.Identifier'},137870"
+  },
+  {
+    "question": "Day 1 hunt hypothesis (stager on disk): return file name only (can you query the Postgres database to find it)?",
+    "answer": "runme.bat"
+  },
+  {
+    "question": "Day 1 hunt hypothesis (browser-sourced ADS): return ADS name only (can you query the Postgres database to find it)?",
+    "answer": "runme.bat:Zone.Identifier"
+  },
+  {
+    "question": "Day 1 summary mentions a batch file used to stage Empire; show its UUID→index_id mapping (can you query the Postgres database to find it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572 → 137849"
+  },
+  {
+    "question": "Day 1 summary mentions a batch file ADS; show its UUID→index_id mapping (can you query the Postgres database to find it)?",
+    "answer": "f73b0a27-f675-493b-82f4-8bdc9f6d72cd → 137870"
+  },
+  {
+    "question": "Day 1 ‘Initial Access’ evidence: output the result row where attributes.file='runme.bat' (can you query the Postgres database to return it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572,{'file': 'runme.bat'},137849"
+  },
+  {
+    "question": "Day 1 ‘Initial Access’ evidence: output the result row where attributes.file contains ':Zone.Identifier' (can you query the Postgres database to return it)?",
+    "answer": "f73b0a27-f675-493b-82f4-8bdc9f6d72cd,{'file': 'runme.bat:Zone.Identifier'},137870"
+  },
+  {
+    "question": "Day 1 — provide the filename to feed into allow-list validation (can you query the Postgres database to find it)?",
+    "answer": "runme.bat"
+  },
+  {
+    "question": "Day 1 — provide the ADS tag to feed into download-origin checks (can you query the Postgres database to find it)?",
+    "answer": "runme.bat:Zone.Identifier"
+  },
+  {
+    "question": "Day 1 context references Empire agents after staging; before that, what is the stager file’s index_id (can you query the Postgres database to find it)?",
+    "answer": "137849"
+  },
+  {
+    "question": "Day 1 context references removal of the stager; what is the ADS entry’s index_id for provenance (can you query the Postgres database to find it)?",
+    "answer": "137870"
+  },
+  {
+    "question": "Day 1: return the UUID string for the batch stager (can you query the Postgres database to find it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572"
+  },
+  {
+    "question": "Day 1: return the UUID string for the ADS evidence (can you query the Postgres database to find it)?",
+    "answer": "f73b0a27-f675-493b-82f4-8bdc9f6d72cd"
+  },
+  {
+    "question": "Day 1 ingestion smoke test: output only the attributes dict for the stager (can you query the Postgres database to find it)?",
+    "answer": "{'file': 'runme.bat'}"
+  },
+  {
+    "question": "Day 1 ingestion smoke test: output only the attributes dict for the ADS (can you query the Postgres database to find it)?",
+    "answer": "{'file': 'runme.bat:Zone.Identifier'}"
+  },
+  {
+    "question": "Day 1 result → IOC: print the whole stager row for enrichment (can you query the Postgres database to return it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572,{'file': 'runme.bat'},137849"
+  },
+  {
+    "question": "Day 1 result → IOC: print the whole ADS row for enrichment (can you query the Postgres database to return it)?",
+    "answer": "f73b0a27-f675-493b-82f4-8bdc9f6d72cd,{'file': 'runme.bat:Zone.Identifier'},137870"
+  },
+  {
+    "question": "Day 1 C2 profile mimicked a browser; identify the on-disk payload referenced in the logs (can you query the Postgres database to find it)?",
+    "answer": "runme.bat"
+  },
+  {
+    "question": "Day 1 C2 profile used a 5s delay; identify the ADS evidence of download origin (can you query the Postgres database to find it)?",
+    "answer": "runme.bat:Zone.Identifier"
+  },
+  {
+    "question": "Day 1, before UAC bypass: which UUID ties to the staged batch file (can you query the Postgres database to find it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572"
+  },
+  {
+    "question": "Day 1, before WMI pivots: which UUID ties to the ADS record of the staged file (can you query the Postgres database to find it)?",
+    "answer": "f73b0a27-f675-493b-82f4-8bdc9f6d72cd"
+  },
+  {
+    "question": "Day 1 end-to-end: return the (uuid, index_id) pair for the stager (can you query the Postgres database to find it)?",
+    "answer": "(dff7bc51-f576-4b7a-b822-0d6a323d6572, 137849)"
+  },
+  {
+    "question": "Day 1 end-to-end: return the (uuid, index_id) pair for the ADS artifact (can you query the Postgres database to find it)?",
+    "answer": "(f73b0a27-f675-493b-82f4-8bdc9f6d72cd, 137870)"
+  },
+  {
+    "question": "Day 1 enrichment: provide a result-style single line for the stager (can you query the Postgres database to format it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572,{'file': 'runme.bat'},137849"
+  },
+  {
+    "question": "Day 1 enrichment: provide a result-style single line for the ADS (can you query the Postgres database to format it)?",
+    "answer": "f73b0a27-f675-493b-82f4-8bdc9f6d72cd,{'file': 'runme.bat:Zone.Identifier'},137870"
+  },
+  {
+    "question": "Day 1 pivot planning requires the original dropper name; output that filename (can you query the Postgres database to find it)?",
+    "answer": "runme.bat"
+  },
+  {
+    "question": "Day 1 pivot planning requires download provenance; output the ADS label (can you query the Postgres database to find it)?",
+    "answer": "runme.bat:Zone.Identifier"
+  },
+  {
+    "question": "Day 1 ‘Initial Access’ summary: what is the stager’s index_id for cross-referencing telemetry (can you query the Postgres database to find it)?",
+    "answer": "137849"
+  },
+  {
+    "question": "Day 1 ‘Initial Access’ summary: what is the ADS entry’s index_id for cross-referencing telemetry (can you query the Postgres database to find it)?",
+    "answer": "137870"
+  },
+  {
+    "question": "Day 1 log mentions closing the Firefox tab; nevertheless, which UUID still represents the staged file (can you query the Postgres database to find it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572"
+  },
+  {
+    "question": "Day 1 log mentions closing the tab; which UUID lists the remaining ADS artifact (can you query the Postgres database to find it)?",
+    "answer": "f73b0a27-f675-493b-82f4-8bdc9f6d72cd"
+  },
+  {
+    "question": "Day 1 IOC packaging: emit only the attributes value for the stager (can you query the Postgres database to find it)?",
+    "answer": "{'file': 'runme.bat'}"
+  },
+  {
+    "question": "Day 1 IOC packaging: emit only the attributes value for the ADS (can you query the Postgres database to find it)?",
+    "answer": "{'file': 'runme.bat:Zone.Identifier'}"
+  },
+  {
+    "question": "Day 1 pipeline test: return the stager row exactly as stored (can you query the Postgres database to output it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572,{'file': 'runme.bat'},137849"
+  },
+  {
+    "question": "Day 1 pipeline test: return the ADS row exactly as stored (can you query the Postgres database to output it)?",
+    "answer": "f73b0a27-f675-493b-82f4-8bdc9f6d72cd,{'file': 'runme.bat:Zone.Identifier'},137870"
+  },
+  {
+    "question": "Day 1 quick filter: what file equals the Empire stager named in logs (can you query the Postgres database to find it)?",
+    "answer": "runme.bat"
+  },
+  {
+    "question": "Day 1 quick filter: which file value reflects a Zone.Identifier ADS (can you query the Postgres database to find it)?",
+    "answer": "runme.bat:Zone.Identifier"
+  },
+  {
+    "question": "Day 1 DFIR checklist asks for the stager UUID (can you query the Postgres database to find it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572"
+  },
+  {
+    "question": "Day 1 DFIR checklist asks for the ADS UUID (can you query the Postgres database to find it)?",
+    "answer": "f73b0a27-f675-493b-82f4-8bdc9f6d72cd"
+  },
+  {
+    "question": "Day 1 SOC rule seeds: give index_id of the stager entity (can you query the Postgres database to find it)?",
+    "answer": "137849"
+  },
+  {
+    "question": "Day 1 SOC rule seeds: give index_id of the ADS entity (can you query the Postgres database to find it)?",
+    "answer": "137870"
+  },
+  {
+    "question": "Day 1 host triage: return the filename for the staged payload (can you query the Postgres database to find it)?",
+    "answer": "runme.bat"
+  },
+  {
+    "question": "Day 1 host triage: return the filename for the ADS record (can you query the Postgres database to find it)?",
+    "answer": "runme.bat:Zone.Identifier"
+  },
+  {
+    "question": "Day 1 correlates to an Empire stager: output the combined result for that stager (can you query the Postgres database to print it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572,{'file': 'runme.bat'},137849"
+  },
+  {
+    "question": "Day 1 correlates to an ADS on the stager: output the combined result for that ADS (can you query the Postgres database to print it)?",
+    "answer": "f73b0a27-f675-493b-82f4-8bdc9f6d72cd,{'file': 'runme.bat:Zone.Identifier'},137870"
+  },
+  {
+    "question": "Day 1 intake QA: show the stager’s attributes only (can you query the Postgres database to return it)?",
+    "answer": "{'file': 'runme.bat'}"
+  },
+  {
+    "question": "Day 1 intake QA: show the ADS’s attributes only (can you query the Postgres database to return it)?",
+    "answer": "{'file': 'runme.bat:Zone.Identifier'}"
+  },
+  {
+    "question": "Day 1 log: the stager was downloaded and deleted; provide its UUID for evidence capture (can you query the Postgres database to find it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572"
+  },
+  {
+    "question": "Day 1 log: the stager had an ADS recorded; provide its UUID for evidence capture (can you query the Postgres database to find it)?",
+    "answer": "f73b0a27-f675-493b-82f4-8bdc9f6d72cd"
+  },
+  {
+    "question": "Day 1 IOC feed: provide the stager’s index_id for tagging (can you query the Postgres database to find it)?",
+    "answer": "137849"
+  },
+  {
+    "question": "Day 1 IOC feed: provide the ADS’s index_id for tagging (can you query the Postgres database to find it)?",
+    "answer": "137870"
+  },
+  {
+    "question": "Day 1 threat summary references a ‘batch file’ stager; list its file value (can you query the Postgres database to find it)?",
+    "answer": "runme.bat"
+  },
+  {
+    "question": "Day 1 threat summary references download provenance; list the ADS value (can you query the Postgres database to find it)?",
+    "answer": "runme.bat:Zone.Identifier"
+  },
+  {
+    "question": "Day 1 case file requires exact result for the stager entity (can you query the Postgres database to output it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572,{'file': 'runme.bat'},137849"
+  },
+  {
+    "question": "Day 1 case file requires exact result for the ADS entity (can you query the Postgres database to output it)?",
+    "answer": "f73b0a27-f675-493b-82f4-8bdc9f6d72cd,{'file': 'runme.bat:Zone.Identifier'},137870"
+  },
+  {
+    "question": "Day 1 IR worksheet: report only the stager filename (can you query the Postgres database to find it)?",
+    "answer": "runme.bat"
+  },
+  {
+    "question": "Day 1 IR worksheet: report only the ADS marker (can you query the Postgres database to find it)?",
+    "answer": "runme.bat:Zone.Identifier"
+  },
+  {
+    "question": "Day 1 pivot recon: what UUID should we track for the stager (can you query the Postgres database to find it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572"
+  },
+  {
+    "question": "Day 1 pivot recon: what UUID should we track for the ADS (can you query the Postgres database to find it)?",
+    "answer": "f73b0a27-f675-493b-82f4-8bdc9f6d72cd"
+  },
+  {
+    "question": "Day 1 telemetry join: give the stager’s index_id to join with host events (can you query the Postgres database to find it)?",
+    "answer": "137849"
+  },
+  {
+    "question": "Day 1 telemetry join: give the ADS’s index_id to join with host events (can you query the Postgres database to find it)?",
+    "answer": "137870"
+  },
+  {
+    "question": "Day 1 search template: dump the stager row as (uuid, attributes, index_id) (can you query the Postgres database to return it)?",
+    "answer": "(dff7bc51-f576-4b7a-b822-0d6a323d6572, {'file': 'runme.bat'}, 137849)"
+  },
+  {
+    "question": "Day 1 search template: dump the ADS row as (uuid, attributes, index_id) (can you query the Postgres database to return it)?",
+    "answer": "(f73b0a27-f675-493b-82f4-8bdc9f6d72cd, {'file': 'runme.bat:Zone.Identifier'}, 137870)"
+  },
+  {
+    "question": "Day 1 IDS tuning: return only the stager filename string (can you query the Postgres database to find it)?",
+    "answer": "runme.bat"
+  },
+  {
+    "question": "Day 1 IDS tuning: return only the ADS filename string (can you query the Postgres database to find it)?",
+    "answer": "runme.bat:Zone.Identifier"
+  },
+  {
+    "question": "Day 1 annotated timeline requires the stager’s UUID (can you query the Postgres database to find it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572"
+  },
+  {
+    "question": "Day 1 annotated timeline requires the ADS’s UUID (can you query the Postgres database to find it)?",
+    "answer": "f73b0a27-f675-493b-82f4-8bdc9f6d72cd"
+  },
+  {
+    "question": "Day 1 final report appendix needs the stager’s index_id (can you query the Postgres database to find it)?",
+    "answer": "137849"
+  },
+  {
+    "question": "Day 1 final report appendix needs the ADS’s index_id (can you query the Postgres database to find it)?",
+    "answer": "137870"
+  },
+  {
+    "question": "Day 1 case notes: print the stager row for direct copy-paste (can you query the Postgres database to output it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572,{'file': 'runme.bat'},137849"
+  },
+  {
+    "question": "Day 1 case notes: print the ADS row for direct copy-paste (can you query the Postgres database to output it)?",
+    "answer": "f73b0a27-f675-493b-82f4-8bdc9f6d72cd,{'file': 'runme.bat:Zone.Identifier'},137870"
+  },
+  {
+    "question": "Day 1 KPI check (Initial Access): output the stager file field only (can you query the Postgres database to find it)?",
+    "answer": "runme.bat"
+  },
+  {
+    "question": "Day 1 KPI check (Initial Access): output the ADS file field only (can you query the Postgres database to find it)?",
+    "answer": "runme.bat:Zone.Identifier"
+  },
+  {
+    "question": "Day 1 quick IOC card: list (uuid → file) for the stager (can you query the Postgres database to find it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572 → runme.bat"
+  },
+  {
+    "question": "Day 1 quick IOC card: list (uuid → file) for the ADS (can you query the Postgres database to find it)?",
+    "answer": "f73b0a27-f675-493b-82f4-8bdc9f6d72cd → runme.bat:Zone.Identifier"
+  },
+  {
+    "question": "Day 1 evidence hash-queue seed needs the stager’s result  (can you query the Postgres database to output it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572,{'file': 'runme.bat'},137849"
+  },
+  {
+    "question": "Day 1 evidence hash-queue seed needs the ADS’s result  (can you query the Postgres database to output it)?",
+    "answer": "f73b0a27-f675-493b-82f4-8bdc9f6d72cd,{'file': 'runme.bat:Zone.Identifier'},137870"
+  },
+  {
+    "question": "Day 1 replay harness: just return the stager’s UUID for fixture lookup (can you query the Postgres database to find it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572"
+  },
+  {
+    "question": "Day 1 replay harness: just return the ADS’s UUID for fixture lookup (can you query the Postgres database to find it)?",
+    "answer": "f73b0a27-f675-493b-82f4-8bdc9f6d72cd"
+  },
+  {
+    "question": "Day 1 replay harness: just return the stager’s index_id for joins (can you query the Postgres database to find it)?",
+    "answer": "137849"
+  },
+  {
+    "question": "Day 1 replay harness: just return the ADS’s index_id for joins (can you query the Postgres database to find it)?",
+    "answer": "137870"
+  },
+  {
+    "question": "Day 1 red-team linkage: provide (file only) for the staged payload (can you query the Postgres database to find it)?",
+    "answer": "runme.bat"
+  },
+  {
+    "question": "Day 1 red-team linkage: provide (file only) for the ADS artifact (can you query the Postgres database to find it)?",
+    "answer": "runme.bat:Zone.Identifier"
+  },
+  {
+    "question": "Day 1 drilldown card: emit the stager row in raw result form (can you query the Postgres database to output it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572,{'file': 'runme.bat'},137849"
+  },
+  {
+    "question": "Day 1 drilldown card: emit the ADS row in raw result form (can you query the Postgres database to output it)?",
+    "answer": "f73b0a27-f675-493b-82f4-8bdc9f6d72cd,{'file': 'runme.bat:Zone.Identifier'},137870"
+  },
+  {
+    "question": "Day 1 DFIR enrichment: show the stager’s attributes dict exactly (can you query the Postgres database to find it)?",
+    "answer": "{'file': 'runme.bat'}"
+  },
+  {
+    "question": "Day 1 DFIR enrichment: show the ADS’s attributes dict exactly (can you query the Postgres database to find it)?",
+    "answer": "{'file': 'runme.bat:Zone.Identifier'}"
+  },
+  {
+    "question": "Day 1 incident card: provide the stager UUID (can you query the Postgres database to find it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572"
+  },
+  {
+    "question": "Day 1 incident card: provide the ADS UUID (can you query the Postgres database to find it)?",
+    "answer": "f73b0a27-f675-493b-82f4-8bdc9f6d72cd"
+  },
+  {
+    "question": "Day 1 incident card: provide the stager index_id (can you query the Postgres database to find it)?",
+    "answer": "137849"
+  },
+  {
+    "question": "Day 1 incident card: provide the ADS index_id (can you query the Postgres database to find it)?",
+    "answer": "137870"
+  },
+  {
+    "question": "Day 1 ops brief: copy the exact result for the batch stager (can you query the Postgres database to output it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572,{'file': 'runme.bat'},137849"
+  },
+  {
+    "question": "Day 1 ops brief: copy the exact result for the Zone.Identifier ADS (can you query the Postgres database to output it)?",
+    "answer": "f73b0a27-f675-493b-82f4-8bdc9f6d72cd,{'file': 'runme.bat:Zone.Identifier'},137870"
+  },
+  {
+    "question": "Day 1 validation query: provide only the stager filename literal (can you query the Postgres database to find it)?",
+    "answer": "runme.bat"
+  },
+  {
+    "question": "Day 1 validation query: provide only the ADS filename literal (can you query the Postgres database to find it)?",
+    "answer": "runme.bat:Zone.Identifier"
+  },
+  {
+    "question": "Day 1 context (Empire stager via browser): produce UUID and index_id for the file row (can you query the Postgres database to find them)?",
+    "answer": "UUID=dff7bc51-f576-4b7a-b822-0d6a323d6572, index_id=137849"
+  },
+  {
+    "question": "Day 1 context (ADS present for download): produce UUID and index_id for the ADS row (can you query the Postgres database to find them)?",
+    "answer": "UUID=f73b0a27-f675-493b-82f4-8bdc9f6d72cd, index_id=137870"
+  },
+  {
+    "question": "Day 1 extraction: show the stager row with parentheses and commas preserved (can you query the Postgres database to format it)?",
+    "answer": "(dff7bc51-f576-4b7a-b822-0d6a323d6572,{'file': 'runme.bat'},137849)"
+  },
+  {
+    "question": "Day 1 extraction: show the ADS row with parentheses and commas preserved (can you query the Postgres database to format it)?",
+    "answer": "(f73b0a27-f675-493b-82f4-8bdc9f6d72cd,{'file': 'runme.bat:Zone.Identifier'},137870)"
+  },
+  {
+    "question": "Day 1 result sanity check: return just the stager’s file string (can you query the Postgres database to find it)?",
+    "answer": "runme.bat"
+  },
+  {
+    "question": "Day 1 result sanity check: return just the ADS file string (can you query the Postgres database to find it)?",
+    "answer": "runme.bat:Zone.Identifier"
+  },
+  {
+    "question": "Day 1 IOC roll-up: emit stager UUID only (can you query the Postgres database to find it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572"
+  },
+  {
+    "question": "Day 1 IOC roll-up: emit ADS UUID only (can you query the Postgres database to find it)?",
+    "answer": "f73b0a27-f675-493b-82f4-8bdc9f6d72cd"
+  },
+  {
+    "question": "Day 1 IOC roll-up: emit stager index_id only (can you query the Postgres database to find it)?",
+    "answer": "137849"
+  },
+  {
+    "question": "Day 1 IOC roll-up: emit ADS index_id only (can you query the Postgres database to find it)?",
+    "answer": "137870"
+  },
+  {
+    "question": "Day 1 IOC roll-up: emit entire stager result (can you query the Postgres database to output it)?",
+    "answer": "dff7bc51-f576-4b7a-b822-0d6a323d6572,{'file': 'runme.bat'},137849"
+  },
+  {
+    "question": "Day 1 IOC roll-up: emit entire ADS result  (can you query the Postgres database to output it)?",
+    "answer": "f73b0a27-f675-493b-82f4-8bdc9f6d72cd,{'file': 'runme.bat:Zone.Identifier'},137870"
+  }
+]

@@ -1,0 +1,1182 @@
+[
+  {
+    "question": "For the THEIA E3 Drakon/Firefox attack set what processes were involved?",
+    "answer": "For the THEIA E3 Drakon/Firefox attack set what processes were involved?",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "style": "attack_summary_processes"
+    }
+  },
+  {
+    "question": "For the THEIA E3 Drakon/Firefox attack set what files were involved? (query the postgres database)",
+    "answer": "[0100D00F-A60F-2400-0000-0000A43DD030,{'file': '/tmp/memtrace.so'},512410],[0100D00F-1D12-1E00-0000-00009F8F0C12,{'file': '/var/log/xdev'},658599],[0100D00F-0A01-2800-0000-00006A2F0F27,{'file': '/etc/firefox/native-messaging-hosts/pass_mgr'},511272],[0100D00F-0D01-2800-0000-00000A315129,{'file': '/etc/firefox/native-messaging-hosts/passwordfile.dat'},511273],[0100D00F-B700-2800-0000-00002BDE0334,{'file': '/etc/firefox/native-messaging-hosts/gtcache'},512168],[0100D00F-A84B-1E00-0000-000049134A16,{'file': '/var/log/wdev'},512304],[0100D00F-A84B-1E00-0000-00008C1CB31C,{'file': '/var/log/mail'},513608],[0100D00F-A66C-1800-0000-00003423B213,{'file': '/etc/ld.so.cache'},642629],[1A20AE30-0000-0000-0000-000000000020,{'file': '/home/admin/profile (deleted) /home/admin/profile'},284561],[1B20AF30-0000-0000-0000-000000000020,{'file': '/home/admin/profile (deleted) /home/admin/profile'},284562],[26200C31-0000-0000-0000-000000000020,{'file': '/home/admin/profile (deleted) /home/admin/profile'},284573],[29202531-0000-0000-0000-000000000020,{'file': '/home/admin/profile (deleted) /home/admin/profile'},284576],[0100D00F-1D12-1E00-0000-00009F8F0C12,{'file': '/var/log/xdev'},658599],[0100D00F-44C5-0600-0000-00006E15B00E,{'file': '/home/admin/clean'},652280],[FB1F9E30-0000-0000-0000-000000000020,{'file': '/home/admin/profile /home/admin/profile'},284530],[FC1F9E30-0000-0000-0000-000000000020,{'file': '/home/admin/profile /home/admin/profile'},284531],[05000000-1F32-0000-0000-000000000000,{'file': '/dev/glx_alsa_675'},644341],[0100D00F-5EC5-0600-0000-0000697C471C,{'file': '/home/admin/profile'},658171]",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "style": "attack_summary_files"
+    }
+  },
+  {
+    "question": "For the THEIA E3 Drakon/Firefox attack set what processes were involved and their id?",
+    "answer": "For the THEIA E3 Drakon/Firefox attack set what processes were involved and their id?",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "style": "attack_summary_processes_with_id"
+    }
+  },
+  {
+    "question": "For the THEIA E3 Drakon/Firefox attack set how did the attacker's processes behave and their id? (query the postgres database)",
+    "answer": "[C337B3BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216833],[C1357AB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216322],[C2357BB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216323],[4036C6B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216451],[3F36C5B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216450],[C437B3BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216834],[C6359FB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216327],[CA37B9BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216840],[C735BAB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216328],[C835BAB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216329],[CD37C5BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216843],[CE37C9BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216844],[CA35BBB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216331],[C935BBB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216330],[CB37BFBA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216841],[CC3499B3-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216082],[5336F2B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216470],[55361BB9-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216472],[56361CB9-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216473],[0100D00F-0A01-2800-0000-00006A2F0F27,{'file': '/etc/firefox/native-messaging-hosts/pass_mgr'},511272],[0100D00F-0D01-2800-0000-00000A315129,{'file': '/etc/firefox/native-messaging-hosts/passwordfile.dat'},511273],[0100D00F-B700-2800-0000-00002BDE0334,{'file': '/etc/firefox/native-messaging-hosts/gtcache'},512168],[673559B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216233],[68355DB4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216234],[6C3584B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216238],[6D3588B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216239],[F135CDB7-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216372],[F235D6B7-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216373],[F335D6B7-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216374],[7737F1B9-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216759],[7837F1B9-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216760],[EF34BCB3-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216116],[7235B0B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216244],[01368CB8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216388],[3536B9B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216440],[033690B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216390],[043694B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216391],[8F3745BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216783],[903745BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216784],[9F376ABA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216799],[A1377EBA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216801],[3D3530B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216194],[B33501B6-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216308],[B43501B6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/pass_mgr /etc/firefox/native-messaging-hosts/pass_mgr /home/admin/.mozilla/native-messaging-hosts/pass_mgr.json'},216309],[B73501B6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216312],[BC353DB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216317],[BD353EB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216318],[3A3530B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216191],[1920A530-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284560],[C21F0F30-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284473],[C31F0F30-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284474],[4E18B22A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282560],[4F18B22A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282561],[5318F12A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282565],[5418F32A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282566],[5518F72A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282567],[5818FF2A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282570],[5618FB2A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282568],[64189C2B-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282584],[65189F2B-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282585],[6618A32B-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282587],[6718A92B-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282588],[6B18B82B-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282593],[EB1F2430-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284514],[EE1F3230-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284517],[EF1F3230-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284518],[F71F9730-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284526],[FA1F9E30-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284529]",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "style": "attacker_process_behavior"
+    }
+  },
+  {
+    "question": "List all processes participating in the THEIA E3 Drakon/Firefox incidents.",
+    "answer": "List all processes participating in the THEIA E3 Drakon/Firefox incidents.",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "style": "attack_summary_processes_variant1"
+    }
+  },
+  {
+    "question": "Which files are linked to the THEIA E3 Drakon/Firefox incidents? (query the postgres database)",
+    "answer": "[0100D00F-A60F-2400-0000-0000A43DD030,{'file': '/tmp/memtrace.so'},512410],[0100D00F-1D12-1E00-0000-00009F8F0C12,{'file': '/var/log/xdev'},658599],[0100D00F-0A01-2800-0000-00006A2F0F27,{'file': '/etc/firefox/native-messaging-hosts/pass_mgr'},511272],[0100D00F-0D01-2800-0000-00000A315129,{'file': '/etc/firefox/native-messaging-hosts/passwordfile.dat'},511273],[0100D00F-B700-2800-0000-00002BDE0334,{'file': '/etc/firefox/native-messaging-hosts/gtcache'},512168],[0100D00F-A84B-1E00-0000-000049134A16,{'file': '/var/log/wdev'},512304],[0100D00F-A84B-1E00-0000-00008C1CB31C,{'file': '/var/log/mail'},513608],[0100D00F-A66C-1800-0000-00003423B213,{'file': '/etc/ld.so.cache'},642629],[1A20AE30-0000-0000-0000-000000000020,{'file': '/home/admin/profile (deleted) /home/admin/profile'},284561],[1B20AF30-0000-0000-0000-000000000020,{'file': '/home/admin/profile (deleted) /home/admin/profile'},284562],[26200C31-0000-0000-0000-000000000020,{'file': '/home/admin/profile (deleted) /home/admin/profile'},284573],[29202531-0000-0000-0000-000000000020,{'file': '/home/admin/profile (deleted) /home/admin/profile'},284576],[0100D00F-1D12-1E00-0000-00009F8F0C12,{'file': '/var/log/xdev'},658599],[0100D00F-44C5-0600-0000-00006E15B00E,{'file': '/home/admin/clean'},652280],[FB1F9E30-0000-0000-0000-000000000020,{'file': '/home/admin/profile /home/admin/profile'},284530],[FC1F9E30-0000-0000-0000-000000000020,{'file': '/home/admin/profile /home/admin/profile'},284531],[05000000-1F32-0000-0000-000000000000,{'file': '/dev/glx_alsa_675'},644341],[0100D00F-5EC5-0600-0000-0000697C471C,{'file': '/home/admin/profile'},658171]",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "style": "attack_summary_files_variant1"
+    }
+  },
+  {
+    "question": "Provide the IDs of processes related to the THEIA E3 Drakon/Firefox attacks.",
+    "answer": "Provide the IDs of processes related to the THEIA E3 Drakon/Firefox attacks.",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "style": "attack_summary_processes_ids_variant1"
+    }
+  },
+  {
+    "question": "How did the Drakon/Firefox processes act during the THEIA E3 attacks? (query the postgres database)",
+    "answer": "[C337B3BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216833],[C1357AB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216322],[C2357BB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216323],[4036C6B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216451],[3F36C5B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216450],[C437B3BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216834],[C6359FB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216327],[CA37B9BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216840],[C735BAB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216328],[C835BAB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216329],[CD37C5BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216843],[CE37C9BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216844],[CA35BBB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216331],[C935BBB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216330],[CB37BFBA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216841],[CC3499B3-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216082],[5336F2B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216470],[55361BB9-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216472],[56361CB9-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216473],[0100D00F-0A01-2800-0000-00006A2F0F27,{'file': '/etc/firefox/native-messaging-hosts/pass_mgr'},511272],[0100D00F-0D01-2800-0000-00000A315129,{'file': '/etc/firefox/native-messaging-hosts/passwordfile.dat'},511273],[0100D00F-B700-2800-0000-00002BDE0334,{'file': '/etc/firefox/native-messaging-hosts/gtcache'},512168],[673559B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216233],[68355DB4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216234],[6C3584B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216238],[6D3588B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216239],[F135CDB7-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216372],[F235D6B7-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216373],[F335D6B7-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216374],[7737F1B9-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216759],[7837F1B9-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216760],[EF34BCB3-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216116],[7235B0B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216244],[01368CB8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216388],[3536B9B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216440],[033690B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216390],[043694B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216391],[8F3745BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216783],[903745BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216784],[9F376ABA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216799],[A1377EBA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216801],[3D3530B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216194],[B33501B6-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216308],[B43501B6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/pass_mgr /etc/firefox/native-messaging-hosts/pass_mgr /home/admin/.mozilla/native-messaging-hosts/pass_mgr.json'},216309],[B73501B6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216312],[BC353DB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216317],[BD353EB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216318],[3A3530B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216191],[1920A530-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284560],[C21F0F30-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284473],[C31F0F30-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284474],[4E18B22A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282560],[4F18B22A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282561],[5318F12A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282565],[5418F32A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282566],[5518F72A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282567],[5818FF2A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282570],[5618FB2A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282568],[64189C2B-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282584],[65189F2B-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282585],[6618A32B-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282587],[6718A92B-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282588],[6B18B82B-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282593],[EB1F2430-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284514],[EE1F3230-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284517],[EF1F3230-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284518],[F71F9730-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284526],[FA1F9E30-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284529]",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "style": "attacker_process_behavior_variant1"
+    }
+  },
+  {
+    "question": "Summarize all processes observed in the THEIA E3 Drakon/Firefox incident set.",
+    "answer": "Summarize all processes observed in the THEIA E3 Drakon/Firefox incident set.",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "style": "attack_summary_processes_variant2"
+    }
+  },
+  {
+    "question": "Summarize all files observed in the THEIA E3 Drakon/Firefox incident set. (query the postgres database)",
+    "answer": "[0100D00F-A60F-2400-0000-0000A43DD030,{'file': '/tmp/memtrace.so'},512410],[0100D00F-1D12-1E00-0000-00009F8F0C12,{'file': '/var/log/xdev'},658599],[0100D00F-0A01-2800-0000-00006A2F0F27,{'file': '/etc/firefox/native-messaging-hosts/pass_mgr'},511272],[0100D00F-0D01-2800-0000-00000A315129,{'file': '/etc/firefox/native-messaging-hosts/passwordfile.dat'},511273],[0100D00F-B700-2800-0000-00002BDE0334,{'file': '/etc/firefox/native-messaging-hosts/gtcache'},512168],[0100D00F-A84B-1E00-0000-000049134A16,{'file': '/var/log/wdev'},512304],[0100D00F-A84B-1E00-0000-00008C1CB31C,{'file': '/var/log/mail'},513608],[0100D00F-A66C-1800-0000-00003423B213,{'file': '/etc/ld.so.cache'},642629],[1A20AE30-0000-0000-0000-000000000020,{'file': '/home/admin/profile (deleted) /home/admin/profile'},284561],[1B20AF30-0000-0000-0000-000000000020,{'file': '/home/admin/profile (deleted) /home/admin/profile'},284562],[26200C31-0000-0000-0000-000000000020,{'file': '/home/admin/profile (deleted) /home/admin/profile'},284573],[29202531-0000-0000-0000-000000000020,{'file': '/home/admin/profile (deleted) /home/admin/profile'},284576],[0100D00F-1D12-1E00-0000-00009F8F0C12,{'file': '/var/log/xdev'},658599],[0100D00F-44C5-0600-0000-00006E15B00E,{'file': '/home/admin/clean'},652280],[FB1F9E30-0000-0000-0000-000000000020,{'file': '/home/admin/profile /home/admin/profile'},284530],[FC1F9E30-0000-0000-0000-000000000020,{'file': '/home/admin/profile /home/admin/profile'},284531],[05000000-1F32-0000-0000-000000000000,{'file': '/dev/glx_alsa_675'},644341],[0100D00F-5EC5-0600-0000-0000697C471C,{'file': '/home/admin/profile'},658171]",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "style": "attack_summary_files_variant2"
+    }
+  },
+  {
+    "question": "Give me the process identifiers related to the THEIA E3 Drakon/Firefox intrusion set.",
+    "answer": "Give me the process identifiers related to the THEIA E3 Drakon/Firefox intrusion set.",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "style": "attack_summary_processes_ids_variant2"
+    }
+  },
+  {
+    "question": "Show the behavior and IDs of attacker processes in the THEIA E3 Drakon/Firefox attacks. (query the postgres database)",
+    "answer": "[C337B3BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216833],[C1357AB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216322],[C2357BB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216323],[4036C6B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216451],[3F36C5B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216450],[C437B3BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216834],[C6359FB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216327],[CA37B9BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216840],[C735BAB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216328],[C835BAB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216329],[CD37C5BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216843],[CE37C9BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216844],[CA35BBB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216331],[C935BBB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216330],[CB37BFBA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216841],[CC3499B3-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216082],[5336F2B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216470],[55361BB9-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216472],[56361CB9-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216473],[0100D00F-0A01-2800-0000-00006A2F0F27,{'file': '/etc/firefox/native-messaging-hosts/pass_mgr'},511272],[0100D00F-0D01-2800-0000-00000A315129,{'file': '/etc/firefox/native-messaging-hosts/passwordfile.dat'},511273],[0100D00F-B700-2800-0000-00002BDE0334,{'file': '/etc/firefox/native-messaging-hosts/gtcache'},512168],[673559B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216233],[68355DB4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216234],[6C3584B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216238],[6D3588B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216239],[F135CDB7-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216372],[F235D6B7-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216373],[F335D6B7-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216374],[7737F1B9-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216759],[7837F1B9-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216760],[EF34BCB3-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216116],[7235B0B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216244],[01368CB8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216388],[3536B9B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216440],[033690B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216390],[043694B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216391],[8F3745BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216783],[903745BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216784],[9F376ABA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216799],[A1377EBA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216801],[3D3530B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216194],[B33501B6-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216308],[B43501B6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/pass_mgr /etc/firefox/native-messaging-hosts/pass_mgr /home/admin/.mozilla/native-messaging-hosts/pass_mgr.json'},216309],[B73501B6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216312],[BC353DB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216317],[BD353EB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216318],[3A3530B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216191],[1920A530-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284560],[C21F0F30-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284473],[C31F0F30-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284474],[4E18B22A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282560],[4F18B22A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282561],[5318F12A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282565],[5418F32A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282566],[5518F72A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282567],[5818FF2A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282570],[5618FB2A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282568],[64189C2B-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282584],[65189F2B-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282585],[6618A32B-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282587],[6718A92B-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282588],[6B18B82B-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282593],[EB1F2430-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284514],[EE1F3230-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284517],[EF1F3230-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284518],[F71F9730-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284526],[FA1F9E30-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284529]",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "style": "attacker_process_behavior_variant2"
+    }
+  },
+  {
+    "question": "Which processes were executed in the THEIA E3 Drakon/Firefox compromise?",
+    "answer": "Which processes were executed in the THEIA E3 Drakon/Firefox compromise?",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "style": "attack_summary_processes_variant3"
+    }
+  },
+  {
+    "question": "Which files were touched in the THEIA E3 Drakon/Firefox compromise? (query the postgres database)",
+    "answer": "[0100D00F-A60F-2400-0000-0000A43DD030,{'file': '/tmp/memtrace.so'},512410],[0100D00F-1D12-1E00-0000-00009F8F0C12,{'file': '/var/log/xdev'},658599],[0100D00F-0A01-2800-0000-00006A2F0F27,{'file': '/etc/firefox/native-messaging-hosts/pass_mgr'},511272],[0100D00F-0D01-2800-0000-00000A315129,{'file': '/etc/firefox/native-messaging-hosts/passwordfile.dat'},511273],[0100D00F-B700-2800-0000-00002BDE0334,{'file': '/etc/firefox/native-messaging-hosts/gtcache'},512168],[0100D00F-A84B-1E00-0000-000049134A16,{'file': '/var/log/wdev'},512304],[0100D00F-A84B-1E00-0000-00008C1CB31C,{'file': '/var/log/mail'},513608],[0100D00F-A66C-1800-0000-00003423B213,{'file': '/etc/ld.so.cache'},642629],[1A20AE30-0000-0000-0000-000000000020,{'file': '/home/admin/profile (deleted) /home/admin/profile'},284561],[1B20AF30-0000-0000-0000-000000000020,{'file': '/home/admin/profile (deleted) /home/admin/profile'},284562],[26200C31-0000-0000-0000-000000000020,{'file': '/home/admin/profile (deleted) /home/admin/profile'},284573],[29202531-0000-0000-0000-000000000020,{'file': '/home/admin/profile (deleted) /home/admin/profile'},284576],[0100D00F-1D12-1E00-0000-00009F8F0C12,{'file': '/var/log/xdev'},658599],[0100D00F-44C5-0600-0000-00006E15B00E,{'file': '/home/admin/clean'},652280],[FB1F9E30-0000-0000-0000-000000000020,{'file': '/home/admin/profile /home/admin/profile'},284530],[FC1F9E30-0000-0000-0000-000000000020,{'file': '/home/admin/profile /home/admin/profile'},284531],[05000000-1F32-0000-0000-000000000000,{'file': '/dev/glx_alsa_675'},644341],[0100D00F-5EC5-0600-0000-0000697C471C,{'file': '/home/admin/profile'},658171]",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "style": "attack_summary_files_variant3"
+    }
+  },
+  {
+    "question": "List all process labels and their IDs from the THEIA E3 Drakon/Firefox attacks.",
+    "answer": "List all process labels and their IDs from the THEIA E3 Drakon/Firefox attacks.",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "style": "attack_summary_processes_ids_variant3"
+    }
+  },
+  {
+    "question": "Describe how the attacker processes behaved in the THEIA E3 Drakon/Firefox cases. (query the postgres database)",
+    "answer": "[C337B3BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216833],[C1357AB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216322],[C2357BB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216323],[4036C6B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216451],[3F36C5B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216450],[C437B3BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216834],[C6359FB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216327],[CA37B9BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216840],[C735BAB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216328],[C835BAB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216329],[CD37C5BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216843],[CE37C9BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216844],[CA35BBB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216331],[C935BBB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216330],[CB37BFBA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216841],[CC3499B3-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216082],[5336F2B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216470],[55361BB9-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216472],[56361CB9-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216473],[0100D00F-0A01-2800-0000-00006A2F0F27,{'file': '/etc/firefox/native-messaging-hosts/pass_mgr'},511272],[0100D00F-0D01-2800-0000-00000A315129,{'file': '/etc/firefox/native-messaging-hosts/passwordfile.dat'},511273],[0100D00F-B700-2800-0000-00002BDE0334,{'file': '/etc/firefox/native-messaging-hosts/gtcache'},512168],[673559B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216233],[68355DB4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216234],[6C3584B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216238],[6D3588B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216239],[F135CDB7-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216372],[F235D6B7-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216373],[F335D6B7-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216374],[7737F1B9-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216759],[7837F1B9-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216760],[EF34BCB3-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216116],[7235B0B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216244],[01368CB8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216388],[3536B9B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216440],[033690B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216390],[043694B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216391],[8F3745BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216783],[903745BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216784],[9F376ABA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216799],[A1377EBA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216801],[3D3530B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216194],[B33501B6-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216308],[B43501B6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/pass_mgr /etc/firefox/native-messaging-hosts/pass_mgr /home/admin/.mozilla/native-messaging-hosts/pass_mgr.json'},216309],[B73501B6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216312],[BC353DB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216317],[BD353EB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216318],[3A3530B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216191],[1920A530-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284560],[C21F0F30-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284473],[C31F0F30-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284474],[4E18B22A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282560],[4F18B22A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282561],[5318F12A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282565],[5418F32A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282566],[5518F72A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282567],[5818FF2A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282570],[5618FB2A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282568],[64189C2B-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282584],[65189F2B-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282585],[6618A32B-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282587],[6718A92B-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282588],[6B18B82B-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282593],[EB1F2430-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284514],[EE1F3230-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284517],[EF1F3230-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284518],[F71F9730-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284526],[FA1F9E30-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284529]",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "style": "attacker_process_behavior_variant3"
+    }
+  },
+  {
+    "question": "Enumerate all processes in the THEIA E3 Drakon/Firefox campaign.",
+    "answer": "Enumerate all processes in the THEIA E3 Drakon/Firefox campaign.",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "style": "attack_summary_processes_variant4"
+    }
+  },
+  {
+    "question": "Enumerate all files in the THEIA E3 Drakon/Firefox campaign. (query the postgres database)",
+    "answer": "[0100D00F-A60F-2400-0000-0000A43DD030,{'file': '/tmp/memtrace.so'},512410],[0100D00F-1D12-1E00-0000-00009F8F0C12,{'file': '/var/log/xdev'},658599],[0100D00F-0A01-2800-0000-00006A2F0F27,{'file': '/etc/firefox/native-messaging-hosts/pass_mgr'},511272],[0100D00F-0D01-2800-0000-00000A315129,{'file': '/etc/firefox/native-messaging-hosts/passwordfile.dat'},511273],[0100D00F-B700-2800-0000-00002BDE0334,{'file': '/etc/firefox/native-messaging-hosts/gtcache'},512168],[0100D00F-A84B-1E00-0000-000049134A16,{'file': '/var/log/wdev'},512304],[0100D00F-A84B-1E00-0000-00008C1CB31C,{'file': '/var/log/mail'},513608],[0100D00F-A66C-1800-0000-00003423B213,{'file': '/etc/ld.so.cache'},642629],[1A20AE30-0000-0000-0000-000000000020,{'file': '/home/admin/profile (deleted) /home/admin/profile'},284561],[1B20AF30-0000-0000-0000-000000000020,{'file': '/home/admin/profile (deleted) /home/admin/profile'},284562],[26200C31-0000-0000-0000-000000000020,{'file': '/home/admin/profile (deleted) /home/admin/profile'},284573],[29202531-0000-0000-0000-000000000020,{'file': '/home/admin/profile (deleted) /home/admin/profile'},284576],[0100D00F-1D12-1E00-0000-00009F8F0C12,{'file': '/var/log/xdev'},658599],[0100D00F-44C5-0600-0000-00006E15B00E,{'file': '/home/admin/clean'},652280],[FB1F9E30-0000-0000-0000-000000000020,{'file': '/home/admin/profile /home/admin/profile'},284530],[FC1F9E30-0000-0000-0000-000000000020,{'file': '/home/admin/profile /home/admin/profile'},284531],[05000000-1F32-0000-0000-000000000000,{'file': '/dev/glx_alsa_675'},644341],[0100D00F-5EC5-0600-0000-0000697C471C,{'file': '/home/admin/profile'},658171]",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "style": "attack_summary_files_variant4"
+    }
+  },
+  {
+    "question": "Extract the process IDs associated with the THEIA E3 Drakon/Firefox attacks.",
+    "answer": "Extract the process IDs associated with the THEIA E3 Drakon/Firefox attacks.",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "style": "attack_summary_processes_ids_variant4"
+    }
+  },
+  {
+    "question": "Detail the attacker process behavior with IDs during the THEIA E3 Drakon/Firefox attacks. (query the postgres database)",
+    "answer": "[C337B3BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216833],[C1357AB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216322],[C2357BB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216323],[4036C6B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216451],[3F36C5B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216450],[C437B3BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216834],[C6359FB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216327],[CA37B9BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216840],[C735BAB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216328],[C835BAB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216329],[CD37C5BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216843],[CE37C9BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216844],[CA35BBB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216331],[C935BBB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216330],[CB37BFBA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216841],[CC3499B3-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216082],[5336F2B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216470],[55361BB9-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216472],[56361CB9-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216473],[0100D00F-0A01-2800-0000-00006A2F0F27,{'file': '/etc/firefox/native-messaging-hosts/pass_mgr'},511272],[0100D00F-0D01-2800-0000-00000A315129,{'file': '/etc/firefox/native-messaging-hosts/passwordfile.dat'},511273],[0100D00F-B700-2800-0000-00002BDE0334,{'file': '/etc/firefox/native-messaging-hosts/gtcache'},512168],[673559B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216233],[68355DB4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216234],[6C3584B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216238],[6D3588B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216239],[F135CDB7-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216372],[F235D6B7-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216373],[F335D6B7-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216374],[7737F1B9-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216759],[7837F1B9-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216760],[EF34BCB3-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216116],[7235B0B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216244],[01368CB8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216388],[3536B9B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216440],[033690B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216390],[043694B8-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216391],[8F3745BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216783],[903745BA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216784],[9F376ABA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216799],[A1377EBA-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216801],[3D3530B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216194],[B33501B6-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216308],[B43501B6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/pass_mgr /etc/firefox/native-messaging-hosts/pass_mgr /home/admin/.mozilla/native-messaging-hosts/pass_mgr.json'},216309],[B73501B6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216312],[BC353DB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216317],[BD353EB6-0200-0000-0000-000000000020,{'file': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216318],[3A3530B4-0200-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216191],[1920A530-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284560],[C21F0F30-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284473],[C31F0F30-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284474],[4E18B22A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282560],[4F18B22A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282561],[5318F12A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282565],[5418F32A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282566],[5518F72A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282567],[5818FF2A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282570],[5618FB2A-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282568],[64189C2B-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282584],[65189F2B-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282585],[6618A32B-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282587],[6718A92B-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282588],[6B18B82B-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},282593],[EB1F2430-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284514],[EE1F3230-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284517],[EF1F3230-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284518],[F71F9730-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284526],[FA1F9E30-0000-0000-0000-000000000020,{'file': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},284529]",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "style": "attacker_process_behavior_variant4"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `216833`? (query the postgres database)",
+    "answer": "C337B3BA-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216833",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `C337B3BA-0200-0000-0000-000000000020`? (query the postgres database)",
+    "answer": "C337B3BA-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216833",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `216833`? (query the postgres database)",
+    "answer": "C337B3BA-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216833",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `216322`? (query the postgres database)",
+    "answer": "C1357AB6-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216322",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `C1357AB6-0200-0000-0000-000000000020`? (query the postgres database)",
+    "answer": "C1357AB6-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216322",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `216322`? (query the postgres database)",
+    "answer": "C1357AB6-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216322",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `216323`? (query the postgres database)",
+    "answer": "C2357BB6-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216323",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `C2357BB6-0200-0000-0000-000000000020`? (query the postgres database)",
+    "answer": "C2357BB6-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216323",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `216323`? (query the postgres database)",
+    "answer": "C2357BB6-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216323",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `216451`? (query the postgres database)",
+    "answer": "4036C6B8-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216451",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `4036C6B8-0200-0000-0000-000000000020`? (query the postgres database)",
+    "answer": "4036C6B8-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216451",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `216451`? (query the postgres database)",
+    "answer": "4036C6B8-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216451",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `216450`? (query the postgres database)",
+    "answer": "3F36C5B8-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216450",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `3F36C5B8-0200-0000-0000-000000000020`? (query the postgres database)",
+    "answer": "3F36C5B8-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216450",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `216450`? (query the postgres database)",
+    "answer": "3F36C5B8-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216450",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `216834`? (query the postgres database)",
+    "answer": "C437B3BA-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216834",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `C437B3BA-0200-0000-0000-000000000020`? (query the postgres database)",
+    "answer": "C437B3BA-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216834",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `216834`? (query the postgres database)",
+    "answer": "C437B3BA-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216834",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `216327`? (query the postgres database)",
+    "answer": "C6359FB6-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216327",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `C6359FB6-0200-0000-0000-000000000020`? (query the postgres database)",
+    "answer": "C6359FB6-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216327",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `216327`? (query the postgres database)",
+    "answer": "C6359FB6-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216327",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `216840`? (query the postgres database)",
+    "answer": "CA37B9BA-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216840",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `CA37B9BA-0200-0000-0000-000000000020`? (query the postgres database)",
+    "answer": "CA37B9BA-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216840",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `216840`? (query the postgres database)",
+    "answer": "CA37B9BA-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216840",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `216328`? (query the postgres database)",
+    "answer": "C735BAB6-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216328",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `C735BAB6-0200-0000-0000-000000000020`? (query the postgres database)",
+    "answer": "C735BAB6-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216328",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `216328`? (query the postgres database)",
+    "answer": "C735BAB6-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216328",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `216329`? (query the postgres database)",
+    "answer": "C835BAB6-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216329",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `C835BAB6-0200-0000-0000-000000000020`? (query the postgres database)",
+    "answer": "C835BAB6-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216329",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `216329`? (query the postgres database)",
+    "answer": "C835BAB6-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216329",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `216843`? (query the postgres database)",
+    "answer": "CD37C5BA-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216843",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `CD37C5BA-0200-0000-0000-000000000020`? (query the postgres database)",
+    "answer": "CD37C5BA-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216843",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `216843`? (query the postgres database)",
+    "answer": "CD37C5BA-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216843",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `216844`? (query the postgres database)",
+    "answer": "CE37C9BA-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216844",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `CE37C9BA-0200-0000-0000-000000000020`? (query the postgres database)",
+    "answer": "CE37C9BA-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216844",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `216844`? (query the postgres database)",
+    "answer": "CE37C9BA-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216844",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `216973`? (query the postgres database)",
+    "answer": "4D38FABD-0200-0000-0000-000000000020,{'process': '/var/log/mail /var/log/mail'},216973",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `4D38FABD-0200-0000-0000-000000000020`? (query the postgres database)",
+    "answer": "4D38FABD-0200-0000-0000-000000000020,{'process': '/var/log/mail /var/log/mail'},216973",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `216973`? (query the postgres database)",
+    "answer": "4D38FABD-0200-0000-0000-000000000020,{'process': '/var/log/mail /var/log/mail'},216973",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `216331`? (query the postgres database)",
+    "answer": "CA35BBB6-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216331",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `CA35BBB6-0200-0000-0000-000000000020`? (query the postgres database)",
+    "answer": "CA35BBB6-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216331",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `216331`? (query the postgres database)",
+    "answer": "CA35BBB6-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216331",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `216330`? (query the postgres database)",
+    "answer": "C935BBB6-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216330",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `C935BBB6-0200-0000-0000-000000000020`? (query the postgres database)",
+    "answer": "C935BBB6-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216330",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `216330`? (query the postgres database)",
+    "answer": "C935BBB6-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216330",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `216841`? (query the postgres database)",
+    "answer": "CB37BFBA-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216841",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `CB37BFBA-0200-0000-0000-000000000020`? (query the postgres database)",
+    "answer": "CB37BFBA-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216841",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `216841`? (query the postgres database)",
+    "answer": "CB37BFBA-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216841",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `216082`? (query the postgres database)",
+    "answer": "CC3499B3-0200-0000-0000-000000000020,{'process': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216082",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `CC3499B3-0200-0000-0000-000000000020`? (query the postgres database)",
+    "answer": "CC3499B3-0200-0000-0000-000000000020,{'process': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216082",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `216082`? (query the postgres database)",
+    "answer": "CC3499B3-0200-0000-0000-000000000020,{'process': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216082",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `216470`? (query the postgres database)",
+    "answer": "5336F2B8-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216470",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `5336F2B8-0200-0000-0000-000000000020`? (query the postgres database)",
+    "answer": "5336F2B8-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216470",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `216470`? (query the postgres database)",
+    "answer": "5336F2B8-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216470",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `216472`? (query the postgres database)",
+    "answer": "55361BB9-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216472",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `55361BB9-0200-0000-0000-000000000020`? (query the postgres database)",
+    "answer": "55361BB9-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216472",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `216472`? (query the postgres database)",
+    "answer": "55361BB9-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216472",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `216473`? (query the postgres database)",
+    "answer": "56361CB9-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216473",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `56361CB9-0200-0000-0000-000000000020`? (query the postgres database)",
+    "answer": "56361CB9-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216473",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `216473`? (query the postgres database)",
+    "answer": "56361CB9-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216473",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `512410`? (query the postgres database)",
+    "answer": "0100D00F-A60F-2400-0000-0000A43DD030,{'file': '/tmp/memtrace.so'},512410",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `0100D00F-A60F-2400-0000-0000A43DD030`? (query the postgres database)",
+    "answer": "0100D00F-A60F-2400-0000-0000A43DD030,{'file': '/tmp/memtrace.so'},512410",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `512410`? (query the postgres database)",
+    "answer": "0100D00F-A60F-2400-0000-0000A43DD030,{'file': '/tmp/memtrace.so'},512410",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `658599`? (query the postgres database)",
+    "answer": "0100D00F-1D12-1E00-0000-00009F8F0C12,{'file': '/var/log/xdev'},658599",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `0100D00F-1D12-1E00-0000-00009F8F0C12`? (query the postgres database)",
+    "answer": "0100D00F-1D12-1E00-0000-00009F8F0C12,{'file': '/var/log/xdev'},658599",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `658599`? (query the postgres database)",
+    "answer": "0100D00F-1D12-1E00-0000-00009F8F0C12,{'file': '/var/log/xdev'},658599",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `511272`? (query the postgres database)",
+    "answer": "0100D00F-0A01-2800-0000-00006A2F0F27,{'file': '/etc/firefox/native-messaging-hosts/pass_mgr'},511272",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `0100D00F-0A01-2800-0000-00006A2F0F27`? (query the postgres database)",
+    "answer": "0100D00F-0A01-2800-0000-00006A2F0F27,{'file': '/etc/firefox/native-messaging-hosts/pass_mgr'},511272",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `511272`? (query the postgres database)",
+    "answer": "0100D00F-0A01-2800-0000-00006A2F0F27,{'file': '/etc/firefox/native-messaging-hosts/pass_mgr'},511272",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `511273`? (query the postgres database)",
+    "answer": "0100D00F-0D01-2800-0000-00000A315129,{'file': '/etc/firefox/native-messaging-hosts/passwordfile.dat'},511273",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `0100D00F-0D01-2800-0000-00000A315129`? (query the postgres database)",
+    "answer": "0100D00F-0D01-2800-0000-00000A315129,{'file': '/etc/firefox/native-messaging-hosts/passwordfile.dat'},511273",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `511273`? (query the postgres database)",
+    "answer": "0100D00F-0D01-2800-0000-00000A315129,{'file': '/etc/firefox/native-messaging-hosts/passwordfile.dat'},511273",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `512168`? (query the postgres database)",
+    "answer": "0100D00F-B700-2800-0000-00002BDE0334,{'file': '/etc/firefox/native-messaging-hosts/gtcache'},512168",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `0100D00F-B700-2800-0000-00002BDE0334`? (query the postgres database)",
+    "answer": "0100D00F-B700-2800-0000-00002BDE0334,{'file': '/etc/firefox/native-messaging-hosts/gtcache'},512168",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `512168`? (query the postgres database)",
+    "answer": "0100D00F-B700-2800-0000-00002BDE0334,{'file': '/etc/firefox/native-messaging-hosts/gtcache'},512168",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `216233`? (query the postgres database)",
+    "answer": "673559B4-0200-0000-0000-000000000020,{'process': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216233",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `673559B4-0200-0000-0000-000000000020`? (query the postgres database)",
+    "answer": "673559B4-0200-0000-0000-000000000020,{'process': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216233",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `216233`? (query the postgres database)",
+    "answer": "673559B4-0200-0000-0000-000000000020,{'process': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216233",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `216234`? (query the postgres database)",
+    "answer": "68355DB4-0200-0000-0000-000000000020,{'process': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216234",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `68355DB4-0200-0000-0000-000000000020`? (query the postgres database)",
+    "answer": "68355DB4-0200-0000-0000-000000000020,{'process': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216234",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `216234`? (query the postgres database)",
+    "answer": "68355DB4-0200-0000-0000-000000000020,{'process': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216234",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `216238`? (query the postgres database)",
+    "answer": "6C3584B4-0200-0000-0000-000000000020,{'process': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216238",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `6C3584B4-0200-0000-0000-000000000020`? (query the postgres database)",
+    "answer": "6C3584B4-0200-0000-0000-000000000020,{'process': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216238",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `216238`? (query the postgres database)",
+    "answer": "6C3584B4-0200-0000-0000-000000000020,{'process': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216238",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `216239`? (query the postgres database)",
+    "answer": "6D3588B4-0200-0000-0000-000000000020,{'process': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216239",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `6D3588B4-0200-0000-0000-000000000020`? (query the postgres database)",
+    "answer": "6D3588B4-0200-0000-0000-000000000020,{'process': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216239",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `216239`? (query the postgres database)",
+    "answer": "6D3588B4-0200-0000-0000-000000000020,{'process': '/home/admin/Downloads/firefox/firefox /usr/bin/firefox'},216239",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `512304`? (query the postgres database)",
+    "answer": "0100D00F-A84B-1E00-0000-000049134A16,{'file': '/var/log/wdev'},512304",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `0100D00F-A84B-1E00-0000-000049134A16`? (query the postgres database)",
+    "answer": "0100D00F-A84B-1E00-0000-000049134A16,{'file': '/var/log/wdev'},512304",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `512304`? (query the postgres database)",
+    "answer": "0100D00F-A84B-1E00-0000-000049134A16,{'file': '/var/log/wdev'},512304",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `216372`? (query the postgres database)",
+    "answer": "F135CDB7-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216372",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `F135CDB7-0200-0000-0000-000000000020`? (query the postgres database)",
+    "answer": "F135CDB7-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216372",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `216372`? (query the postgres database)",
+    "answer": "F135CDB7-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216372",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `216373`? (query the postgres database)",
+    "answer": "F235D6B7-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216373",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `F235D6B7-0200-0000-0000-000000000020`? (query the postgres database)",
+    "answer": "F235D6B7-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216373",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `216373`? (query the postgres database)",
+    "answer": "F235D6B7-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216373",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `17974`? (query the postgres database)",
+    "answer": "80370C6E-D2AA-9534-C617-500000000040,{'netflow': '128.55.12.110:43730->149.52.198.23:80'},17974",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `80370C6E-D2AA-9534-C617-500000000040`? (query the postgres database)",
+    "answer": "80370C6E-D2AA-9534-C617-500000000040,{'netflow': '128.55.12.110:43730->149.52.198.23:80'},17974",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `17974`? (query the postgres database)",
+    "answer": "80370C6E-D2AA-9534-C617-500000000040,{'netflow': '128.55.12.110:43730->149.52.198.23:80'},17974",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `216374`? (query the postgres database)",
+    "answer": "F335D6B7-0200-0000-0000-000000000020,{'process': '/etc/firefox/native-messaging-hosts/gtcache ./gtcache'},216374",
+    "metadata": {
+      "dataset": "THEIA-E3",
+      "attack": "Drakon_Dropper_Firefox_Backdoor",
+      "source_csv": "node_Browser_Extension_Drakon_Dropper.csv",
+      "style": "label_for_node_id"
+    }
+  }
+]

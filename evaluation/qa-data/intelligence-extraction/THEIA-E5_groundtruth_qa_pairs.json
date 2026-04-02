@@ -1,0 +1,1182 @@
+[
+  {
+    "question": "For the THEIA E5 Firefox/Drakon/APT attack set what processes were involved?",
+    "answer": "For the THEIA E5 Firefox/Drakon/APT attack set what processes were involved?",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "style": "attack_summary_processes"
+    }
+  },
+  {
+    "question": "For the THEIA E5 Firefox/Drakon/APT attack set what files were involved? (query the postgres database)",
+    "answer": "[0100D00F-3437-3C00-0000-00004B61DC5C,{'file': '/var/log/sshdlog'},3636314],[12000000-9652-CA02-0000-000000000000,{'file': '/run/shm/lc'},3636064]",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "style": "attack_summary_files"
+    }
+  },
+  {
+    "question": "For the THEIA E5 Firefox/Drakon/APT attack set what processes were involved and their id?",
+    "answer": "For the THEIA E5 Firefox/Drakon/APT attack set what processes were involved and their id?",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "style": "attack_summary_processes_with_id"
+    }
+  },
+  {
+    "question": "For the THEIA E5 Firefox/Drakon/APT attack set how did the attacker's processes behave and their id? (query the postgres database)",
+    "answer": "[6CCFB5A3-9CB2-5689-BA97-7776FBB241F0,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},462666],[49EFF3E1-5FD4-50FF-8C22-B12E8C7A72DD,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},462667],[EA1A155C-E196-5FDA-9F66-A7566988D863,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},463193],[86267D07-B3FB-57D3-9667-4D9EE753DC83,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},463500],[FB39B4E5-3279-5FFD-8F6E-39F4786DA309,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},463528],[8D12627C-42A6-50C9-B4DE-A3ED440E33BD,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},463533],[F3AB14A3-4CC1-54F3-BEFB-092E67BE33CC,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},464576],[599B082D-A4DE-5153-B9A1-005DD53458ED,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},464579],[2C4719F7-5AF8-5099-A89D-E67CA90F18B6,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},465100],[16078C68-57FD-506D-92E9-29035A8C800C,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},465365],[F3470B6E-32F1-55CD-BDBB-29271D1A1337,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},465366],[4B0F1E8B-633B-55E5-9CE6-3C3013BCFC97,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},465367]",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "style": "attacker_process_behavior"
+    }
+  },
+  {
+    "question": "List all processes participating in the THEIA E5 Firefox/Drakon/APT incidents.",
+    "answer": "List all processes participating in the THEIA E5 Firefox/Drakon/APT incidents.",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "style": "attack_summary_processes_variant1"
+    }
+  },
+  {
+    "question": "Which files are linked to the THEIA E5 Firefox/Drakon/APT incidents? (query the postgres database)",
+    "answer": "[0100D00F-3437-3C00-0000-00004B61DC5C,{'file': '/var/log/sshdlog'},3636314],[12000000-9652-CA02-0000-000000000000,{'file': '/run/shm/lc'},3636064]",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "style": "attack_summary_files_variant1"
+    }
+  },
+  {
+    "question": "Provide the IDs of processes related to the THEIA E5 Firefox/Drakon/APT attacks.",
+    "answer": "Provide the IDs of processes related to the THEIA E5 Firefox/Drakon/APT attacks.",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "style": "attack_summary_processes_ids_variant1"
+    }
+  },
+  {
+    "question": "How did the Firefox/Drakon/APT processes act during the THEIA E5 attacks? (query the postgres database)",
+    "answer": "[6CCFB5A3-9CB2-5689-BA97-7776FBB241F0,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},462666],[49EFF3E1-5FD4-50FF-8C22-B12E8C7A72DD,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},462667],[EA1A155C-E196-5FDA-9F66-A7566988D863,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},463193],[86267D07-B3FB-57D3-9667-4D9EE753DC83,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},463500],[FB39B4E5-3279-5FFD-8F6E-39F4786DA309,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},463528],[8D12627C-42A6-50C9-B4DE-A3ED440E33BD,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},463533],[F3AB14A3-4CC1-54F3-BEFB-092E67BE33CC,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},464576],[599B082D-A4DE-5153-B9A1-005DD53458ED,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},464579],[2C4719F7-5AF8-5099-A89D-E67CA90F18B6,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},465100],[16078C68-57FD-506D-92E9-29035A8C800C,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},465365],[F3470B6E-32F1-55CD-BDBB-29271D1A1337,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},465366],[4B0F1E8B-633B-55E5-9CE6-3C3013BCFC97,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},465367]",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "style": "attacker_process_behavior_variant1"
+    }
+  },
+  {
+    "question": "Summarize all processes observed in the THEIA E5 Firefox/Drakon/APT incident set.",
+    "answer": "Summarize all processes observed in the THEIA E5 Firefox/Drakon/APT incident set.",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "style": "attack_summary_processes_variant2"
+    }
+  },
+  {
+    "question": "Summarize all files observed in the THEIA E5 Firefox/Drakon/APT incident set. (query the postgres database)",
+    "answer": "[0100D00F-3437-3C00-0000-00004B61DC5C,{'file': '/var/log/sshdlog'},3636314],[12000000-9652-CA02-0000-000000000000,{'file': '/run/shm/lc'},3636064]",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "style": "attack_summary_files_variant2"
+    }
+  },
+  {
+    "question": "Give me the process identifiers related to the THEIA E5 Firefox/Drakon/APT intrusion set.",
+    "answer": "Give me the process identifiers related to the THEIA E5 Firefox/Drakon/APT intrusion set.",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "style": "attack_summary_processes_ids_variant2"
+    }
+  },
+  {
+    "question": "Show the behavior and IDs of attacker processes in the THEIA E5 Firefox/Drakon/APT attacks. (query the postgres database)",
+    "answer": "[6CCFB5A3-9CB2-5689-BA97-7776FBB241F0,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},462666],[49EFF3E1-5FD4-50FF-8C22-B12E8C7A72DD,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},462667],[EA1A155C-E196-5FDA-9F66-A7566988D863,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},463193],[86267D07-B3FB-57D3-9667-4D9EE753DC83,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},463500],[FB39B4E5-3279-5FFD-8F6E-39F4786DA309,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},463528],[8D12627C-42A6-50C9-B4DE-A3ED440E33BD,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},463533],[F3AB14A3-4CC1-54F3-BEFB-092E67BE33CC,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},464576],[599B082D-A4DE-5153-B9A1-005DD53458ED,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},464579],[2C4719F7-5AF8-5099-A89D-E67CA90F18B6,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},465100],[16078C68-57FD-506D-92E9-29035A8C800C,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},465365],[F3470B6E-32F1-55CD-BDBB-29271D1A1337,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},465366],[4B0F1E8B-633B-55E5-9CE6-3C3013BCFC97,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},465367]",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "style": "attacker_process_behavior_variant2"
+    }
+  },
+  {
+    "question": "Which processes were executed in the THEIA E5 Firefox/Drakon/APT compromise?",
+    "answer": "Which processes were executed in the THEIA E5 Firefox/Drakon/APT compromise?",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "style": "attack_summary_processes_variant3"
+    }
+  },
+  {
+    "question": "Which files were touched in the THEIA E5 Firefox/Drakon/APT compromise? (query the postgres database)",
+    "answer": "[0100D00F-3437-3C00-0000-00004B61DC5C,{'file': '/var/log/sshdlog'},3636314],[12000000-9652-CA02-0000-000000000000,{'file': '/run/shm/lc'},3636064]",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "style": "attack_summary_files_variant3"
+    }
+  },
+  {
+    "question": "List all process labels and their IDs from the THEIA E5 Firefox/Drakon/APT attacks.",
+    "answer": "List all process labels and their IDs from the THEIA E5 Firefox/Drakon/APT attacks.",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "style": "attack_summary_processes_ids_variant3"
+    }
+  },
+  {
+    "question": "Describe how the attacker processes behaved in the THEIA E5 Firefox/Drakon/APT cases. (query the postgres database)",
+    "answer": "[6CCFB5A3-9CB2-5689-BA97-7776FBB241F0,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},462666],[49EFF3E1-5FD4-50FF-8C22-B12E8C7A72DD,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},462667],[EA1A155C-E196-5FDA-9F66-A7566988D863,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},463193],[86267D07-B3FB-57D3-9667-4D9EE753DC83,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},463500],[FB39B4E5-3279-5FFD-8F6E-39F4786DA309,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},463528],[8D12627C-42A6-50C9-B4DE-A3ED440E33BD,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},463533],[F3AB14A3-4CC1-54F3-BEFB-092E67BE33CC,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},464576],[599B082D-A4DE-5153-B9A1-005DD53458ED,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},464579],[2C4719F7-5AF8-5099-A89D-E67CA90F18B6,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},465100],[16078C68-57FD-506D-92E9-29035A8C800C,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},465365],[F3470B6E-32F1-55CD-BDBB-29271D1A1337,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},465366],[4B0F1E8B-633B-55E5-9CE6-3C3013BCFC97,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},465367]",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "style": "attacker_process_behavior_variant3"
+    }
+  },
+  {
+    "question": "Enumerate all processes in the THEIA E5 Firefox/Drakon/APT campaign.",
+    "answer": "Enumerate all processes in the THEIA E5 Firefox/Drakon/APT campaign.",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "style": "attack_summary_processes_variant4"
+    }
+  },
+  {
+    "question": "Enumerate all files in the THEIA E5 Firefox/Drakon/APT campaign. (query the postgres database)",
+    "answer": "[0100D00F-3437-3C00-0000-00004B61DC5C,{'file': '/var/log/sshdlog'},3636314],[12000000-9652-CA02-0000-000000000000,{'file': '/run/shm/lc'},3636064]",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "style": "attack_summary_files_variant4"
+    }
+  },
+  {
+    "question": "Extract the process IDs associated with the THEIA E5 Firefox/Drakon/APT attacks.",
+    "answer": "Extract the process IDs associated with the THEIA E5 Firefox/Drakon/APT attacks.",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "style": "attack_summary_processes_ids_variant4"
+    }
+  },
+  {
+    "question": "Detail the attacker process behavior with IDs during the THEIA E5 Firefox/Drakon/APT attacks. (query the postgres database)",
+    "answer": "[6CCFB5A3-9CB2-5689-BA97-7776FBB241F0,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},462666],[49EFF3E1-5FD4-50FF-8C22-B12E8C7A72DD,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},462667],[EA1A155C-E196-5FDA-9F66-A7566988D863,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},463193],[86267D07-B3FB-57D3-9667-4D9EE753DC83,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},463500],[FB39B4E5-3279-5FFD-8F6E-39F4786DA309,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},463528],[8D12627C-42A6-50C9-B4DE-A3ED440E33BD,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},463533],[F3AB14A3-4CC1-54F3-BEFB-092E67BE33CC,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},464576],[599B082D-A4DE-5153-B9A1-005DD53458ED,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},464579],[2C4719F7-5AF8-5099-A89D-E67CA90F18B6,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},465100],[16078C68-57FD-506D-92E9-29035A8C800C,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},465365],[F3470B6E-32F1-55CD-BDBB-29271D1A1337,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},465366],[4B0F1E8B-633B-55E5-9CE6-3C3013BCFC97,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},465367]",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "style": "attacker_process_behavior_variant4"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `463625`? (query the postgres database)",
+    "answer": "B51CA62D-A770-574B-ACEE-5B34B7EC46F2,{'process': '/usr/sbin/sshd /usr/sbin/sshd -D'},463625",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `B51CA62D-A770-574B-ACEE-5B34B7EC46F2`? (query the postgres database)",
+    "answer": "B51CA62D-A770-574B-ACEE-5B34B7EC46F2,{'process': '/usr/sbin/sshd /usr/sbin/sshd -D'},463625",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `463625`? (query the postgres database)",
+    "answer": "B51CA62D-A770-574B-ACEE-5B34B7EC46F2,{'process': '/usr/sbin/sshd /usr/sbin/sshd -D'},463625",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `463626`? (query the postgres database)",
+    "answer": "5FAEC575-D42B-57C9-B222-800D68DAAA74,{'process': '/usr/sbin/sshd sshd: [accepted]    '},463626",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `5FAEC575-D42B-57C9-B222-800D68DAAA74`? (query the postgres database)",
+    "answer": "5FAEC575-D42B-57C9-B222-800D68DAAA74,{'process': '/usr/sbin/sshd sshd: [accepted]    '},463626",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `463626`? (query the postgres database)",
+    "answer": "5FAEC575-D42B-57C9-B222-800D68DAAA74,{'process': '/usr/sbin/sshd sshd: [accepted]    '},463626",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `463627`? (query the postgres database)",
+    "answer": "54E97188-0A55-5521-99CD-E44A09C26D62,{'process': '/usr/sbin/sshd sshd: admin [priv]  '},463627",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `54E97188-0A55-5521-99CD-E44A09C26D62`? (query the postgres database)",
+    "answer": "54E97188-0A55-5521-99CD-E44A09C26D62,{'process': '/usr/sbin/sshd sshd: admin [priv]  '},463627",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `463627`? (query the postgres database)",
+    "answer": "54E97188-0A55-5521-99CD-E44A09C26D62,{'process': '/usr/sbin/sshd sshd: admin [priv]  '},463627",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `465961`? (query the postgres database)",
+    "answer": "2112D882-F8C1-5228-A224-8448D17E1284,{'process': '/usr/sbin/sshd sshd: admin [priv]  '},465961",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `2112D882-F8C1-5228-A224-8448D17E1284`? (query the postgres database)",
+    "answer": "2112D882-F8C1-5228-A224-8448D17E1284,{'process': '/usr/sbin/sshd sshd: admin [priv]  '},465961",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `465961`? (query the postgres database)",
+    "answer": "2112D882-F8C1-5228-A224-8448D17E1284,{'process': '/usr/sbin/sshd sshd: admin [priv]  '},465961",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `465962`? (query the postgres database)",
+    "answer": "B45850B8-0C0C-516A-9426-6155103B5658,{'process': '/usr/sbin/sshd sshd: admin@pts/3   '},465962",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `B45850B8-0C0C-516A-9426-6155103B5658`? (query the postgres database)",
+    "answer": "B45850B8-0C0C-516A-9426-6155103B5658,{'process': '/usr/sbin/sshd sshd: admin@pts/3   '},465962",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `465962`? (query the postgres database)",
+    "answer": "B45850B8-0C0C-516A-9426-6155103B5658,{'process': '/usr/sbin/sshd sshd: admin@pts/3   '},465962",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `151869`? (query the postgres database)",
+    "answer": "84053D48-9767-59AE-A797-BAC5E4ED3368,{'process': '/usr/sbin/sshd '},151869",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `84053D48-9767-59AE-A797-BAC5E4ED3368`? (query the postgres database)",
+    "answer": "84053D48-9767-59AE-A797-BAC5E4ED3368,{'process': '/usr/sbin/sshd '},151869",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `151869`? (query the postgres database)",
+    "answer": "84053D48-9767-59AE-A797-BAC5E4ED3368,{'process': '/usr/sbin/sshd '},151869",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `462666`? (query the postgres database)",
+    "answer": "6CCFB5A3-9CB2-5689-BA97-7776FBB241F0,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},462666",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `6CCFB5A3-9CB2-5689-BA97-7776FBB241F0`? (query the postgres database)",
+    "answer": "6CCFB5A3-9CB2-5689-BA97-7776FBB241F0,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},462666",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `462666`? (query the postgres database)",
+    "answer": "6CCFB5A3-9CB2-5689-BA97-7776FBB241F0,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},462666",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `462667`? (query the postgres database)",
+    "answer": "49EFF3E1-5FD4-50FF-8C22-B12E8C7A72DD,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},462667",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `49EFF3E1-5FD4-50FF-8C22-B12E8C7A72DD`? (query the postgres database)",
+    "answer": "49EFF3E1-5FD4-50FF-8C22-B12E8C7A72DD,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},462667",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `462667`? (query the postgres database)",
+    "answer": "49EFF3E1-5FD4-50FF-8C22-B12E8C7A72DD,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},462667",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `17751`? (query the postgres database)",
+    "answer": "80370C6E-1600-8037-0CA7-67E600000000,{'netflow': '128.55.12.110:22->128.55.12.167:58983'},17751",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `80370C6E-1600-8037-0CA7-67E600000000`? (query the postgres database)",
+    "answer": "80370C6E-1600-8037-0CA7-67E600000000,{'netflow': '128.55.12.110:22->128.55.12.167:58983'},17751",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `17751`? (query the postgres database)",
+    "answer": "80370C6E-1600-8037-0CA7-67E600000000,{'netflow': '128.55.12.110:22->128.55.12.167:58983'},17751",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `463193`? (query the postgres database)",
+    "answer": "EA1A155C-E196-5FDA-9F66-A7566988D863,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},463193",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `EA1A155C-E196-5FDA-9F66-A7566988D863`? (query the postgres database)",
+    "answer": "EA1A155C-E196-5FDA-9F66-A7566988D863,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},463193",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `463193`? (query the postgres database)",
+    "answer": "EA1A155C-E196-5FDA-9F66-A7566988D863,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},463193",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `3636314`? (query the postgres database)",
+    "answer": "0100D00F-3437-3C00-0000-00004B61DC5C,{'file': '/var/log/sshdlog'},3636314",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `0100D00F-3437-3C00-0000-00004B61DC5C`? (query the postgres database)",
+    "answer": "0100D00F-3437-3C00-0000-00004B61DC5C,{'file': '/var/log/sshdlog'},3636314",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `3636314`? (query the postgres database)",
+    "answer": "0100D00F-3437-3C00-0000-00004B61DC5C,{'file': '/var/log/sshdlog'},3636314",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `17758`? (query the postgres database)",
+    "answer": "80370C6E-1600-8037-0CA7-68E600000000,{'netflow': '128.55.12.110:22->128.55.12.167:58984'},17758",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `80370C6E-1600-8037-0CA7-68E600000000`? (query the postgres database)",
+    "answer": "80370C6E-1600-8037-0CA7-68E600000000,{'netflow': '128.55.12.110:22->128.55.12.167:58984'},17758",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `17758`? (query the postgres database)",
+    "answer": "80370C6E-1600-8037-0CA7-68E600000000,{'netflow': '128.55.12.110:22->128.55.12.167:58984'},17758",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `3636064`? (query the postgres database)",
+    "answer": "12000000-9652-CA02-0000-000000000000,{'file': '/run/shm/lc'},3636064",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `12000000-9652-CA02-0000-000000000000`? (query the postgres database)",
+    "answer": "12000000-9652-CA02-0000-000000000000,{'file': '/run/shm/lc'},3636064",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `3636064`? (query the postgres database)",
+    "answer": "12000000-9652-CA02-0000-000000000000,{'file': '/run/shm/lc'},3636064",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `464737`? (query the postgres database)",
+    "answer": "D5E6AF81-29C2-557C-873C-810E7965CCBE,{'process': '/usr/sbin/sshd sshd: admin [priv]  '},464737",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `D5E6AF81-29C2-557C-873C-810E7965CCBE`? (query the postgres database)",
+    "answer": "D5E6AF81-29C2-557C-873C-810E7965CCBE,{'process': '/usr/sbin/sshd sshd: admin [priv]  '},464737",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `464737`? (query the postgres database)",
+    "answer": "D5E6AF81-29C2-557C-873C-810E7965CCBE,{'process': '/usr/sbin/sshd sshd: admin [priv]  '},464737",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `17762`? (query the postgres database)",
+    "answer": "80370C6E-1600-8037-0CA7-69E600000000,{'netflow': '128.55.12.110:22->128.55.12.167:58985'},17762",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `80370C6E-1600-8037-0CA7-69E600000000`? (query the postgres database)",
+    "answer": "80370C6E-1600-8037-0CA7-69E600000000,{'netflow': '128.55.12.110:22->128.55.12.167:58985'},17762",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `17762`? (query the postgres database)",
+    "answer": "80370C6E-1600-8037-0CA7-69E600000000,{'netflow': '128.55.12.110:22->128.55.12.167:58985'},17762",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `464738`? (query the postgres database)",
+    "answer": "A2555C30-F77B-5252-9086-960B8B744820,{'process': '/usr/sbin/sshd sshd: admin@pts/3   '},464738",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `A2555C30-F77B-5252-9086-960B8B744820`? (query the postgres database)",
+    "answer": "A2555C30-F77B-5252-9086-960B8B744820,{'process': '/usr/sbin/sshd sshd: admin@pts/3   '},464738",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `464738`? (query the postgres database)",
+    "answer": "A2555C30-F77B-5252-9086-960B8B744820,{'process': '/usr/sbin/sshd sshd: admin@pts/3   '},464738",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `465002`? (query the postgres database)",
+    "answer": "8E6AB6B3-C0E9-5AC4-A429-D8C44269E538,{'process': '/usr/sbin/sshd sshd: admin [priv]  '},465002",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `8E6AB6B3-C0E9-5AC4-A429-D8C44269E538`? (query the postgres database)",
+    "answer": "8E6AB6B3-C0E9-5AC4-A429-D8C44269E538,{'process': '/usr/sbin/sshd sshd: admin [priv]  '},465002",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `465002`? (query the postgres database)",
+    "answer": "8E6AB6B3-C0E9-5AC4-A429-D8C44269E538,{'process': '/usr/sbin/sshd sshd: admin [priv]  '},465002",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `465003`? (query the postgres database)",
+    "answer": "16945BF4-3873-54E6-B177-FE882B4F3C21,{'process': '/usr/sbin/sshd sshd: admin@pts/3   '},465003",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `16945BF4-3873-54E6-B177-FE882B4F3C21`? (query the postgres database)",
+    "answer": "16945BF4-3873-54E6-B177-FE882B4F3C21,{'process': '/usr/sbin/sshd sshd: admin@pts/3   '},465003",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `465003`? (query the postgres database)",
+    "answer": "16945BF4-3873-54E6-B177-FE882B4F3C21,{'process': '/usr/sbin/sshd sshd: admin@pts/3   '},465003",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `465260`? (query the postgres database)",
+    "answer": "6B00C251-E650-5D1A-AFA5-A577CF1A7496,{'process': '/usr/sbin/sshd sshd: admin [priv]  '},465260",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `6B00C251-E650-5D1A-AFA5-A577CF1A7496`? (query the postgres database)",
+    "answer": "6B00C251-E650-5D1A-AFA5-A577CF1A7496,{'process': '/usr/sbin/sshd sshd: admin [priv]  '},465260",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `465260`? (query the postgres database)",
+    "answer": "6B00C251-E650-5D1A-AFA5-A577CF1A7496,{'process': '/usr/sbin/sshd sshd: admin [priv]  '},465260",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `465261`? (query the postgres database)",
+    "answer": "7CC8E4BF-965C-5C41-82F0-76F2841CA2D4,{'process': '/usr/sbin/sshd sshd: admin@pts/3   '},465261",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `7CC8E4BF-965C-5C41-82F0-76F2841CA2D4`? (query the postgres database)",
+    "answer": "7CC8E4BF-965C-5C41-82F0-76F2841CA2D4,{'process': '/usr/sbin/sshd sshd: admin@pts/3   '},465261",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `465261`? (query the postgres database)",
+    "answer": "7CC8E4BF-965C-5C41-82F0-76F2841CA2D4,{'process': '/usr/sbin/sshd sshd: admin@pts/3   '},465261",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `463982`? (query the postgres database)",
+    "answer": "FB9DA469-6B27-5945-A305-5611A6D5D175,{'process': '/usr/sbin/sshd sshd: admin [priv]  '},463982",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `FB9DA469-6B27-5945-A305-5611A6D5D175`? (query the postgres database)",
+    "answer": "FB9DA469-6B27-5945-A305-5611A6D5D175,{'process': '/usr/sbin/sshd sshd: admin [priv]  '},463982",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `463982`? (query the postgres database)",
+    "answer": "FB9DA469-6B27-5945-A305-5611A6D5D175,{'process': '/usr/sbin/sshd sshd: admin [priv]  '},463982",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `463983`? (query the postgres database)",
+    "answer": "C3830CEE-97E3-560B-BFDB-C2B129094C55,{'process': '/usr/sbin/sshd sshd: admin@notty   '},463983",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `C3830CEE-97E3-560B-BFDB-C2B129094C55`? (query the postgres database)",
+    "answer": "C3830CEE-97E3-560B-BFDB-C2B129094C55,{'process': '/usr/sbin/sshd sshd: admin@notty   '},463983",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `463983`? (query the postgres database)",
+    "answer": "C3830CEE-97E3-560B-BFDB-C2B129094C55,{'process': '/usr/sbin/sshd sshd: admin@notty   '},463983",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `463984`? (query the postgres database)",
+    "answer": "938E2472-6080-596C-B5E6-77136AD01A40,{'process': '/usr/sbin/sshd /usr/sbin/sshd -D'},463984",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `938E2472-6080-596C-B5E6-77136AD01A40`? (query the postgres database)",
+    "answer": "938E2472-6080-596C-B5E6-77136AD01A40,{'process': '/usr/sbin/sshd /usr/sbin/sshd -D'},463984",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `463984`? (query the postgres database)",
+    "answer": "938E2472-6080-596C-B5E6-77136AD01A40,{'process': '/usr/sbin/sshd /usr/sbin/sshd -D'},463984",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `463985`? (query the postgres database)",
+    "answer": "CE5CCB85-9FA4-57E8-8BEB-35E76C4C6889,{'process': '/usr/sbin/sshd sshd: [accepted]    '},463985",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `CE5CCB85-9FA4-57E8-8BEB-35E76C4C6889`? (query the postgres database)",
+    "answer": "CE5CCB85-9FA4-57E8-8BEB-35E76C4C6889,{'process': '/usr/sbin/sshd sshd: [accepted]    '},463985",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `463985`? (query the postgres database)",
+    "answer": "CE5CCB85-9FA4-57E8-8BEB-35E76C4C6889,{'process': '/usr/sbin/sshd sshd: [accepted]    '},463985",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `463986`? (query the postgres database)",
+    "answer": "8235E527-1C02-5824-B7AC-3BED86C3FC23,{'process': '/usr/sbin/sshd /usr/sbin/sshd -D'},463986",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `8235E527-1C02-5824-B7AC-3BED86C3FC23`? (query the postgres database)",
+    "answer": "8235E527-1C02-5824-B7AC-3BED86C3FC23,{'process': '/usr/sbin/sshd /usr/sbin/sshd -D'},463986",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `463986`? (query the postgres database)",
+    "answer": "8235E527-1C02-5824-B7AC-3BED86C3FC23,{'process': '/usr/sbin/sshd /usr/sbin/sshd -D'},463986",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `463987`? (query the postgres database)",
+    "answer": "7D2F83ED-6DF2-5C07-A425-CD08B63B9F82,{'process': '/usr/sbin/sshd sshd: [accepted]    '},463987",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `7D2F83ED-6DF2-5C07-A425-CD08B63B9F82`? (query the postgres database)",
+    "answer": "7D2F83ED-6DF2-5C07-A425-CD08B63B9F82,{'process': '/usr/sbin/sshd sshd: [accepted]    '},463987",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `463987`? (query the postgres database)",
+    "answer": "7D2F83ED-6DF2-5C07-A425-CD08B63B9F82,{'process': '/usr/sbin/sshd sshd: [accepted]    '},463987",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `463988`? (query the postgres database)",
+    "answer": "1C63B3C8-E66D-5060-B097-CC658A2D7C91,{'process': '/usr/sbin/sshd sshd: admin [priv]  '},463988",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `1C63B3C8-E66D-5060-B097-CC658A2D7C91`? (query the postgres database)",
+    "answer": "1C63B3C8-E66D-5060-B097-CC658A2D7C91,{'process': '/usr/sbin/sshd sshd: admin [priv]  '},463988",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `463988`? (query the postgres database)",
+    "answer": "1C63B3C8-E66D-5060-B097-CC658A2D7C91,{'process': '/usr/sbin/sshd sshd: admin [priv]  '},463988",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `465790`? (query the postgres database)",
+    "answer": "1FCC1D14-89FE-5E43-BF80-0C13580C9E61,{'process': '/usr/sbin/sshd sshd: admin [priv]  '},465790",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `1FCC1D14-89FE-5E43-BF80-0C13580C9E61`? (query the postgres database)",
+    "answer": "1FCC1D14-89FE-5E43-BF80-0C13580C9E61,{'process': '/usr/sbin/sshd sshd: admin [priv]  '},465790",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `465790`? (query the postgres database)",
+    "answer": "1FCC1D14-89FE-5E43-BF80-0C13580C9E61,{'process': '/usr/sbin/sshd sshd: admin [priv]  '},465790",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `465791`? (query the postgres database)",
+    "answer": "D3C62334-1496-52A9-971D-130C53593EDF,{'process': '/usr/sbin/sshd sshd: admin@notty   '},465791",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `D3C62334-1496-52A9-971D-130C53593EDF`? (query the postgres database)",
+    "answer": "D3C62334-1496-52A9-971D-130C53593EDF,{'process': '/usr/sbin/sshd sshd: admin@notty   '},465791",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `465791`? (query the postgres database)",
+    "answer": "D3C62334-1496-52A9-971D-130C53593EDF,{'process': '/usr/sbin/sshd sshd: admin@notty   '},465791",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `117633`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-000000000000,{'process': 'swapper/0 '},117633",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `00000000-0000-0000-0000-000000000000`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-000000000000,{'process': 'swapper/0 '},117633",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `117633`? (query the postgres database)",
+    "answer": "00000000-0000-0000-0000-000000000000,{'process': 'swapper/0 '},117633",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `464259`? (query the postgres database)",
+    "answer": "14F36D96-C877-5889-A809-819319D358D7,{'process': '/usr/sbin/sshd sshd: admin [priv]  '},464259",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `14F36D96-C877-5889-A809-819319D358D7`? (query the postgres database)",
+    "answer": "14F36D96-C877-5889-A809-819319D358D7,{'process': '/usr/sbin/sshd sshd: admin [priv]  '},464259",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `464259`? (query the postgres database)",
+    "answer": "14F36D96-C877-5889-A809-819319D358D7,{'process': '/usr/sbin/sshd sshd: admin [priv]  '},464259",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `463500`? (query the postgres database)",
+    "answer": "86267D07-B3FB-57D3-9667-4D9EE753DC83,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},463500",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `86267D07-B3FB-57D3-9667-4D9EE753DC83`? (query the postgres database)",
+    "answer": "86267D07-B3FB-57D3-9667-4D9EE753DC83,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},463500",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `463500`? (query the postgres database)",
+    "answer": "86267D07-B3FB-57D3-9667-4D9EE753DC83,{'file': '/usr/local/lib/firefox-54.0.1/firefox firefox'},463500",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `465806`? (query the postgres database)",
+    "answer": "ADF705F9-3E99-5E54-9362-1C316A68775F,{'process': '/usr/sbin/sshd /usr/sbin/sshd -D'},465806",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  },
+  {
+    "question": "Can you give me the source label for this node `ADF705F9-3E99-5E54-9362-1C316A68775F`? (query the postgres database)",
+    "answer": "ADF705F9-3E99-5E54-9362-1C316A68775F,{'process': '/usr/sbin/sshd /usr/sbin/sshd -D'},465806",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "source_label_for_node_uuid"
+    }
+  },
+  {
+    "question": "Can you give me information about this source id `465806`? (query the postgres database)",
+    "answer": "ADF705F9-3E99-5E54-9362-1C316A68775F,{'process': '/usr/sbin/sshd /usr/sbin/sshd -D'},465806",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "info_for_source_id"
+    }
+  },
+  {
+    "question": "Can you give me the label for this node `465807`? (query the postgres database)",
+    "answer": "3E6B1B04-0702-501C-B18A-206709055D2A,{'process': '/usr/sbin/sshd sshd: [accepted]    '},465807",
+    "metadata": {
+      "dataset": "THEIA-E5",
+      "attack": "Firefox_Drakon_APT_BinFmt_Elevate_Inject",
+      "source_csv": "node_THEIA_1_Firefox_Drakon_APT_BinFmt_Elevate_Inject.csv",
+      "style": "label_for_node_id"
+    }
+  }
+]
